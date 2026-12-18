@@ -1,0 +1,1001 @@
+customerid,name,country,state,gender,dob,interests,pincode,age,age_group
+1001,Customer_1001,India,Tamil Nadu,Female,1979-02-18,Series,578989,47.0,Senior
+1002,Customer_1002,India,Delhi,Male,1969-09-09,Series,586649,57.0,Senior
+1003,Customer_1003,India,Tamil Nadu,Female,1978-03-10,Sports,866907,48.0,Senior
+1004,Customer_1004,India,Telangana,Female,1980-04-05,Movies,273950,46.0,Senior
+1005,Customer_1005,India,Karnataka,Male,1985-12-17,Series,801782,41.0,Adult
+1006,Customer_1006,India,Uttar Pradesh,Female,1995-12-20,Kids,711676,30.0,Adult
+1007,Customer_1007,India,Tamil Nadu,Male,1994-05-09,Documentary,576129,32.0,Adult
+1008,Customer_1008,India,Tamil Nadu,Male,1973-06-12,Movies,169406,53.0,Senior
+1009,Customer_1009,India,Karnataka,Male,2003-11-03,Kids,789157,23.0,Young
+1010,Customer_1010,India,Delhi,Female,2003-03-07,Series,297059,23.0,Young
+1011,Customer_1011,India,Maharashtra,Male,1989-02-20,Series,905944,37.0,Adult
+1012,Customer_1012,India,Uttar Pradesh,Male,1972-02-26,Movies,812940,54.0,Senior
+1013,Customer_1013,India,Telangana,Male,1977-06-07,Sports,427269,49.0,Senior
+1014,Customer_1014,India,Tamil Nadu,Male,1980-06-12,Documentary,491562,46.0,Senior
+1015,Customer_1015,India,Delhi,Male,1982-12-16,Sports,122966,44.0,Adult
+1016,Customer_1016,India,Maharashtra,Female,2001-12-30,Movies,548239,24.0,Young
+1017,Customer_1017,India,Delhi,Male,1992-01-22,Movies,152145,34.0,Adult
+1018,Customer_1018,India,Karnataka,Male,2003-05-28,Kids,988656,23.0,Young
+1019,Customer_1019,India,Tamil Nadu,Female,1972-11-19,Kids,676112,54.0,Senior
+1020,Customer_1020,India,Telangana,Male,1973-03-19,Movies,311655,53.0,Senior
+1021,Customer_1021,India,Tamil Nadu,Female,1995-05-16,Kids,823345,31.0,Adult
+1022,Customer_1022,India,Maharashtra,Male,1993-10-21,Kids,117597,33.0,Adult
+1023,Customer_1023,Other,Uttar Pradesh,Male,1992-09-13,Sports,594386,34.0,Adult
+1024,Customer_1024,India,Uttar Pradesh,Male,1966-12-27,Documentary,200235,59.0,Senior
+1025,Customer_1025,India,Tamil Nadu,Male,1985-01-03,Sports,149000,41.0,Adult
+1026,Customer_1026,India,Karnataka,Male,1972-09-15,Sports,320051,54.0,Senior
+1027,Customer_1027,India,Delhi,Female,1986-10-18,Documentary,364921,40.0,Adult
+1028,Customer_1028,India,Karnataka,Male,1975-08-01,Sports,753327,51.0,Senior
+1029,Customer_1029,India,Karnataka,Female,1983-03-22,Sports,901735,43.0,Adult
+1030,Customer_1030,India,Telangana,Female,1994-06-13,Sports,798239,32.0,Adult
+1031,Customer_1031,India,Tamil Nadu,Male,1967-07-28,Movies,765879,59.0,Senior
+1032,Customer_1032,India,Uttar Pradesh,Male,1975-02-05,Kids,608939,51.0,Senior
+1033,Customer_1033,India,Maharashtra,Male,1972-05-19,Documentary,434061,54.0,Senior
+1034,Customer_1034,India,Maharashtra,Male,1964-05-04,Kids,329541,62.0,Senior
+1035,Customer_1035,India,Delhi,Male,1995-10-16,Series,951209,31.0,Adult
+1036,Customer_1036,India,Karnataka,Female,2002-11-11,Movies,569567,24.0,Young
+1037,Customer_1037,India,Karnataka,Female,1980-10-17,Sports,607904,46.0,Senior
+1038,Customer_1038,India,Delhi,Male,1992-04-23,Sports,113461,34.0,Adult
+1039,Customer_1039,India,Maharashtra,Female,1987-05-20,Kids,512184,39.0,Adult
+1040,Customer_1040,India,Telangana,Female,1996-06-04,Sports,713620,30.0,Adult
+1041,Customer_1041,India,Delhi,Male,1989-01-22,Documentary,545611,37.0,Adult
+1042,Customer_1042,India,Tamil Nadu,Female,1989-04-17,Movies,652867,37.0,Adult
+1043,Customer_1043,India,Telangana,Female,1991-03-20,Kids,828734,35.0,Adult
+1044,Customer_1044,India,Maharashtra,Female,1973-08-06,Documentary,119616,53.0,Senior
+1045,Customer_1045,India,Tamil Nadu,Other,1980-04-29,Series,913951,46.0,Senior
+1046,Customer_1046,India,Tamil Nadu,Male,1985-08-26,Sports,835309,41.0,Adult
+1047,Customer_1047,India,Maharashtra,Male,2001-11-28,Sports,477916,25.0,Young
+1048,Customer_1048,India,Maharashtra,Female,1981-04-24,Sports,787083,45.0,Adult
+1049,Customer_1049,India,Telangana,Male,1999-02-09,Series,159876,27.0,Adult
+1050,Customer_1050,India,Karnataka,Male,1992-11-07,Kids,377401,34.0,Adult
+1051,Customer_1051,India,Karnataka,Other,1988-04-27,Sports,196994,38.0,Adult
+1052,Customer_1052,India,Karnataka,Male,2000-08-16,Documentary,671838,26.0,Adult
+1053,Customer_1053,India,Tamil Nadu,Male,1989-06-18,Series,870563,37.0,Adult
+1054,Customer_1054,India,Telangana,Female,1994-12-22,Documentary,641343,31.0,Adult
+1055,Customer_1055,India,Telangana,Male,1968-10-06,Documentary,740399,58.0,Senior
+1056,Customer_1056,India,Tamil Nadu,Male,1968-04-26,Movies,228862,58.0,Senior
+1057,Customer_1057,India,Delhi,Female,2006-10-09,Movies,940615,20.0,Young
+1058,Customer_1058,India,Delhi,Male,1979-11-21,Kids,273933,47.0,Senior
+1059,Customer_1059,India,Karnataka,Male,1978-03-04,Movies,573703,48.0,Senior
+1060,Customer_1060,India,Karnataka,Male,1989-12-24,Series,714884,36.0,Adult
+1061,Customer_1061,India,Telangana,Female,1985-11-18,Documentary,870981,41.0,Adult
+1062,Customer_1062,India,Delhi,Male,1971-06-16,Series,940195,55.0,Senior
+1063,Customer_1063,India,Delhi,Male,1989-12-24,Movies,638848,36.0,Adult
+1064,Customer_1064,India,Tamil Nadu,Male,2004-01-30,Movies,618655,22.0,Young
+1065,Customer_1065,India,Telangana,Male,1990-03-24,Documentary,475419,36.0,Adult
+1066,Customer_1066,Other,Delhi,Female,1995-07-24,Kids,611031,31.0,Adult
+1067,Customer_1067,India,Delhi,Male,1989-10-07,Sports,707358,37.0,Adult
+1068,Customer_1068,India,Maharashtra,Female,1996-08-18,Series,682012,30.0,Adult
+1069,Customer_1069,India,Karnataka,Male,2000-03-28,Kids,633100,26.0,Adult
+1070,Customer_1070,India,Delhi,Male,1962-09-01,Kids,496520,64.0,Senior
+1071,Customer_1071,India,Karnataka,Female,2001-03-08,Series,276184,25.0,Young
+1072,Customer_1072,India,Maharashtra,Male,1975-03-24,Documentary,148754,51.0,Senior
+1073,Customer_1073,India,Tamil Nadu,Male,1974-09-16,Kids,478693,52.0,Senior
+1074,Customer_1074,India,Maharashtra,Female,1979-03-13,Documentary,456853,47.0,Senior
+1075,Customer_1075,India,Karnataka,Male,1965-12-28,Series,647250,60.0,Senior
+1076,Customer_1076,India,Maharashtra,Female,2006-10-03,Documentary,910226,20.0,Young
+1077,Customer_1077,India,Maharashtra,Female,1993-05-31,Sports,731386,33.0,Adult
+1078,Customer_1078,India,Telangana,Male,1998-09-09,Kids,824451,28.0,Adult
+1079,Customer_1079,India,Delhi,Male,1981-01-12,Movies,620298,45.0,Adult
+1080,Customer_1080,India,Tamil Nadu,Male,1978-05-26,Sports,934680,48.0,Senior
+1081,Customer_1081,India,Telangana,Male,1966-08-07,Sports,945588,60.0,Senior
+1082,Customer_1082,India,Maharashtra,Male,1989-11-26,Sports,237548,37.0,Adult
+1083,Customer_1083,India,Tamil Nadu,Female,1996-05-15,Series,675357,30.0,Adult
+1084,Customer_1084,India,Karnataka,Male,1965-05-31,Documentary,555361,61.0,Senior
+1085,Customer_1085,Other,Karnataka,Female,1976-09-18,Kids,974815,50.0,Senior
+1086,Customer_1086,India,Karnataka,Male,1972-08-03,Series,626254,54.0,Senior
+1087,Customer_1087,India,Tamil Nadu,Male,1986-12-20,Documentary,114351,39.0,Adult
+1088,Customer_1088,India,Delhi,Male,1986-11-10,Series,288932,40.0,Adult
+1089,Customer_1089,India,Karnataka,Female,1989-06-25,Movies,216569,37.0,Adult
+1090,Customer_1090,India,Delhi,Male,1973-04-10,Documentary,280873,53.0,Senior
+1091,Customer_1091,India,Karnataka,Male,1997-07-04,Movies,186225,29.0,Adult
+1092,Customer_1092,India,Telangana,Female,1963-02-11,Series,803828,63.0,Senior
+1093,Customer_1093,India,Delhi,Female,1999-01-25,Kids,544718,27.0,Adult
+1094,Customer_1094,India,Maharashtra,Male,1986-04-01,Documentary,704666,40.0,Adult
+1095,Customer_1095,India,Maharashtra,Female,1992-10-30,Series,999917,34.0,Adult
+1096,Customer_1096,India,Telangana,Male,1978-01-31,Sports,682468,48.0,Senior
+1097,Customer_1097,India,Maharashtra,Male,1976-05-14,Kids,531300,50.0,Senior
+1098,Customer_1098,India,Karnataka,Male,1965-08-31,Kids,340288,61.0,Senior
+1099,Customer_1099,India,Karnataka,Male,1971-06-28,Sports,779051,55.0,Senior
+1100,Customer_1100,India,Uttar Pradesh,Male,1995-10-18,Movies,556091,31.0,Adult
+1101,Customer_1101,India,Uttar Pradesh,Female,1997-09-07,Series,781213,29.0,Adult
+1102,Customer_1102,India,Telangana,Male,1967-02-10,Documentary,120762,59.0,Senior
+1103,Customer_1103,India,Maharashtra,Female,1985-01-14,Kids,246820,41.0,Adult
+1104,Customer_1104,India,Uttar Pradesh,Female,2002-08-04,Kids,216951,24.0,Young
+1105,Customer_1105,India,Tamil Nadu,Female,1969-11-17,Sports,713243,57.0,Senior
+1106,Customer_1106,India,Telangana,Female,1977-10-26,Sports,566425,49.0,Senior
+1107,Customer_1107,India,Delhi,Female,2005-10-29,Kids,385266,21.0,Young
+1108,Customer_1108,India,Maharashtra,Other,1971-10-10,Sports,378704,55.0,Senior
+1109,Customer_1109,Other,Karnataka,Male,1979-08-31,Series,646127,47.0,Senior
+1110,Customer_1110,India,Uttar Pradesh,Male,1979-05-05,Sports,969101,47.0,Senior
+1111,Customer_1111,India,Delhi,Male,1968-01-31,Sports,995878,58.0,Senior
+1112,Customer_1112,India,Karnataka,Female,1984-09-10,Series,524335,42.0,Adult
+1113,Customer_1113,India,Maharashtra,Male,1986-03-27,Sports,703453,40.0,Adult
+1114,Customer_1114,India,Telangana,Female,1979-03-21,Series,175207,47.0,Senior
+1115,Customer_1115,Other,Karnataka,Male,1998-01-31,Sports,950897,28.0,Adult
+1116,Customer_1116,India,Tamil Nadu,Female,2000-02-27,Movies,116058,26.0,Adult
+1117,Customer_1117,India,Tamil Nadu,Male,1969-01-12,Documentary,408017,57.0,Senior
+1118,Customer_1118,India,Telangana,Male,1997-04-14,Kids,752731,29.0,Adult
+1119,Customer_1119,India,Delhi,Male,1984-04-19,Series,972762,42.0,Adult
+1120,Customer_1120,India,Telangana,Male,1994-11-03,Sports,254355,32.0,Adult
+1121,Customer_1121,India,Telangana,Male,1996-08-12,Documentary,694911,30.0,Adult
+1122,Customer_1122,India,Telangana,Male,1980-02-05,Series,269030,46.0,Senior
+1123,Customer_1123,India,Karnataka,Male,1970-11-24,Series,145245,56.0,Senior
+1124,Customer_1124,India,Maharashtra,Male,1987-02-08,Series,481426,39.0,Adult
+1125,Customer_1125,India,Karnataka,Male,2000-09-27,Documentary,618960,26.0,Adult
+1126,Customer_1126,India,Delhi,Male,1995-12-26,Movies,337654,30.0,Adult
+1127,Customer_1127,India,Maharashtra,Male,1999-07-30,Movies,975760,27.0,Adult
+1128,Customer_1128,India,Karnataka,Male,1967-04-12,Movies,654918,59.0,Senior
+1129,Customer_1129,India,Karnataka,Male,1992-08-10,Movies,494478,34.0,Adult
+1130,Customer_1130,Other,Telangana,Male,1990-03-01,Kids,537122,36.0,Adult
+1131,Customer_1131,Other,Karnataka,Male,2003-10-14,Documentary,517809,23.0,Young
+1132,Customer_1132,India,Uttar Pradesh,Female,1986-12-02,Documentary,200305,40.0,Adult
+1133,Customer_1133,India,Telangana,Other,1965-11-17,Documentary,645751,61.0,Senior
+1134,Customer_1134,India,Maharashtra,Female,1988-07-21,Movies,806265,38.0,Adult
+1135,Customer_1135,Other,Telangana,Male,1977-09-10,Sports,479098,49.0,Senior
+1136,Customer_1136,India,Karnataka,Female,1998-10-18,Documentary,483272,28.0,Adult
+1137,Customer_1137,India,Uttar Pradesh,Male,2000-07-20,Series,919411,26.0,Adult
+1138,Customer_1138,India,Delhi,Female,1974-01-29,Series,649750,52.0,Senior
+1139,Customer_1139,India,Tamil Nadu,Female,2004-01-09,Documentary,368042,22.0,Young
+1140,Customer_1140,India,Karnataka,Female,1986-10-24,Movies,103548,40.0,Adult
+1141,Customer_1141,India,Delhi,Female,1992-09-26,Documentary,840909,34.0,Adult
+1142,Customer_1142,India,Delhi,Male,2006-03-31,Documentary,663759,20.0,Young
+1143,Customer_1143,India,Uttar Pradesh,Female,1983-02-02,Series,663525,43.0,Adult
+1144,Customer_1144,India,Telangana,Female,1963-08-18,Series,354564,63.0,Senior
+1145,Customer_1145,India,Delhi,Male,2003-11-14,Movies,267522,23.0,Young
+1146,Customer_1146,India,Maharashtra,Female,1970-04-18,Sports,544933,56.0,Senior
+1147,Customer_1147,India,Maharashtra,Male,1982-09-24,Sports,782030,44.0,Adult
+1148,Customer_1148,India,Delhi,Other,1974-06-10,Kids,367948,52.0,Senior
+1149,Customer_1149,India,Delhi,Female,2002-08-21,Movies,574335,24.0,Young
+1150,Customer_1150,India,Karnataka,Male,1967-11-24,Sports,996633,59.0,Senior
+1151,Customer_1151,India,Tamil Nadu,Female,2006-06-19,Movies,297426,20.0,Young
+1152,Customer_1152,India,Uttar Pradesh,Male,1966-03-14,Sports,307757,60.0,Senior
+1153,Customer_1153,India,Karnataka,Female,1977-05-25,Movies,312354,49.0,Senior
+1154,Customer_1154,India,Delhi,Female,1991-10-20,Sports,921572,35.0,Adult
+1155,Customer_1155,India,Karnataka,Female,2006-08-29,Documentary,575888,20.0,Young
+1156,Customer_1156,India,Telangana,Female,1979-07-04,Documentary,926169,47.0,Senior
+1157,Customer_1157,India,Maharashtra,Male,2003-01-17,Sports,952979,23.0,Young
+1158,Customer_1158,India,Telangana,Male,1979-08-08,Documentary,478900,47.0,Senior
+1159,Customer_1159,India,Tamil Nadu,Male,1972-03-18,Documentary,149432,54.0,Senior
+1160,Customer_1160,India,Tamil Nadu,Male,1994-12-16,Kids,373602,32.0,Adult
+1161,Customer_1161,India,Karnataka,Male,1996-03-29,Kids,589403,30.0,Adult
+1162,Customer_1162,India,Uttar Pradesh,Male,1996-12-30,Sports,442931,29.0,Adult
+1163,Customer_1163,India,Maharashtra,Male,1996-11-13,Series,102032,30.0,Adult
+1164,Customer_1164,India,Karnataka,Male,2001-11-09,Documentary,990404,25.0,Young
+1165,Customer_1165,India,Delhi,Female,1995-10-01,Sports,372879,31.0,Adult
+1166,Customer_1166,India,Maharashtra,Male,1977-04-30,Series,656915,49.0,Senior
+1167,Customer_1167,India,Tamil Nadu,Female,1993-05-17,Series,952069,33.0,Adult
+1168,Customer_1168,India,Tamil Nadu,Male,1971-11-11,Sports,590301,55.0,Senior
+1169,Customer_1169,India,Maharashtra,Male,1970-02-19,Movies,725003,56.0,Senior
+1170,Customer_1170,India,Uttar Pradesh,Male,1972-10-04,Movies,132326,54.0,Senior
+1171,Customer_1171,India,Maharashtra,Male,1982-09-19,Documentary,727082,44.0,Adult
+1172,Customer_1172,India,Delhi,Male,1992-10-03,Kids,863057,34.0,Adult
+1173,Customer_1173,India,Maharashtra,Male,1965-02-28,Documentary,926462,61.0,Senior
+1174,Customer_1174,India,Uttar Pradesh,Male,1997-09-30,Sports,175424,29.0,Adult
+1175,Customer_1175,India,Karnataka,Male,1986-02-02,Movies,305538,40.0,Adult
+1176,Customer_1176,India,Karnataka,Female,1986-07-31,Documentary,142275,40.0,Adult
+1177,Customer_1177,India,Delhi,Male,1973-06-13,Movies,926133,53.0,Senior
+1178,Customer_1178,India,Uttar Pradesh,Female,1982-05-22,Series,347372,44.0,Adult
+1179,Customer_1179,India,Uttar Pradesh,Male,1971-01-09,Kids,578350,55.0,Senior
+1180,Customer_1180,India,Tamil Nadu,Female,1965-08-24,Movies,528209,61.0,Senior
+1181,Customer_1181,India,Uttar Pradesh,Female,1989-05-30,Series,719876,37.0,Adult
+1182,Customer_1182,India,Uttar Pradesh,Female,1967-08-22,Kids,905759,59.0,Senior
+1183,Customer_1183,India,Delhi,Female,1999-05-07,Sports,391372,27.0,Adult
+1184,Customer_1184,India,Maharashtra,Male,1965-10-13,Kids,811070,61.0,Senior
+1185,Customer_1185,India,Tamil Nadu,Female,1998-12-22,Kids,361847,27.0,Adult
+1186,Customer_1186,India,Telangana,Male,1968-09-28,Series,277868,58.0,Senior
+1187,Customer_1187,India,Maharashtra,Female,1989-06-06,Sports,195629,37.0,Adult
+1188,Customer_1188,Other,Karnataka,Female,1963-08-08,Documentary,434871,63.0,Senior
+1189,Customer_1189,India,Tamil Nadu,Male,2001-03-02,Documentary,604438,25.0,Young
+1190,Customer_1190,India,Maharashtra,Female,1986-01-17,Series,802215,40.0,Adult
+1191,Customer_1191,India,Uttar Pradesh,Male,1966-06-03,Movies,863533,60.0,Senior
+1192,Customer_1192,India,Maharashtra,Female,2004-11-04,Documentary,574382,22.0,Young
+1193,Customer_1193,India,Karnataka,Female,1995-01-23,Sports,468053,31.0,Adult
+1194,Customer_1194,Other,Tamil Nadu,Male,2003-03-22,Movies,257042,23.0,Young
+1195,Customer_1195,India,Karnataka,Female,1992-07-13,Movies,922683,34.0,Adult
+1196,Customer_1196,India,Karnataka,Female,1989-06-05,Series,456449,37.0,Adult
+1197,Customer_1197,India,Telangana,Male,1979-02-23,Movies,788175,47.0,Senior
+1198,Customer_1198,India,Uttar Pradesh,Male,1995-05-23,Sports,663341,31.0,Adult
+1199,Customer_1199,India,Karnataka,Male,1999-11-04,Sports,938327,27.0,Adult
+1200,Customer_1200,India,Maharashtra,Female,1999-05-03,Series,975902,27.0,Adult
+1201,Customer_1201,India,Tamil Nadu,Male,1964-10-11,Documentary,736150,62.0,Senior
+1202,Customer_1202,India,Uttar Pradesh,Female,1964-02-11,Series,695630,62.0,Senior
+1203,Customer_1203,India,Delhi,Female,1997-01-08,Series,223537,29.0,Adult
+1204,Customer_1204,India,Karnataka,Male,1998-03-11,Movies,114575,28.0,Adult
+1205,Customer_1205,India,Karnataka,Male,2004-07-16,Movies,591426,22.0,Young
+1206,Customer_1206,India,Maharashtra,Female,1963-11-02,Kids,734506,63.0,Senior
+1207,Customer_1207,India,Karnataka,Female,1975-03-23,Documentary,771527,51.0,Senior
+1208,Customer_1208,India,Telangana,Male,1972-10-06,Movies,325778,54.0,Senior
+1209,Customer_1209,India,Karnataka,Male,1993-11-29,Series,552883,33.0,Adult
+1210,Customer_1210,India,Delhi,Male,1978-02-26,Movies,875942,48.0,Senior
+1211,Customer_1211,India,Telangana,Other,2004-04-15,Movies,186136,22.0,Young
+1212,Customer_1212,India,Telangana,Male,1976-07-30,Sports,445500,50.0,Senior
+1213,Customer_1213,India,Karnataka,Female,1980-11-29,Documentary,950071,46.0,Senior
+1214,Customer_1214,India,Tamil Nadu,Male,1992-01-27,Documentary,279653,34.0,Adult
+1215,Customer_1215,India,Telangana,Female,1975-01-11,Documentary,385002,51.0,Senior
+1216,Customer_1216,India,Tamil Nadu,Male,1977-11-28,Movies,521151,49.0,Senior
+1217,Customer_1217,India,Karnataka,Male,1987-03-28,Movies,719556,39.0,Adult
+1218,Customer_1218,India,Karnataka,Female,1998-08-01,Series,329677,28.0,Adult
+1219,Customer_1219,India,Uttar Pradesh,Female,2005-12-01,Kids,813076,21.0,Young
+1220,Customer_1220,India,Maharashtra,Male,1964-10-23,Documentary,312239,62.0,Senior
+1221,Customer_1221,India,Maharashtra,Male,1994-04-29,Documentary,431397,32.0,Adult
+1222,Customer_1222,India,Delhi,Male,1993-05-29,Movies,615935,33.0,Adult
+1223,Customer_1223,India,Telangana,Male,1976-05-08,Kids,110877,50.0,Senior
+1224,Customer_1224,India,Uttar Pradesh,Male,1995-07-03,Kids,790610,31.0,Adult
+1225,Customer_1225,India,Maharashtra,Female,1990-01-30,Series,701931,36.0,Adult
+1226,Customer_1226,India,Uttar Pradesh,Male,1974-12-31,Sports,851458,51.0,Senior
+1227,Customer_1227,India,Karnataka,Female,1980-03-15,Documentary,347397,46.0,Senior
+1228,Customer_1228,India,Delhi,Male,1977-06-16,Documentary,457902,49.0,Senior
+1229,Customer_1229,India,Telangana,Male,2006-10-08,Kids,908711,20.0,Young
+1230,Customer_1230,India,Karnataka,Female,1986-09-07,Movies,160123,40.0,Adult
+1231,Customer_1231,India,Karnataka,Male,1985-08-09,Series,542081,41.0,Adult
+1232,Customer_1232,India,Maharashtra,Female,1978-07-16,Documentary,535577,48.0,Senior
+1233,Customer_1233,India,Uttar Pradesh,Male,2000-03-02,Sports,502743,26.0,Adult
+1234,Customer_1234,India,Telangana,Female,1999-10-22,Kids,490402,27.0,Adult
+1235,Customer_1235,India,Uttar Pradesh,Female,1972-09-10,Movies,772551,54.0,Senior
+1236,Customer_1236,India,Tamil Nadu,Female,1976-09-12,Movies,277280,50.0,Senior
+1237,Customer_1237,India,Delhi,Male,1970-07-02,Documentary,902033,56.0,Senior
+1238,Customer_1238,India,Tamil Nadu,Male,1994-10-23,Movies,906529,32.0,Adult
+1239,Customer_1239,India,Karnataka,Male,1962-02-12,Series,261452,64.0,Senior
+1240,Customer_1240,India,Karnataka,Female,1994-09-16,Sports,976732,32.0,Adult
+1241,Customer_1241,India,Tamil Nadu,Male,1977-09-14,Documentary,335842,49.0,Senior
+1242,Customer_1242,India,Tamil Nadu,Male,1999-09-08,Movies,146572,27.0,Adult
+1243,Customer_1243,India,Maharashtra,Male,1965-09-03,Sports,458258,61.0,Senior
+1244,Customer_1244,India,Delhi,Male,1992-01-12,Kids,816170,34.0,Adult
+1245,Customer_1245,India,Telangana,Male,1970-11-22,Sports,860137,56.0,Senior
+1246,Customer_1246,India,Tamil Nadu,Male,1992-01-31,Series,681144,34.0,Adult
+1247,Customer_1247,India,Telangana,Male,1971-06-01,Kids,830068,55.0,Senior
+1248,Customer_1248,India,Maharashtra,Female,1986-07-22,Documentary,335292,40.0,Adult
+1249,Customer_1249,India,Maharashtra,Male,2004-03-02,Documentary,891089,22.0,Young
+1250,Customer_1250,India,Delhi,Male,1998-06-01,Kids,671639,28.0,Adult
+1251,Customer_1251,India,Telangana,Female,1976-03-30,Documentary,220224,50.0,Senior
+1252,Customer_1252,India,Tamil Nadu,Female,1998-04-19,Kids,215778,28.0,Adult
+1253,Customer_1253,India,Delhi,Male,1994-08-06,Series,340572,32.0,Adult
+1254,Customer_1254,India,Maharashtra,Female,1982-08-13,Kids,162465,44.0,Adult
+1255,Customer_1255,India,Maharashtra,Female,1995-08-07,Documentary,354473,31.0,Adult
+1256,Customer_1256,India,Tamil Nadu,Female,2001-03-08,Sports,994139,25.0,Young
+1257,Customer_1257,India,Tamil Nadu,Female,1978-11-26,Series,316084,48.0,Senior
+1258,Customer_1258,India,Karnataka,Female,1975-12-31,Sports,672732,50.0,Senior
+1259,Customer_1259,India,Karnataka,Male,1974-01-05,Sports,979771,52.0,Senior
+1260,Customer_1260,Other,Telangana,Male,1964-07-12,Sports,327900,62.0,Senior
+1261,Customer_1261,India,Karnataka,Female,2001-05-19,Series,726562,25.0,Young
+1262,Customer_1262,India,Tamil Nadu,Other,1987-10-14,Sports,505030,39.0,Adult
+1263,Customer_1263,India,Maharashtra,Male,1996-06-15,Documentary,356779,30.0,Adult
+1264,Customer_1264,India,Karnataka,Male,1966-06-16,Sports,955078,60.0,Senior
+1265,Customer_1265,India,Uttar Pradesh,Female,1982-09-14,Series,691039,44.0,Adult
+1266,Customer_1266,India,Karnataka,Male,2002-07-23,Movies,494852,24.0,Young
+1267,Customer_1267,India,Maharashtra,Female,1975-11-08,Sports,830883,51.0,Senior
+1268,Customer_1268,Other,Karnataka,Male,2005-01-17,Sports,910399,21.0,Young
+1269,Customer_1269,India,Karnataka,Female,1994-08-25,Kids,803333,32.0,Adult
+1270,Customer_1270,India,Karnataka,Female,1974-07-16,Series,881927,52.0,Senior
+1271,Customer_1271,Other,Karnataka,Female,1984-03-22,Movies,389809,42.0,Adult
+1272,Customer_1272,India,Karnataka,Female,1972-10-03,Sports,409740,54.0,Senior
+1273,Customer_1273,India,Karnataka,Female,1981-04-17,Documentary,309417,45.0,Adult
+1274,Customer_1274,India,Telangana,Female,1969-01-24,Movies,726407,57.0,Senior
+1275,Customer_1275,India,Telangana,Female,1981-09-05,Movies,822849,45.0,Adult
+1276,Customer_1276,India,Maharashtra,Male,2004-06-03,Sports,694447,22.0,Young
+1277,Customer_1277,India,Maharashtra,Female,2003-10-10,Sports,639283,23.0,Young
+1278,Customer_1278,India,Delhi,Male,1972-01-16,Series,794089,54.0,Senior
+1279,Customer_1279,India,Uttar Pradesh,Female,2005-03-29,Movies,263315,21.0,Young
+1280,Customer_1280,India,Tamil Nadu,Female,1990-01-17,Documentary,429335,36.0,Adult
+1281,Customer_1281,India,Karnataka,Male,2006-04-03,Sports,736329,20.0,Young
+1282,Customer_1282,India,Karnataka,Male,1993-05-03,Documentary,147012,33.0,Adult
+1283,Customer_1283,India,Maharashtra,Male,1980-03-19,Series,919803,46.0,Senior
+1284,Customer_1284,India,Maharashtra,Female,1999-03-14,Sports,253935,27.0,Adult
+1285,Customer_1285,India,Telangana,Male,1986-01-07,Series,808294,40.0,Adult
+1286,Customer_1286,India,Maharashtra,Male,1962-03-10,Movies,654897,64.0,Senior
+1287,Customer_1287,India,Karnataka,Female,2003-10-23,Documentary,862858,23.0,Young
+1288,Customer_1288,India,Maharashtra,Female,2004-02-12,Sports,797589,22.0,Young
+1289,Customer_1289,India,Delhi,Male,1994-10-12,Sports,564256,32.0,Adult
+1290,Customer_1290,India,Karnataka,Male,1969-10-15,Movies,780443,57.0,Senior
+1291,Customer_1291,India,Tamil Nadu,Female,1988-09-23,Sports,411847,38.0,Adult
+1292,Customer_1292,India,Karnataka,Female,1978-03-22,Sports,625312,48.0,Senior
+1293,Customer_1293,India,Uttar Pradesh,Female,2005-06-15,Sports,923558,21.0,Young
+1294,Customer_1294,India,Karnataka,Male,1973-12-03,Kids,176282,53.0,Senior
+1295,Customer_1295,India,Tamil Nadu,Male,2003-12-12,Sports,420220,23.0,Young
+1296,Customer_1296,India,Uttar Pradesh,Male,1974-12-22,Movies,115559,51.0,Senior
+1297,Customer_1297,India,Uttar Pradesh,Female,2000-04-29,Series,580843,26.0,Adult
+1298,Customer_1298,India,Tamil Nadu,Male,1968-05-17,Sports,803926,58.0,Senior
+1299,Customer_1299,India,Tamil Nadu,Male,1993-08-30,Series,134701,33.0,Adult
+1300,Customer_1300,India,Telangana,Female,1998-09-18,Documentary,594438,28.0,Adult
+1301,Customer_1301,India,Tamil Nadu,Female,1991-11-02,Movies,473696,35.0,Adult
+1302,Customer_1302,India,Karnataka,Female,2006-12-10,Series,804440,20.0,Young
+1303,Customer_1303,India,Delhi,Male,1999-07-21,Movies,298117,27.0,Adult
+1304,Customer_1304,India,Delhi,Male,1980-01-24,Movies,246509,46.0,Senior
+1305,Customer_1305,India,Tamil Nadu,Male,1993-06-14,Movies,185216,33.0,Adult
+1306,Customer_1306,India,Delhi,Male,1991-01-24,Movies,466680,35.0,Adult
+1307,Customer_1307,India,Maharashtra,Female,1970-09-05,Sports,538776,56.0,Senior
+1308,Customer_1308,India,Telangana,Male,2001-05-30,Kids,927251,25.0,Young
+1309,Customer_1309,India,Maharashtra,Female,1989-03-05,Kids,519283,37.0,Adult
+1310,Customer_1310,India,Karnataka,Female,1998-08-10,Movies,254438,28.0,Adult
+1311,Customer_1311,India,Delhi,Other,1985-04-07,Kids,729113,41.0,Adult
+1312,Customer_1312,India,Maharashtra,Male,1992-01-23,Documentary,155374,34.0,Adult
+1313,Customer_1313,India,Maharashtra,Male,2004-11-24,Series,410760,22.0,Young
+1314,Customer_1314,India,Maharashtra,Male,2003-10-27,Documentary,688119,23.0,Young
+1315,Customer_1315,India,Maharashtra,Male,1968-08-25,Series,328563,58.0,Senior
+1316,Customer_1316,India,Maharashtra,Male,2004-06-02,Sports,635082,22.0,Young
+1317,Customer_1317,India,Maharashtra,Male,1971-10-12,Series,507970,55.0,Senior
+1318,Customer_1318,India,Telangana,Female,1965-10-14,Documentary,956826,61.0,Senior
+1319,Customer_1319,India,Maharashtra,Male,1986-01-12,Documentary,358704,40.0,Adult
+1320,Customer_1320,India,Uttar Pradesh,Female,1992-12-10,Movies,915820,34.0,Adult
+1321,Customer_1321,India,Uttar Pradesh,Male,1972-01-25,Kids,663283,54.0,Senior
+1322,Customer_1322,India,Delhi,Male,1962-10-22,Sports,774486,64.0,Senior
+1323,Customer_1323,India,Maharashtra,Male,2001-07-24,Kids,251907,25.0,Young
+1324,Customer_1324,India,Delhi,Male,1963-08-12,Sports,117241,63.0,Senior
+1325,Customer_1325,India,Tamil Nadu,Male,1964-07-16,Movies,757684,62.0,Senior
+1326,Customer_1326,India,Telangana,Other,2000-07-26,Kids,532347,26.0,Adult
+1327,Customer_1327,India,Tamil Nadu,Male,2004-07-07,Series,377964,22.0,Young
+1328,Customer_1328,India,Delhi,Male,1974-10-30,Sports,906490,52.0,Senior
+1329,Customer_1329,India,Telangana,Female,2003-06-27,Movies,393844,23.0,Young
+1330,Customer_1330,India,Maharashtra,Male,1979-12-17,Movies,490285,47.0,Senior
+1331,Customer_1331,India,Tamil Nadu,Female,2004-01-25,Movies,751777,22.0,Young
+1332,Customer_1332,India,Karnataka,Male,1975-12-03,Kids,965930,51.0,Senior
+1333,Customer_1333,India,Telangana,Female,1996-07-23,Movies,909086,30.0,Adult
+1334,Customer_1334,Other,Tamil Nadu,Male,2002-08-27,Movies,687238,24.0,Young
+1335,Customer_1335,Other,Karnataka,Male,2003-12-25,Kids,199361,22.0,Young
+1336,Customer_1336,India,Telangana,Female,1998-07-01,Kids,198511,28.0,Adult
+1337,Customer_1337,India,Karnataka,Female,1982-08-30,Sports,723572,44.0,Adult
+1338,Customer_1338,India,Tamil Nadu,Male,2003-07-14,Documentary,558344,23.0,Young
+1339,Customer_1339,India,Karnataka,Female,1970-11-25,Series,219794,56.0,Senior
+1340,Customer_1340,India,Uttar Pradesh,Male,1979-10-24,Series,726054,47.0,Senior
+1341,Customer_1341,India,Karnataka,Male,1993-08-10,Sports,948071,33.0,Adult
+1342,Customer_1342,India,Uttar Pradesh,Male,1962-08-12,Documentary,158832,64.0,Senior
+1343,Customer_1343,India,Tamil Nadu,Female,1977-05-13,Kids,843083,49.0,Senior
+1344,Customer_1344,India,Telangana,Male,1976-10-04,Documentary,410184,50.0,Senior
+1345,Customer_1345,Other,Tamil Nadu,Female,1999-02-26,Kids,458006,27.0,Adult
+1346,Customer_1346,India,Tamil Nadu,Male,1975-01-06,Movies,745372,51.0,Senior
+1347,Customer_1347,India,Uttar Pradesh,Female,1981-10-31,Documentary,322190,45.0,Adult
+1348,Customer_1348,India,Maharashtra,Female,1962-09-14,Kids,241364,64.0,Senior
+1349,Customer_1349,India,Telangana,Male,1985-06-25,Series,967474,41.0,Adult
+1350,Customer_1350,India,Karnataka,Male,1976-06-27,Kids,413505,50.0,Senior
+1351,Customer_1351,India,Telangana,Male,1991-08-21,Sports,252625,35.0,Adult
+1352,Customer_1352,India,Karnataka,Female,2005-03-04,Kids,720918,21.0,Young
+1353,Customer_1353,India,Delhi,Male,2001-03-23,Kids,295043,25.0,Young
+1354,Customer_1354,India,Telangana,Female,1967-12-28,Documentary,797986,58.0,Senior
+1355,Customer_1355,India,Delhi,Male,1973-10-14,Documentary,163428,53.0,Senior
+1356,Customer_1356,India,Delhi,Female,1990-07-31,Series,566660,36.0,Adult
+1357,Customer_1357,India,Tamil Nadu,Male,1975-08-07,Sports,462659,51.0,Senior
+1358,Customer_1358,India,Tamil Nadu,Male,2006-10-13,Series,961170,20.0,Young
+1359,Customer_1359,India,Delhi,Other,2005-04-22,Kids,569155,21.0,Young
+1360,Customer_1360,India,Telangana,Male,1984-03-02,Movies,932796,42.0,Adult
+1361,Customer_1361,India,Uttar Pradesh,Female,1978-11-15,Sports,323673,48.0,Senior
+1362,Customer_1362,India,Karnataka,Male,1964-11-03,Series,526092,62.0,Senior
+1363,Customer_1363,India,Karnataka,Male,1972-10-25,Sports,832438,54.0,Senior
+1364,Customer_1364,India,Karnataka,Female,1995-05-29,Documentary,244246,31.0,Adult
+1365,Customer_1365,India,Telangana,Female,1970-04-28,Sports,934961,56.0,Senior
+1366,Customer_1366,India,Maharashtra,Female,1984-11-15,Documentary,795637,42.0,Adult
+1367,Customer_1367,India,Tamil Nadu,Male,1969-10-31,Movies,709191,57.0,Senior
+1368,Customer_1368,India,Telangana,Male,1999-03-01,Sports,318825,27.0,Adult
+1369,Customer_1369,India,Maharashtra,Male,2005-10-19,Documentary,836229,21.0,Young
+1370,Customer_1370,India,Uttar Pradesh,Female,2004-05-20,Series,858538,22.0,Young
+1371,Customer_1371,India,Tamil Nadu,Male,1962-06-02,Documentary,363352,64.0,Senior
+1372,Customer_1372,India,Maharashtra,Male,2003-05-11,Documentary,628429,23.0,Young
+1373,Customer_1373,India,Maharashtra,Male,1964-09-26,Sports,154576,62.0,Senior
+1374,Customer_1374,India,Maharashtra,Male,1974-04-14,Series,454683,52.0,Senior
+1375,Customer_1375,Other,Karnataka,Male,2000-05-30,Kids,235601,26.0,Adult
+1376,Customer_1376,India,Karnataka,Male,1968-02-14,Kids,600744,58.0,Senior
+1377,Customer_1377,India,Uttar Pradesh,Female,2000-06-29,Movies,593950,26.0,Adult
+1378,Customer_1378,India,Delhi,Female,2000-07-14,Documentary,579527,26.0,Adult
+1379,Customer_1379,India,Maharashtra,Male,1981-02-05,Series,709438,45.0,Adult
+1380,Customer_1380,India,Tamil Nadu,Female,1994-01-05,Movies,932258,32.0,Adult
+1381,Customer_1381,India,Delhi,Female,1993-11-25,Documentary,277059,33.0,Adult
+1382,Customer_1382,India,Uttar Pradesh,Male,1998-03-17,Movies,292926,28.0,Adult
+1383,Customer_1383,India,Tamil Nadu,Male,1979-08-26,Sports,293876,47.0,Senior
+1384,Customer_1384,Other,Delhi,Male,2005-10-08,Documentary,935341,21.0,Young
+1385,Customer_1385,India,Maharashtra,Male,1995-12-16,Kids,183393,31.0,Adult
+1386,Customer_1386,India,Uttar Pradesh,Female,1982-02-02,Series,128206,44.0,Adult
+1387,Customer_1387,India,Telangana,Other,1985-02-05,Kids,244400,41.0,Adult
+1388,Customer_1388,India,Uttar Pradesh,Male,1975-07-03,Kids,792282,51.0,Senior
+1389,Customer_1389,India,Karnataka,Female,1997-04-03,Series,621662,29.0,Adult
+1390,Customer_1390,India,Tamil Nadu,Male,1977-11-04,Movies,927700,49.0,Senior
+1391,Customer_1391,India,Telangana,Female,1972-10-20,Documentary,283861,54.0,Senior
+1392,Customer_1392,India,Karnataka,Female,1989-07-12,Movies,454646,37.0,Adult
+1393,Customer_1393,India,Telangana,Male,1995-06-06,Kids,599850,31.0,Adult
+1394,Customer_1394,India,Telangana,Male,1982-01-07,Sports,165760,44.0,Adult
+1395,Customer_1395,India,Karnataka,Female,1980-12-12,Documentary,926680,46.0,Senior
+1396,Customer_1396,India,Delhi,Other,2002-09-30,Documentary,824199,24.0,Young
+1397,Customer_1397,India,Tamil Nadu,Male,1981-07-26,Series,229385,45.0,Adult
+1398,Customer_1398,India,Maharashtra,Male,2000-01-15,Kids,858577,26.0,Adult
+1399,Customer_1399,India,Delhi,Male,1981-05-26,Documentary,503911,45.0,Adult
+1400,Customer_1400,India,Delhi,Female,1965-01-28,Kids,402631,61.0,Senior
+1401,Customer_1401,India,Maharashtra,Female,1982-10-29,Movies,951535,44.0,Adult
+1402,Customer_1402,India,Uttar Pradesh,Female,1972-09-25,Series,566733,54.0,Senior
+1403,Customer_1403,Other,Tamil Nadu,Female,1993-01-19,Kids,304472,33.0,Adult
+1404,Customer_1404,India,Karnataka,Female,1965-06-26,Kids,828521,61.0,Senior
+1405,Customer_1405,India,Uttar Pradesh,Female,1970-06-06,Series,744161,56.0,Senior
+1406,Customer_1406,India,Uttar Pradesh,Male,1965-10-03,Movies,272838,61.0,Senior
+1407,Customer_1407,Other,Maharashtra,Female,1973-08-18,Sports,709630,53.0,Senior
+1408,Customer_1408,India,Tamil Nadu,Male,1977-10-10,Series,666077,49.0,Senior
+1409,Customer_1409,India,Karnataka,Male,1983-05-15,Documentary,347819,43.0,Adult
+1410,Customer_1410,India,Uttar Pradesh,Female,1965-03-27,Kids,487567,61.0,Senior
+1411,Customer_1411,India,Telangana,Female,1968-11-01,Movies,855369,58.0,Senior
+1412,Customer_1412,Other,Telangana,Female,1988-03-28,Sports,256974,38.0,Adult
+1413,Customer_1413,India,Karnataka,Male,2003-02-16,Sports,750099,23.0,Young
+1414,Customer_1414,India,Uttar Pradesh,Female,2006-10-25,Kids,848295,20.0,Young
+1415,Customer_1415,India,Karnataka,Male,1996-06-24,Movies,943073,30.0,Adult
+1416,Customer_1416,India,Maharashtra,Male,2004-03-01,Sports,392212,22.0,Young
+1417,Customer_1417,India,Karnataka,Male,1997-06-20,Sports,339947,29.0,Adult
+1418,Customer_1418,India,Tamil Nadu,Female,2002-01-20,Movies,940982,24.0,Young
+1419,Customer_1419,India,Karnataka,Male,1962-11-11,Documentary,516493,64.0,Senior
+1420,Customer_1420,Other,Uttar Pradesh,Female,2002-09-09,Series,612039,24.0,Young
+1421,Customer_1421,India,Telangana,Male,1978-10-15,Series,561717,48.0,Senior
+1422,Customer_1422,India,Karnataka,Male,1991-03-01,Kids,563058,35.0,Adult
+1423,Customer_1423,India,Karnataka,Female,1999-02-22,Series,662092,27.0,Adult
+1424,Customer_1424,India,Karnataka,Male,1975-06-11,Sports,480974,51.0,Senior
+1425,Customer_1425,India,Telangana,Female,1963-05-02,Sports,452844,63.0,Senior
+1426,Customer_1426,India,Tamil Nadu,Female,1971-06-04,Kids,460603,55.0,Senior
+1427,Customer_1427,India,Maharashtra,Male,1963-02-14,Series,690677,63.0,Senior
+1428,Customer_1428,India,Tamil Nadu,Female,1980-06-08,Movies,836168,46.0,Senior
+1429,Customer_1429,India,Karnataka,Female,1976-09-08,Documentary,599616,50.0,Senior
+1430,Customer_1430,India,Tamil Nadu,Female,2000-05-23,Documentary,709750,26.0,Adult
+1431,Customer_1431,India,Uttar Pradesh,Female,1968-08-24,Sports,471745,58.0,Senior
+1432,Customer_1432,India,Tamil Nadu,Female,1973-05-06,Series,796320,53.0,Senior
+1433,Customer_1433,India,Telangana,Female,1995-07-22,Series,454406,31.0,Adult
+1434,Customer_1434,India,Tamil Nadu,Male,1991-01-09,Movies,478975,35.0,Adult
+1435,Customer_1435,India,Karnataka,Female,1979-07-05,Movies,149727,47.0,Senior
+1436,Customer_1436,Other,Karnataka,Female,2006-05-24,Documentary,335293,20.0,Young
+1437,Customer_1437,India,Karnataka,Female,1970-03-13,Documentary,764590,56.0,Senior
+1438,Customer_1438,India,Delhi,Female,1994-05-12,Documentary,178178,32.0,Adult
+1439,Customer_1439,India,Tamil Nadu,Male,2003-08-10,Sports,301577,23.0,Young
+1440,Customer_1440,Other,Telangana,Female,1992-02-10,Series,798989,34.0,Adult
+1441,Customer_1441,India,Tamil Nadu,Other,1969-05-24,Kids,885839,57.0,Senior
+1442,Customer_1442,India,Karnataka,Male,1994-08-24,Sports,473748,32.0,Adult
+1443,Customer_1443,India,Tamil Nadu,Male,1982-09-24,Documentary,466207,44.0,Adult
+1444,Customer_1444,India,Karnataka,Female,1970-06-21,Movies,558300,56.0,Senior
+1445,Customer_1445,India,Maharashtra,Male,2005-06-18,Movies,793130,21.0,Young
+1446,Customer_1446,India,Telangana,Female,1972-10-21,Kids,522408,54.0,Senior
+1447,Customer_1447,India,Uttar Pradesh,Male,1993-12-30,Movies,256088,32.0,Adult
+1448,Customer_1448,India,Telangana,Male,1975-09-13,Documentary,488023,51.0,Senior
+1449,Customer_1449,India,Karnataka,Female,1998-07-09,Series,329181,28.0,Adult
+1450,Customer_1450,India,Telangana,Female,2000-09-22,Kids,715508,26.0,Adult
+1451,Customer_1451,India,Karnataka,Female,1971-07-13,Series,228431,55.0,Senior
+1452,Customer_1452,India,Uttar Pradesh,Female,1970-08-26,Documentary,647860,56.0,Senior
+1453,Customer_1453,India,Telangana,Female,1962-11-06,Kids,216875,64.0,Senior
+1454,Customer_1454,India,Karnataka,Female,1976-07-11,Kids,974847,50.0,Senior
+1455,Customer_1455,India,Karnataka,Female,1986-01-10,Documentary,676048,40.0,Adult
+1456,Customer_1456,India,Karnataka,Female,1998-03-20,Movies,225013,28.0,Adult
+1457,Customer_1457,India,Uttar Pradesh,Female,1993-09-14,Movies,963007,33.0,Adult
+1458,Customer_1458,India,Delhi,Male,1977-11-01,Series,616166,49.0,Senior
+1459,Customer_1459,India,Tamil Nadu,Male,1991-06-01,Documentary,645970,35.0,Adult
+1460,Customer_1460,India,Telangana,Female,1985-03-27,Documentary,156916,41.0,Adult
+1461,Customer_1461,India,Telangana,Female,1999-06-03,Documentary,268978,27.0,Adult
+1462,Customer_1462,India,Karnataka,Female,1987-03-22,Movies,827125,39.0,Adult
+1463,Customer_1463,India,Uttar Pradesh,Male,1996-04-11,Movies,520841,30.0,Adult
+1464,Customer_1464,India,Maharashtra,Female,2001-12-08,Movies,654679,25.0,Young
+1465,Customer_1465,India,Telangana,Male,2001-01-16,Series,988436,25.0,Young
+1466,Customer_1466,India,Telangana,Female,1983-09-02,Documentary,485540,43.0,Adult
+1467,Customer_1467,India,Telangana,Female,1990-07-02,Movies,442808,36.0,Adult
+1468,Customer_1468,India,Uttar Pradesh,Female,2002-06-26,Kids,822011,24.0,Young
+1469,Customer_1469,India,Karnataka,Female,1983-11-07,Sports,159418,43.0,Adult
+1470,Customer_1470,India,Delhi,Male,1999-08-05,Documentary,509501,27.0,Adult
+1471,Customer_1471,India,Maharashtra,Male,2006-04-14,Documentary,869314,20.0,Young
+1472,Customer_1472,India,Delhi,Female,2001-01-06,Movies,305007,25.0,Young
+1473,Customer_1473,India,Karnataka,Female,1986-10-22,Kids,373604,40.0,Adult
+1474,Customer_1474,India,Karnataka,Male,1964-01-27,Kids,525250,62.0,Senior
+1475,Customer_1475,India,Maharashtra,Male,1996-02-10,Kids,166865,30.0,Adult
+1476,Customer_1476,India,Maharashtra,Male,1994-03-03,Movies,163748,32.0,Adult
+1477,Customer_1477,India,Delhi,Male,1996-01-25,Sports,326295,30.0,Adult
+1478,Customer_1478,Other,Telangana,Male,1991-01-02,Sports,908074,35.0,Adult
+1479,Customer_1479,India,Telangana,Male,1974-09-20,Series,299640,52.0,Senior
+1480,Customer_1480,India,Maharashtra,Female,1992-06-29,Kids,757861,34.0,Adult
+1481,Customer_1481,India,Maharashtra,Male,1977-05-29,Documentary,483464,49.0,Senior
+1482,Customer_1482,India,Karnataka,Male,1966-08-02,Documentary,784283,60.0,Senior
+1483,Customer_1483,India,Telangana,Male,1964-06-05,Series,397175,62.0,Senior
+1484,Customer_1484,India,Maharashtra,Male,1981-08-30,Kids,887043,45.0,Adult
+1485,Customer_1485,India,Karnataka,Female,1974-11-27,Kids,433755,52.0,Senior
+1486,Customer_1486,India,Maharashtra,Male,1965-08-23,Kids,812414,61.0,Senior
+1487,Customer_1487,Other,Delhi,Female,1971-08-08,Kids,848270,55.0,Senior
+1488,Customer_1488,India,Maharashtra,Female,1993-06-28,Documentary,488666,33.0,Adult
+1489,Customer_1489,India,Telangana,Male,2001-01-15,Movies,700237,25.0,Young
+1490,Customer_1490,India,Delhi,Female,2001-10-24,Sports,206772,25.0,Young
+1491,Customer_1491,India,Telangana,Female,1967-04-25,Documentary,546784,59.0,Senior
+1492,Customer_1492,India,Telangana,Male,1981-12-19,Sports,436027,44.0,Adult
+1493,Customer_1493,India,Telangana,Male,1993-08-26,Movies,958966,33.0,Adult
+1494,Customer_1494,India,Maharashtra,Female,1991-06-10,Kids,940675,35.0,Adult
+1495,Customer_1495,India,Tamil Nadu,Female,1994-04-24,Series,805015,32.0,Adult
+1496,Customer_1496,India,Delhi,Female,1970-12-01,Kids,954180,56.0,Senior
+1497,Customer_1497,India,Delhi,Female,1979-06-10,Sports,978323,47.0,Senior
+1498,Customer_1498,India,Telangana,Male,1967-06-07,Sports,791083,59.0,Senior
+1499,Customer_1499,India,Maharashtra,Female,1993-05-29,Sports,634438,33.0,Adult
+1500,Customer_1500,India,Delhi,Male,1985-09-22,Sports,283987,41.0,Adult
+1501,Customer_1501,India,Tamil Nadu,Male,2001-07-03,Series,833858,25.0,Young
+1502,Customer_1502,Other,Uttar Pradesh,Female,1963-04-19,Sports,275004,63.0,Senior
+1503,Customer_1503,India,Uttar Pradesh,Female,1983-12-17,Kids,266681,43.0,Adult
+1504,Customer_1504,India,Delhi,Female,1982-02-09,Sports,891793,44.0,Adult
+1505,Customer_1505,India,Delhi,Male,1988-05-17,Series,202991,38.0,Adult
+1506,Customer_1506,India,Tamil Nadu,Male,1994-10-18,Kids,227724,32.0,Adult
+1507,Customer_1507,India,Maharashtra,Female,1964-04-30,Series,559884,62.0,Senior
+1508,Customer_1508,India,Tamil Nadu,Female,1984-12-27,Movies,625723,41.0,Adult
+1509,Customer_1509,India,Delhi,Female,1976-08-19,Movies,141021,50.0,Senior
+1510,Customer_1510,India,Karnataka,Female,2005-04-20,Series,440426,21.0,Young
+1511,Customer_1511,India,Karnataka,Male,1994-07-27,Documentary,302724,32.0,Adult
+1512,Customer_1512,India,Tamil Nadu,Male,1970-10-28,Kids,371809,56.0,Senior
+1513,Customer_1513,India,Karnataka,Male,2003-01-11,Movies,262777,23.0,Young
+1514,Customer_1514,India,Maharashtra,Male,2002-06-01,Series,709643,24.0,Young
+1515,Customer_1515,India,Maharashtra,Male,1970-07-24,Sports,525690,56.0,Senior
+1516,Customer_1516,India,Karnataka,Female,1993-02-03,Series,963611,33.0,Adult
+1517,Customer_1517,India,Maharashtra,Male,1994-08-30,Series,107476,32.0,Adult
+1518,Customer_1518,India,Tamil Nadu,Male,1981-07-22,Sports,799869,45.0,Adult
+1519,Customer_1519,India,Karnataka,Female,1998-03-19,Movies,918755,28.0,Adult
+1520,Customer_1520,India,Tamil Nadu,Male,2005-01-17,Movies,537545,21.0,Young
+1521,Customer_1521,India,Tamil Nadu,Male,2006-10-11,Series,729419,20.0,Young
+1522,Customer_1522,India,Maharashtra,Female,2003-05-31,Sports,496639,23.0,Young
+1523,Customer_1523,India,Karnataka,Male,1999-11-07,Sports,635532,27.0,Adult
+1524,Customer_1524,India,Telangana,Female,1975-09-04,Movies,916896,51.0,Senior
+1525,Customer_1525,India,Karnataka,Female,1993-07-31,Movies,577201,33.0,Adult
+1526,Customer_1526,India,Maharashtra,Male,2003-10-02,Movies,620295,23.0,Young
+1527,Customer_1527,India,Uttar Pradesh,Female,2006-05-01,Sports,988027,20.0,Young
+1528,Customer_1528,India,Uttar Pradesh,Female,1985-07-10,Movies,546974,41.0,Adult
+1529,Customer_1529,India,Tamil Nadu,Female,1969-03-13,Sports,255866,57.0,Senior
+1530,Customer_1530,India,Maharashtra,Female,1991-09-30,Sports,714551,35.0,Adult
+1531,Customer_1531,India,Telangana,Female,2004-02-09,Sports,723592,22.0,Young
+1532,Customer_1532,India,Telangana,Female,1996-09-20,Movies,313438,30.0,Adult
+1533,Customer_1533,India,Maharashtra,Female,1984-07-09,Movies,755849,42.0,Adult
+1534,Customer_1534,India,Telangana,Male,1998-06-28,Kids,157361,28.0,Adult
+1535,Customer_1535,India,Karnataka,Female,1962-12-23,Documentary,388002,63.0,Senior
+1536,Customer_1536,India,Karnataka,Female,1972-08-24,Movies,869599,54.0,Senior
+1537,Customer_1537,India,Delhi,Female,1991-06-26,Sports,655756,35.0,Adult
+1538,Customer_1538,India,Karnataka,Male,1964-03-09,Sports,646534,62.0,Senior
+1539,Customer_1539,India,Karnataka,Male,1992-05-12,Kids,658856,34.0,Adult
+1540,Customer_1540,India,Tamil Nadu,Male,2000-09-03,Kids,248389,26.0,Adult
+1541,Customer_1541,India,Uttar Pradesh,Male,1964-10-13,Documentary,965188,62.0,Senior
+1542,Customer_1542,India,Delhi,Male,1963-10-28,Movies,368242,63.0,Senior
+1543,Customer_1543,India,Tamil Nadu,Male,1992-12-01,Series,807794,34.0,Adult
+1544,Customer_1544,India,Uttar Pradesh,Male,1980-03-26,Series,990939,46.0,Senior
+1545,Customer_1545,India,Karnataka,Female,1999-03-09,Documentary,316831,27.0,Adult
+1546,Customer_1546,India,Delhi,Male,1978-02-14,Kids,670980,48.0,Senior
+1547,Customer_1547,India,Maharashtra,Female,1975-12-11,Sports,138099,51.0,Senior
+1548,Customer_1548,India,Karnataka,Male,1975-01-20,Series,672500,51.0,Senior
+1549,Customer_1549,India,Tamil Nadu,Male,1981-05-27,Sports,496917,45.0,Adult
+1550,Customer_1550,India,Delhi,Male,1975-04-25,Sports,164947,51.0,Senior
+1551,Customer_1551,India,Delhi,Female,1982-01-07,Sports,704808,44.0,Adult
+1552,Customer_1552,India,Karnataka,Male,1970-02-10,Documentary,972091,56.0,Senior
+1553,Customer_1553,India,Karnataka,Female,1998-11-26,Series,174776,28.0,Adult
+1554,Customer_1554,India,Uttar Pradesh,Female,1985-03-28,Documentary,903503,41.0,Adult
+1555,Customer_1555,India,Karnataka,Male,1988-04-02,Documentary,859185,38.0,Adult
+1556,Customer_1556,India,Maharashtra,Female,1982-12-29,Sports,593003,43.0,Adult
+1557,Customer_1557,India,Maharashtra,Male,2000-08-03,Kids,911239,26.0,Adult
+1558,Customer_1558,India,Delhi,Male,1992-06-01,Movies,378449,34.0,Adult
+1559,Customer_1559,India,Telangana,Male,1964-01-27,Kids,748066,62.0,Senior
+1560,Customer_1560,India,Delhi,Male,2002-03-31,Movies,728249,24.0,Young
+1561,Customer_1561,Other,Karnataka,Female,1978-05-30,Sports,622432,48.0,Senior
+1562,Customer_1562,India,Maharashtra,Female,1977-02-02,Kids,850036,49.0,Senior
+1563,Customer_1563,India,Tamil Nadu,Female,1985-08-22,Documentary,888657,41.0,Adult
+1564,Customer_1564,India,Telangana,Male,2005-06-19,Sports,807508,21.0,Young
+1565,Customer_1565,India,Telangana,Female,2005-06-07,Kids,629545,21.0,Young
+1566,Customer_1566,India,Telangana,Male,1994-08-01,Movies,979341,32.0,Adult
+1567,Customer_1567,India,Tamil Nadu,Male,2002-05-15,Documentary,600003,24.0,Young
+1568,Customer_1568,India,Karnataka,Male,2002-09-28,Series,673169,24.0,Young
+1569,Customer_1569,India,Maharashtra,Female,1999-10-12,Sports,269931,27.0,Adult
+1570,Customer_1570,India,Delhi,Other,1998-05-27,Kids,389102,28.0,Adult
+1571,Customer_1571,India,Maharashtra,Male,1969-04-10,Documentary,914224,57.0,Senior
+1572,Customer_1572,India,Tamil Nadu,Female,1978-04-03,Movies,548134,48.0,Senior
+1573,Customer_1573,India,Delhi,Female,2005-08-11,Movies,560113,21.0,Young
+1574,Customer_1574,India,Tamil Nadu,Female,1978-09-19,Movies,834684,48.0,Senior
+1575,Customer_1575,India,Tamil Nadu,Female,2000-10-30,Series,393466,26.0,Adult
+1576,Customer_1576,India,Delhi,Female,1988-01-17,Series,338808,38.0,Adult
+1577,Customer_1577,India,Uttar Pradesh,Female,2005-04-08,Documentary,107986,21.0,Young
+1578,Customer_1578,India,Telangana,Female,2002-12-03,Documentary,308267,24.0,Young
+1579,Customer_1579,Other,Tamil Nadu,Male,2001-01-06,Movies,560868,25.0,Young
+1580,Customer_1580,India,Maharashtra,Female,1987-06-28,Series,752350,39.0,Adult
+1581,Customer_1581,India,Delhi,Male,1986-02-25,Documentary,396219,40.0,Adult
+1582,Customer_1582,India,Delhi,Female,1991-02-12,Kids,499984,35.0,Adult
+1583,Customer_1583,India,Karnataka,Male,1979-02-02,Sports,299488,47.0,Senior
+1584,Customer_1584,India,Maharashtra,Male,1974-07-31,Movies,834912,52.0,Senior
+1585,Customer_1585,India,Uttar Pradesh,Male,1974-03-17,Movies,572369,52.0,Senior
+1586,Customer_1586,India,Telangana,Male,1980-12-09,Sports,229315,46.0,Senior
+1587,Customer_1587,India,Karnataka,Male,1982-06-12,Series,648613,44.0,Adult
+1588,Customer_1588,India,Maharashtra,Male,1984-11-15,Sports,402126,42.0,Adult
+1589,Customer_1589,India,Karnataka,Male,1996-04-11,Movies,878624,30.0,Adult
+1590,Customer_1590,India,Karnataka,Male,1985-01-29,Sports,341289,41.0,Adult
+1591,Customer_1591,India,Uttar Pradesh,Female,2006-07-11,Sports,878256,20.0,Young
+1592,Customer_1592,India,Delhi,Female,1963-07-11,Series,728080,63.0,Senior
+1593,Customer_1593,India,Maharashtra,Female,1990-05-03,Movies,221830,36.0,Adult
+1594,Customer_1594,India,Telangana,Male,1972-12-19,Documentary,783395,53.0,Senior
+1595,Customer_1595,India,Karnataka,Male,1963-12-16,Series,748532,63.0,Senior
+1596,Customer_1596,India,Maharashtra,Female,1984-08-18,Sports,510401,42.0,Adult
+1597,Customer_1597,India,Telangana,Male,1968-03-22,Kids,244632,58.0,Senior
+1598,Customer_1598,India,Telangana,Male,1985-06-05,Documentary,530225,41.0,Adult
+1599,Customer_1599,India,Uttar Pradesh,Female,2001-01-11,Movies,647754,25.0,Young
+1600,Customer_1600,India,Telangana,Female,2005-10-15,Movies,218828,21.0,Young
+1601,Customer_1601,India,Delhi,Male,2000-11-17,Movies,406971,26.0,Adult
+1602,Customer_1602,India,Tamil Nadu,Female,1964-08-05,Series,731644,62.0,Senior
+1603,Customer_1603,India,Uttar Pradesh,Male,1985-08-12,Sports,597590,41.0,Adult
+1604,Customer_1604,India,Tamil Nadu,Female,1992-08-16,Sports,993084,34.0,Adult
+1605,Customer_1605,India,Uttar Pradesh,Male,1986-12-02,Series,295064,40.0,Adult
+1606,Customer_1606,India,Tamil Nadu,Male,1995-06-21,Series,800128,31.0,Adult
+1607,Customer_1607,Other,Tamil Nadu,Female,1967-10-31,Movies,482900,59.0,Senior
+1608,Customer_1608,India,Karnataka,Male,1962-01-13,Movies,300800,64.0,Senior
+1609,Customer_1609,India,Tamil Nadu,Female,2003-02-28,Documentary,956048,23.0,Young
+1610,Customer_1610,India,Delhi,Male,1974-08-29,Kids,660809,52.0,Senior
+1611,Customer_1611,India,Delhi,Female,1991-11-20,Kids,581886,35.0,Adult
+1612,Customer_1612,India,Telangana,Female,2004-11-06,Kids,365460,22.0,Young
+1613,Customer_1613,India,Uttar Pradesh,Male,1965-07-04,Series,893303,61.0,Senior
+1614,Customer_1614,India,Uttar Pradesh,Female,2004-03-12,Kids,127158,22.0,Young
+1615,Customer_1615,India,Maharashtra,Male,1997-09-20,Kids,203620,29.0,Adult
+1616,Customer_1616,India,Tamil Nadu,Male,2005-10-31,Kids,261840,21.0,Young
+1617,Customer_1617,India,Tamil Nadu,Male,1985-10-14,Movies,687709,41.0,Adult
+1618,Customer_1618,India,Maharashtra,Female,1980-01-06,Movies,192334,46.0,Senior
+1619,Customer_1619,Other,Karnataka,Female,1992-07-22,Series,817445,34.0,Adult
+1620,Customer_1620,India,Karnataka,Female,2003-10-05,Series,276339,23.0,Young
+1621,Customer_1621,India,Tamil Nadu,Female,2001-10-03,Kids,708823,25.0,Young
+1622,Customer_1622,India,Delhi,Female,1965-01-02,Sports,816043,61.0,Senior
+1623,Customer_1623,India,Uttar Pradesh,Male,1970-09-26,Kids,890732,56.0,Senior
+1624,Customer_1624,India,Delhi,Female,1964-11-05,Kids,363548,62.0,Senior
+1625,Customer_1625,India,Uttar Pradesh,Female,1983-02-09,Kids,167230,43.0,Adult
+1626,Customer_1626,India,Maharashtra,Male,1982-06-04,Movies,781335,44.0,Adult
+1627,Customer_1627,India,Tamil Nadu,Female,1971-08-20,Sports,503836,55.0,Senior
+1628,Customer_1628,India,Karnataka,Male,1979-04-01,Sports,953975,47.0,Senior
+1629,Customer_1629,India,Delhi,Male,1987-05-09,Documentary,269323,39.0,Adult
+1630,Customer_1630,India,Tamil Nadu,Male,1993-11-07,Documentary,616845,33.0,Adult
+1631,Customer_1631,India,Uttar Pradesh,Male,1985-02-22,Series,207230,41.0,Adult
+1632,Customer_1632,India,Tamil Nadu,Male,2004-02-07,Movies,536867,22.0,Young
+1633,Customer_1633,India,Karnataka,Female,1998-04-29,Series,100929,28.0,Adult
+1634,Customer_1634,India,Maharashtra,Female,1973-10-25,Documentary,775113,53.0,Senior
+1635,Customer_1635,Other,Karnataka,Female,1967-12-11,Series,644397,59.0,Senior
+1636,Customer_1636,India,Karnataka,Male,2002-05-27,Sports,187381,24.0,Young
+1637,Customer_1637,India,Telangana,Male,2002-08-15,Series,549525,24.0,Young
+1638,Customer_1638,India,Telangana,Male,2003-02-17,Documentary,485390,23.0,Young
+1639,Customer_1639,India,Tamil Nadu,Female,1971-05-20,Series,706282,55.0,Senior
+1640,Customer_1640,India,Tamil Nadu,Male,1992-12-25,Kids,548941,33.0,Adult
+1641,Customer_1641,India,Tamil Nadu,Female,1992-04-13,Sports,513078,34.0,Adult
+1642,Customer_1642,India,Tamil Nadu,Female,2006-06-02,Documentary,847945,20.0,Young
+1643,Customer_1643,India,Karnataka,Female,1963-03-30,Kids,567163,63.0,Senior
+1644,Customer_1644,India,Maharashtra,Female,1987-06-17,Sports,832795,39.0,Adult
+1645,Customer_1645,India,Telangana,Male,1971-02-12,Sports,896805,55.0,Senior
+1646,Customer_1646,India,Tamil Nadu,Female,1975-02-26,Movies,863437,51.0,Senior
+1647,Customer_1647,India,Karnataka,Female,2000-08-08,Sports,959990,26.0,Adult
+1648,Customer_1648,India,Delhi,Female,1970-12-10,Movies,728084,56.0,Senior
+1649,Customer_1649,India,Telangana,Female,1982-03-26,Documentary,605583,44.0,Adult
+1650,Customer_1650,India,Karnataka,Female,1979-10-21,Movies,577499,47.0,Senior
+1651,Customer_1651,India,Maharashtra,Other,1997-12-20,Documentary,284050,28.0,Adult
+1652,Customer_1652,India,Uttar Pradesh,Male,1968-11-23,Series,845090,58.0,Senior
+1653,Customer_1653,India,Telangana,Female,1965-01-30,Kids,723946,61.0,Senior
+1654,Customer_1654,India,Maharashtra,Female,1988-09-12,Sports,885953,38.0,Adult
+1655,Customer_1655,India,Tamil Nadu,Male,2002-10-27,Sports,731337,24.0,Young
+1656,Customer_1656,India,Maharashtra,Female,1968-10-22,Sports,532435,58.0,Senior
+1657,Customer_1657,India,Tamil Nadu,Male,1967-01-27,Series,365714,59.0,Senior
+1658,Customer_1658,India,Maharashtra,Female,1984-03-15,Sports,987094,42.0,Adult
+1659,Customer_1659,India,Telangana,Male,1980-12-07,Movies,760251,46.0,Senior
+1660,Customer_1660,India,Maharashtra,Male,1996-12-12,Kids,887335,30.0,Adult
+1661,Customer_1661,India,Maharashtra,Female,2003-12-11,Documentary,626507,23.0,Young
+1662,Customer_1662,India,Uttar Pradesh,Male,1964-07-09,Movies,559422,62.0,Senior
+1663,Customer_1663,India,Karnataka,Male,1985-04-05,Documentary,130873,41.0,Adult
+1664,Customer_1664,India,Karnataka,Male,1994-08-12,Sports,162358,32.0,Adult
+1665,Customer_1665,India,Maharashtra,Male,1975-10-21,Movies,736086,51.0,Senior
+1666,Customer_1666,India,Telangana,Female,2005-10-19,Series,302042,21.0,Young
+1667,Customer_1667,India,Tamil Nadu,Female,2003-05-20,Documentary,173803,23.0,Young
+1668,Customer_1668,India,Uttar Pradesh,Male,1996-01-25,Movies,798757,30.0,Adult
+1669,Customer_1669,India,Maharashtra,Female,1986-09-18,Sports,658476,40.0,Adult
+1670,Customer_1670,India,Maharashtra,Male,1990-06-28,Kids,200038,36.0,Adult
+1671,Customer_1671,India,Karnataka,Female,1998-07-21,Sports,549879,28.0,Adult
+1672,Customer_1672,India,Telangana,Male,1991-03-07,Movies,522819,35.0,Adult
+1673,Customer_1673,India,Uttar Pradesh,Male,1991-12-18,Series,103342,35.0,Adult
+1674,Customer_1674,India,Telangana,Male,1983-05-21,Documentary,644366,43.0,Adult
+1675,Customer_1675,India,Telangana,Female,1981-09-02,Kids,457019,45.0,Adult
+1676,Customer_1676,India,Maharashtra,Male,1967-04-07,Documentary,890511,59.0,Senior
+1677,Customer_1677,India,Uttar Pradesh,Male,1970-09-12,Movies,204151,56.0,Senior
+1678,Customer_1678,India,Delhi,Female,1993-10-31,Kids,862401,33.0,Adult
+1679,Customer_1679,India,Karnataka,Female,1966-05-21,Documentary,105780,60.0,Senior
+1680,Customer_1680,India,Maharashtra,Male,1983-07-24,Documentary,787849,43.0,Adult
+1681,Customer_1681,India,Karnataka,Female,1998-07-16,Kids,804329,28.0,Adult
+1682,Customer_1682,India,Karnataka,Female,1991-09-07,Documentary,466924,35.0,Adult
+1683,Customer_1683,India,Karnataka,Male,1973-08-15,Sports,352496,53.0,Senior
+1684,Customer_1684,India,Delhi,Female,1970-01-09,Series,228024,56.0,Senior
+1685,Customer_1685,India,Telangana,Male,1990-02-26,Series,405942,36.0,Adult
+1686,Customer_1686,India,Maharashtra,Female,1999-11-22,Series,702683,27.0,Adult
+1687,Customer_1687,India,Delhi,Male,1998-05-08,Documentary,752391,28.0,Adult
+1688,Customer_1688,India,Uttar Pradesh,Female,2002-04-28,Documentary,263159,24.0,Young
+1689,Customer_1689,India,Tamil Nadu,Male,1975-07-23,Movies,110025,51.0,Senior
+1690,Customer_1690,India,Delhi,Male,1984-05-11,Series,605182,42.0,Adult
+1691,Customer_1691,India,Maharashtra,Female,1986-09-09,Movies,622706,40.0,Adult
+1692,Customer_1692,India,Uttar Pradesh,Male,1976-10-06,Series,982609,50.0,Senior
+1693,Customer_1693,India,Maharashtra,Female,1969-09-18,Series,785201,57.0,Senior
+1694,Customer_1694,India,Maharashtra,Other,1971-03-16,Sports,595278,55.0,Senior
+1695,Customer_1695,India,Uttar Pradesh,Female,2000-10-23,Kids,632651,26.0,Adult
+1696,Customer_1696,India,Delhi,Male,1980-06-18,Sports,681000,46.0,Senior
+1697,Customer_1697,India,Tamil Nadu,Female,1967-04-17,Movies,506559,59.0,Senior
+1698,Customer_1698,India,Telangana,Male,1972-03-06,Sports,709817,54.0,Senior
+1699,Customer_1699,Other,Telangana,Male,1992-03-01,Documentary,275899,34.0,Adult
+1700,Customer_1700,India,Maharashtra,Female,1989-04-26,Movies,847348,37.0,Adult
+1701,Customer_1701,India,Maharashtra,Female,1966-12-12,Series,875509,60.0,Senior
+1702,Customer_1702,Other,Maharashtra,Female,2005-07-02,Series,491482,21.0,Young
+1703,Customer_1703,India,Karnataka,Male,1983-05-08,Kids,511005,43.0,Adult
+1704,Customer_1704,India,Uttar Pradesh,Female,2001-10-04,Movies,547758,25.0,Young
+1705,Customer_1705,India,Maharashtra,Female,1966-10-01,Movies,835632,60.0,Senior
+1706,Customer_1706,Other,Delhi,Male,2005-03-27,Series,258374,21.0,Young
+1707,Customer_1707,India,Tamil Nadu,Female,2005-12-04,Movies,407370,21.0,Young
+1708,Customer_1708,India,Tamil Nadu,Male,1992-03-09,Documentary,653211,34.0,Adult
+1709,Customer_1709,India,Delhi,Male,1997-12-23,Sports,724071,28.0,Adult
+1710,Customer_1710,India,Delhi,Female,1984-09-11,Series,366181,42.0,Adult
+1711,Customer_1711,India,Uttar Pradesh,Female,1993-07-04,Movies,205459,33.0,Adult
+1712,Customer_1712,India,Telangana,Male,1990-12-15,Documentary,556861,36.0,Adult
+1713,Customer_1713,Other,Tamil Nadu,Male,1981-07-29,Series,674698,45.0,Adult
+1714,Customer_1714,India,Uttar Pradesh,Male,1981-10-08,Movies,789900,45.0,Adult
+1715,Customer_1715,India,Tamil Nadu,Female,1964-12-07,Sports,102672,62.0,Senior
+1716,Customer_1716,India,Karnataka,Male,1985-05-13,Movies,115812,41.0,Adult
+1717,Customer_1717,India,Delhi,Male,1981-08-09,Movies,447850,45.0,Adult
+1718,Customer_1718,India,Karnataka,Other,1976-06-28,Documentary,607523,50.0,Senior
+1719,Customer_1719,India,Telangana,Male,1999-02-22,Series,103209,27.0,Adult
+1720,Customer_1720,India,Uttar Pradesh,Female,1976-12-26,Kids,256100,49.0,Senior
+1721,Customer_1721,India,Delhi,Male,1968-03-21,Sports,477016,58.0,Senior
+1722,Customer_1722,India,Delhi,Female,1992-09-03,Documentary,351444,34.0,Adult
+1723,Customer_1723,India,Karnataka,Male,1998-12-16,Documentary,739489,28.0,Adult
+1724,Customer_1724,India,Uttar Pradesh,Male,1991-05-30,Documentary,131241,35.0,Adult
+1725,Customer_1725,India,Karnataka,Male,1994-08-11,Kids,899506,32.0,Adult
+1726,Customer_1726,India,Karnataka,Female,1980-08-30,Documentary,252516,46.0,Senior
+1727,Customer_1727,India,Maharashtra,Female,1968-02-20,Documentary,496575,58.0,Senior
+1728,Customer_1728,India,Karnataka,Male,1980-02-27,Documentary,987965,46.0,Senior
+1729,Customer_1729,India,Delhi,Male,2001-05-02,Series,696395,25.0,Young
+1730,Customer_1730,India,Delhi,Female,1992-10-29,Documentary,998669,34.0,Adult
+1731,Customer_1731,India,Maharashtra,Male,1975-12-24,Kids,117697,50.0,Senior
+1732,Customer_1732,India,Karnataka,Male,1992-02-15,Documentary,747862,34.0,Adult
+1733,Customer_1733,India,Karnataka,Female,1980-08-10,Documentary,168128,46.0,Senior
+1734,Customer_1734,India,Maharashtra,Male,1975-10-08,Movies,650670,51.0,Senior
+1735,Customer_1735,India,Karnataka,Male,1992-03-05,Series,393354,34.0,Adult
+1736,Customer_1736,India,Telangana,Male,1977-11-12,Movies,799305,49.0,Senior
+1737,Customer_1737,India,Karnataka,Male,1989-01-27,Movies,211917,37.0,Adult
+1738,Customer_1738,India,Maharashtra,Female,2000-11-26,Sports,906897,26.0,Adult
+1739,Customer_1739,India,Maharashtra,Female,1990-03-29,Series,532683,36.0,Adult
+1740,Customer_1740,India,Maharashtra,Female,1987-02-22,Series,567374,39.0,Adult
+1741,Customer_1741,India,Karnataka,Male,2006-11-14,Kids,613998,20.0,Young
+1742,Customer_1742,India,Karnataka,Female,1966-11-01,Documentary,131755,60.0,Senior
+1743,Customer_1743,India,Tamil Nadu,Male,1983-03-29,Series,379368,43.0,Adult
+1744,Customer_1744,India,Karnataka,Female,2005-05-06,Sports,738455,21.0,Young
+1745,Customer_1745,India,Delhi,Male,1967-12-12,Documentary,964743,59.0,Senior
+1746,Customer_1746,India,Delhi,Female,1968-07-09,Sports,986141,58.0,Senior
+1747,Customer_1747,India,Maharashtra,Male,2006-06-09,Kids,582131,20.0,Young
+1748,Customer_1748,India,Delhi,Male,1999-08-22,Documentary,332247,27.0,Adult
+1749,Customer_1749,India,Tamil Nadu,Male,1990-08-14,Documentary,529814,36.0,Adult
+1750,Customer_1750,India,Tamil Nadu,Male,1984-03-02,Sports,517118,42.0,Adult
+1751,Customer_1751,India,Maharashtra,Male,1974-05-05,Documentary,457516,52.0,Senior
+1752,Customer_1752,India,Maharashtra,Female,1987-11-24,Kids,425146,39.0,Adult
+1753,Customer_1753,India,Maharashtra,Female,1979-06-21,Movies,881497,47.0,Senior
+1754,Customer_1754,India,Delhi,Male,2006-07-10,Movies,451420,20.0,Young
+1755,Customer_1755,India,Telangana,Female,1977-05-13,Series,126332,49.0,Senior
+1756,Customer_1756,India,Maharashtra,Female,1965-10-24,Sports,749259,61.0,Senior
+1757,Customer_1757,India,Maharashtra,Female,1983-04-26,Documentary,698564,43.0,Adult
+1758,Customer_1758,Other,Uttar Pradesh,Female,1986-07-09,Series,440563,40.0,Adult
+1759,Customer_1759,India,Karnataka,Female,1993-08-13,Kids,666992,33.0,Adult
+1760,Customer_1760,India,Delhi,Female,1964-01-25,Sports,946974,62.0,Senior
+1761,Customer_1761,India,Telangana,Female,2005-06-26,Sports,931977,21.0,Young
+1762,Customer_1762,India,Karnataka,Female,1994-01-31,Movies,810691,32.0,Adult
+1763,Customer_1763,India,Karnataka,Male,2000-09-27,Sports,625007,26.0,Adult
+1764,Customer_1764,India,Karnataka,Male,1968-01-09,Sports,124882,58.0,Senior
+1765,Customer_1765,India,Uttar Pradesh,Male,1985-04-11,Documentary,560988,41.0,Adult
+1766,Customer_1766,India,Karnataka,Female,1965-07-01,Sports,836693,61.0,Senior
+1767,Customer_1767,Other,Karnataka,Male,1977-01-24,Sports,860405,49.0,Senior
+1768,Customer_1768,India,Karnataka,Female,1981-12-09,Sports,795570,45.0,Adult
+1769,Customer_1769,India,Karnataka,Female,1983-09-16,Series,987853,43.0,Adult
+1770,Customer_1770,India,Telangana,Other,1997-11-12,Documentary,564843,29.0,Adult
+1771,Customer_1771,India,Maharashtra,Male,1981-09-14,Kids,198732,45.0,Adult
+1772,Customer_1772,India,Delhi,Female,1976-02-29,Movies,547135,50.0,Senior
+1773,Customer_1773,India,Telangana,Female,1963-07-27,Kids,386842,63.0,Senior
+1774,Customer_1774,India,Tamil Nadu,Male,1982-04-17,Sports,851973,44.0,Adult
+1775,Customer_1775,India,Karnataka,Female,1964-10-04,Kids,799423,62.0,Senior
+1776,Customer_1776,India,Tamil Nadu,Male,1964-07-03,Movies,482306,62.0,Senior
+1777,Customer_1777,India,Telangana,Female,1983-06-25,Documentary,449417,43.0,Adult
+1778,Customer_1778,India,Karnataka,Male,1987-03-23,Kids,243515,39.0,Adult
+1779,Customer_1779,India,Tamil Nadu,Male,2000-07-24,Movies,138849,26.0,Adult
+1780,Customer_1780,India,Tamil Nadu,Male,1994-11-26,Documentary,381608,32.0,Adult
+1781,Customer_1781,India,Maharashtra,Male,1967-06-12,Movies,316915,59.0,Senior
+1782,Customer_1782,India,Uttar Pradesh,Male,2000-10-04,Kids,338681,26.0,Adult
+1783,Customer_1783,India,Delhi,Female,1989-02-14,Documentary,998624,37.0,Adult
+1784,Customer_1784,India,Telangana,Male,1975-07-24,Kids,712952,51.0,Senior
+1785,Customer_1785,India,Uttar Pradesh,Male,1996-02-27,Kids,596251,30.0,Adult
+1786,Customer_1786,India,Maharashtra,Female,1963-03-05,Sports,260985,63.0,Senior
+1787,Customer_1787,India,Tamil Nadu,Female,1977-10-09,Series,857030,49.0,Senior
+1788,Customer_1788,India,Maharashtra,Female,2005-09-14,Documentary,680294,21.0,Young
+1789,Customer_1789,India,Tamil Nadu,Female,1995-11-12,Movies,563332,31.0,Adult
+1790,Customer_1790,India,Telangana,Male,1973-09-06,Sports,519369,53.0,Senior
+1791,Customer_1791,India,Karnataka,Female,1968-02-29,Movies,597310,58.0,Senior
+1792,Customer_1792,India,Maharashtra,Male,1965-04-18,Kids,855693,61.0,Senior
+1793,Customer_1793,India,Maharashtra,Female,1968-09-13,Sports,748113,58.0,Senior
+1794,Customer_1794,India,Karnataka,Other,2003-08-13,Series,536498,23.0,Young
+1795,Customer_1795,India,Karnataka,Female,1974-03-01,Series,700860,52.0,Senior
+1796,Customer_1796,India,Maharashtra,Female,2002-01-09,Sports,936822,24.0,Young
+1797,Customer_1797,India,Karnataka,Female,2003-07-15,Documentary,393616,23.0,Young
+1798,Customer_1798,India,Karnataka,Male,1975-11-11,Kids,910421,51.0,Senior
+1799,Customer_1799,India,Tamil Nadu,Female,1985-06-23,Series,646111,41.0,Adult
+1800,Customer_1800,India,Telangana,Female,1977-11-03,Kids,266758,49.0,Senior
+1801,Customer_1801,India,Tamil Nadu,Other,1968-09-08,Movies,970256,58.0,Senior
+1802,Customer_1802,India,Maharashtra,Male,2003-11-19,Kids,717549,23.0,Young
+1803,Customer_1803,India,Uttar Pradesh,Male,1983-04-04,Movies,447340,43.0,Adult
+1804,Customer_1804,India,Telangana,Female,1969-06-15,Movies,293162,57.0,Senior
+1805,Customer_1805,India,Karnataka,Male,1987-03-07,Movies,924205,39.0,Adult
+1806,Customer_1806,India,Karnataka,Male,1983-06-10,Sports,840973,43.0,Adult
+1807,Customer_1807,India,Telangana,Male,1984-08-03,Kids,140066,42.0,Adult
+1808,Customer_1808,India,Karnataka,Female,1966-03-08,Sports,672150,60.0,Senior
+1809,Customer_1809,India,Delhi,Male,2004-09-25,Documentary,203156,22.0,Young
+1810,Customer_1810,India,Uttar Pradesh,Male,1967-06-30,Series,364705,59.0,Senior
+1811,Customer_1811,India,Karnataka,Male,1970-04-07,Movies,611215,56.0,Senior
+1812,Customer_1812,India,Karnataka,Female,1970-06-10,Series,324211,56.0,Senior
+1813,Customer_1813,India,Uttar Pradesh,Female,1988-06-09,Sports,561241,38.0,Adult
+1814,Customer_1814,India,Telangana,Male,1983-10-12,Sports,486619,43.0,Adult
+1815,Customer_1815,India,Karnataka,Male,1990-05-21,Series,623348,36.0,Adult
+1816,Customer_1816,India,Uttar Pradesh,Female,1995-08-29,Documentary,820649,31.0,Adult
+1817,Customer_1817,India,Uttar Pradesh,Male,1967-08-11,Series,239664,59.0,Senior
+1818,Customer_1818,India,Delhi,Female,1984-03-23,Sports,816544,42.0,Adult
+1819,Customer_1819,India,Telangana,Male,1974-06-14,Documentary,300130,52.0,Senior
+1820,Customer_1820,India,Maharashtra,Female,2002-06-12,Documentary,130038,24.0,Young
+1821,Customer_1821,India,Karnataka,Male,1971-07-02,Sports,501778,55.0,Senior
+1822,Customer_1822,India,Telangana,Female,1977-05-08,Kids,372058,49.0,Senior
+1823,Customer_1823,India,Maharashtra,Male,1962-02-12,Kids,266075,64.0,Senior
+1824,Customer_1824,India,Telangana,Female,2000-12-14,Documentary,480565,26.0,Adult
+1825,Customer_1825,India,Tamil Nadu,Other,1982-09-10,Sports,881970,44.0,Adult
+1826,Customer_1826,India,Karnataka,Female,1983-12-28,Sports,627023,42.0,Adult
+1827,Customer_1827,India,Telangana,Male,1982-10-07,Series,755052,44.0,Adult
+1828,Customer_1828,India,Maharashtra,Male,2004-07-13,Movies,234574,22.0,Young
+1829,Customer_1829,India,Uttar Pradesh,Female,1985-09-13,Sports,168245,41.0,Adult
+1830,Customer_1830,India,Maharashtra,Female,1993-07-05,Movies,401754,33.0,Adult
+1831,Customer_1831,India,Telangana,Male,1979-03-20,Movies,796979,47.0,Senior
+1832,Customer_1832,Other,Delhi,Male,1996-07-17,Documentary,897036,30.0,Adult
+1833,Customer_1833,India,Maharashtra,Male,1987-06-01,Movies,191571,39.0,Adult
+1834,Customer_1834,India,Telangana,Female,1979-02-04,Series,528892,47.0,Senior
+1835,Customer_1835,India,Tamil Nadu,Female,2004-02-06,Series,456856,22.0,Young
+1836,Customer_1836,India,Delhi,Female,1971-08-07,Movies,769728,55.0,Senior
+1837,Customer_1837,India,Tamil Nadu,Female,1974-10-17,Kids,284953,52.0,Senior
+1838,Customer_1838,India,Uttar Pradesh,Male,2004-05-26,Kids,536300,22.0,Young
+1839,Customer_1839,India,Maharashtra,Male,2004-01-25,Documentary,864830,22.0,Young
+1840,Customer_1840,India,Delhi,Male,1968-09-28,Documentary,518483,58.0,Senior
+1841,Customer_1841,India,Karnataka,Female,1994-03-28,Sports,803149,32.0,Adult
+1842,Customer_1842,India,Tamil Nadu,Male,1968-04-08,Kids,659732,58.0,Senior
+1843,Customer_1843,India,Delhi,Male,1984-07-11,Documentary,637660,42.0,Adult
+1844,Customer_1844,India,Maharashtra,Male,1991-08-03,Series,333427,35.0,Adult
+1845,Customer_1845,India,Karnataka,Male,1994-09-04,Documentary,993238,32.0,Adult
+1846,Customer_1846,India,Uttar Pradesh,Female,1977-05-05,Kids,324821,49.0,Senior
+1847,Customer_1847,India,Maharashtra,Male,2002-01-16,Documentary,937890,24.0,Young
+1848,Customer_1848,India,Telangana,Male,1988-11-15,Movies,990417,38.0,Adult
+1849,Customer_1849,India,Karnataka,Female,1991-06-05,Sports,560247,35.0,Adult
+1850,Customer_1850,India,Uttar Pradesh,Male,2000-01-17,Movies,882091,26.0,Adult
+1851,Customer_1851,India,Karnataka,Male,1991-02-10,Sports,743580,35.0,Adult
+1852,Customer_1852,India,Karnataka,Male,1983-03-16,Kids,763978,43.0,Adult
+1853,Customer_1853,India,Tamil Nadu,Female,1976-07-05,Movies,161659,50.0,Senior
+1854,Customer_1854,India,Uttar Pradesh,Male,2003-02-04,Kids,223429,23.0,Young
+1855,Customer_1855,India,Karnataka,Female,1967-09-30,Sports,162656,59.0,Senior
+1856,Customer_1856,Other,Delhi,Female,1967-06-23,Series,127202,59.0,Senior
+1857,Customer_1857,India,Tamil Nadu,Female,1975-11-11,Series,852378,51.0,Senior
+1858,Customer_1858,India,Uttar Pradesh,Male,1965-05-31,Movies,257871,61.0,Senior
+1859,Customer_1859,India,Maharashtra,Female,1987-09-25,Movies,105701,39.0,Adult
+1860,Customer_1860,India,Delhi,Male,1970-01-12,Sports,943956,56.0,Senior
+1861,Customer_1861,India,Tamil Nadu,Male,1974-04-10,Movies,350880,52.0,Senior
+1862,Customer_1862,Other,Tamil Nadu,Female,1981-09-06,Documentary,834659,45.0,Adult
+1863,Customer_1863,Other,Tamil Nadu,Male,1998-11-27,Series,964469,28.0,Adult
+1864,Customer_1864,India,Delhi,Male,1981-11-26,Kids,570767,45.0,Adult
+1865,Customer_1865,India,Karnataka,Male,1966-06-12,Kids,934047,60.0,Senior
+1866,Customer_1866,India,Uttar Pradesh,Male,1962-09-13,Sports,971901,64.0,Senior
+1867,Customer_1867,India,Tamil Nadu,Male,1986-10-30,Kids,229860,40.0,Adult
+1868,Customer_1868,India,Tamil Nadu,Female,1995-10-31,Movies,231923,31.0,Adult
+1869,Customer_1869,India,Karnataka,Female,1973-05-13,Series,432944,53.0,Senior
+1870,Customer_1870,India,Karnataka,Male,2003-07-25,Documentary,603234,23.0,Young
+1871,Customer_1871,India,Tamil Nadu,Female,2000-03-08,Series,807432,26.0,Adult
+1872,Customer_1872,India,Karnataka,Male,1981-09-16,Documentary,264899,45.0,Adult
+1873,Customer_1873,Other,Uttar Pradesh,Male,1962-06-13,Kids,274061,64.0,Senior
+1874,Customer_1874,Other,Maharashtra,Male,1992-03-11,Series,375785,34.0,Adult
+1875,Customer_1875,India,Telangana,Male,1987-01-16,Sports,344254,39.0,Adult
+1876,Customer_1876,India,Uttar Pradesh,Male,1992-06-25,Series,946120,34.0,Adult
+1877,Customer_1877,India,Maharashtra,Male,1987-03-03,Kids,456391,39.0,Adult
+1878,Customer_1878,India,Maharashtra,Male,2006-08-29,Kids,881449,20.0,Young
+1879,Customer_1879,India,Telangana,Female,1980-03-26,Kids,150294,46.0,Senior
+1880,Customer_1880,India,Telangana,Male,1980-03-01,Sports,191618,46.0,Senior
+1881,Customer_1881,India,Maharashtra,Male,1992-10-14,Sports,823251,34.0,Adult
+1882,Customer_1882,India,Telangana,Male,1995-02-08,Series,324589,31.0,Adult
+1883,Customer_1883,India,Uttar Pradesh,Female,1972-09-23,Series,174359,54.0,Senior
+1884,Customer_1884,India,Delhi,Male,1998-07-13,Documentary,635056,28.0,Adult
+1885,Customer_1885,India,Karnataka,Female,2004-11-10,Kids,232555,22.0,Young
+1886,Customer_1886,India,Maharashtra,Male,2005-02-27,Series,155217,21.0,Young
+1887,Customer_1887,India,Maharashtra,Male,1967-04-30,Sports,465504,59.0,Senior
+1888,Customer_1888,India,Karnataka,Female,1990-08-05,Kids,595075,36.0,Adult
+1889,Customer_1889,India,Karnataka,Male,2002-05-26,Series,574623,24.0,Young
+1890,Customer_1890,India,Telangana,Male,1967-06-14,Documentary,626041,59.0,Senior
+1891,Customer_1891,India,Maharashtra,Male,2000-04-17,Movies,121263,26.0,Adult
+1892,Customer_1892,India,Uttar Pradesh,Other,1991-11-03,Series,361870,35.0,Adult
+1893,Customer_1893,India,Maharashtra,Female,2006-01-18,Series,409116,20.0,Young
+1894,Customer_1894,India,Karnataka,Female,1976-06-10,Movies,363810,50.0,Senior
+1895,Customer_1895,India,Tamil Nadu,Other,1975-07-13,Sports,603143,51.0,Senior
+1896,Customer_1896,India,Uttar Pradesh,Male,1972-12-15,Documentary,306171,54.0,Senior
+1897,Customer_1897,India,Maharashtra,Female,1995-02-24,Movies,668793,31.0,Adult
+1898,Customer_1898,India,Karnataka,Male,1992-03-22,Movies,942107,34.0,Adult
+1899,Customer_1899,India,Karnataka,Female,1964-10-16,Movies,694676,62.0,Senior
+1900,Customer_1900,India,Delhi,Male,1970-01-11,Movies,449983,56.0,Senior
+1901,Customer_1901,India,Delhi,Male,2005-04-22,Series,491247,21.0,Young
+1902,Customer_1902,India,Maharashtra,Female,1975-11-12,Series,626741,51.0,Senior
+1903,Customer_1903,India,Karnataka,Male,1970-06-06,Documentary,751571,56.0,Senior
+1904,Customer_1904,India,Delhi,Other,1981-10-30,Series,371416,45.0,Adult
+1905,Customer_1905,India,Uttar Pradesh,Male,1978-03-15,Series,134572,48.0,Senior
+1906,Customer_1906,India,Telangana,Female,2006-12-07,Kids,732396,20.0,Young
+1907,Customer_1907,India,Delhi,Female,2005-08-17,Sports,695386,21.0,Young
+1908,Customer_1908,India,Karnataka,Male,2005-05-26,Documentary,191297,21.0,Young
+1909,Customer_1909,India,Maharashtra,Female,1999-10-30,Movies,663900,27.0,Adult
+1910,Customer_1910,India,Maharashtra,Female,1962-06-03,Kids,164477,64.0,Senior
+1911,Customer_1911,India,Tamil Nadu,Female,1978-06-14,Sports,678785,48.0,Senior
+1912,Customer_1912,India,Uttar Pradesh,Male,1971-10-19,Sports,769854,55.0,Senior
+1913,Customer_1913,India,Uttar Pradesh,Female,1993-09-08,Movies,113967,33.0,Adult
+1914,Customer_1914,India,Uttar Pradesh,Female,1964-10-25,Series,754000,62.0,Senior
+1915,Customer_1915,India,Uttar Pradesh,Male,1998-01-12,Sports,208402,28.0,Adult
+1916,Customer_1916,India,Uttar Pradesh,Male,1966-05-27,Kids,338500,60.0,Senior
+1917,Customer_1917,India,Karnataka,Male,2005-08-05,Movies,734358,21.0,Young
+1918,Customer_1918,India,Karnataka,Female,2006-01-22,Series,419541,20.0,Young
+1919,Customer_1919,India,Maharashtra,Male,2003-06-07,Kids,979331,23.0,Young
+1920,Customer_1920,India,Delhi,Female,1971-05-15,Kids,961533,55.0,Senior
+1921,Customer_1921,India,Karnataka,Other,1995-05-26,Documentary,988215,31.0,Adult
+1922,Customer_1922,India,Tamil Nadu,Male,1986-09-09,Series,193897,40.0,Adult
+1923,Customer_1923,India,Telangana,Male,1985-10-13,Kids,258658,41.0,Adult
+1924,Customer_1924,India,Delhi,Female,1971-06-22,Sports,264832,55.0,Senior
+1925,Customer_1925,India,Karnataka,Male,1991-04-19,Kids,626813,35.0,Adult
+1926,Customer_1926,India,Maharashtra,Female,2006-09-04,Series,487034,20.0,Young
+1927,Customer_1927,India,Karnataka,Female,1989-08-07,Sports,771270,37.0,Adult
+1928,Customer_1928,India,Tamil Nadu,Female,1994-01-07,Sports,353888,32.0,Adult
+1929,Customer_1929,India,Telangana,Male,1974-02-10,Series,279779,52.0,Senior
+1930,Customer_1930,India,Tamil Nadu,Female,1973-03-11,Movies,684107,53.0,Senior
+1931,Customer_1931,India,Maharashtra,Female,2002-11-04,Documentary,655535,24.0,Young
+1932,Customer_1932,India,Maharashtra,Male,1971-04-26,Sports,721540,55.0,Senior
+1933,Customer_1933,India,Maharashtra,Female,2003-10-23,Sports,380857,23.0,Young
+1934,Customer_1934,India,Tamil Nadu,Female,1979-02-10,Movies,573748,47.0,Senior
+1935,Customer_1935,India,Tamil Nadu,Female,1989-06-22,Series,935515,37.0,Adult
+1936,Customer_1936,India,Karnataka,Male,1993-06-06,Sports,650076,33.0,Adult
+1937,Customer_1937,India,Uttar Pradesh,Male,1985-04-01,Movies,939240,41.0,Adult
+1938,Customer_1938,India,Karnataka,Male,1993-01-08,Kids,490078,33.0,Adult
+1939,Customer_1939,India,Uttar Pradesh,Male,1971-04-12,Documentary,140358,55.0,Senior
+1940,Customer_1940,India,Karnataka,Male,1963-07-03,Sports,784347,63.0,Senior
+1941,Customer_1941,India,Maharashtra,Other,1970-04-17,Movies,514409,56.0,Senior
+1942,Customer_1942,India,Tamil Nadu,Male,1987-03-24,Kids,137888,39.0,Adult
+1943,Customer_1943,India,Karnataka,Female,1984-05-06,Documentary,224860,42.0,Adult
+1944,Customer_1944,India,Maharashtra,Male,1986-11-14,Series,381601,40.0,Adult
+1945,Customer_1945,India,Delhi,Male,1971-04-18,Documentary,271896,55.0,Senior
+1946,Customer_1946,India,Maharashtra,Male,1982-02-20,Movies,715986,44.0,Adult
+1947,Customer_1947,India,Telangana,Male,1985-12-05,Series,650043,41.0,Adult
+1948,Customer_1948,India,Tamil Nadu,Female,1988-07-24,Movies,396680,38.0,Adult
+1949,Customer_1949,India,Uttar Pradesh,Female,1990-02-10,Documentary,176190,36.0,Adult
+1950,Customer_1950,India,Maharashtra,Female,1982-02-15,Kids,170681,44.0,Adult
+1951,Customer_1951,India,Delhi,Male,1975-12-30,Series,951071,50.0,Senior
+1952,Customer_1952,India,Maharashtra,Female,1987-07-15,Documentary,410511,39.0,Adult
+1953,Customer_1953,India,Maharashtra,Male,1970-09-14,Documentary,196562,56.0,Senior
+1954,Customer_1954,Other,Karnataka,Female,1969-10-20,Kids,740344,57.0,Senior
+1955,Customer_1955,India,Uttar Pradesh,Male,1987-09-07,Movies,882969,39.0,Adult
+1956,Customer_1956,Other,Uttar Pradesh,Male,1966-02-05,Sports,209786,60.0,Senior
+1957,Customer_1957,India,Tamil Nadu,Male,1999-03-13,Sports,950428,27.0,Adult
+1958,Customer_1958,India,Delhi,Male,1965-01-23,Documentary,752167,61.0,Senior
+1959,Customer_1959,India,Delhi,Male,1993-10-02,Series,326835,33.0,Adult
+1960,Customer_1960,India,Delhi,Female,1981-08-08,Documentary,797909,45.0,Adult
+1961,Customer_1961,India,Delhi,Female,1994-03-24,Series,477951,32.0,Adult
+1962,Customer_1962,India,Delhi,Female,1987-02-04,Kids,671770,39.0,Adult
+1963,Customer_1963,India,Karnataka,Male,1991-09-08,Documentary,214214,35.0,Adult
+1964,Customer_1964,India,Karnataka,Female,1975-04-07,Movies,319810,51.0,Senior
+1965,Customer_1965,India,Uttar Pradesh,Male,2003-04-30,Kids,796083,23.0,Young
+1966,Customer_1966,India,Delhi,Female,1969-04-12,Kids,824765,57.0,Senior
+1967,Customer_1967,India,Uttar Pradesh,Male,1966-05-02,Movies,109837,60.0,Senior
+1968,Customer_1968,India,Karnataka,Male,1981-08-30,Sports,292998,45.0,Adult
+1969,Customer_1969,India,Delhi,Female,1982-05-15,Kids,646777,44.0,Adult
+1970,Customer_1970,India,Karnataka,Male,1975-07-02,Kids,915237,51.0,Senior
+1971,Customer_1971,India,Maharashtra,Male,1998-01-10,Series,706867,28.0,Adult
+1972,Customer_1972,Other,Karnataka,Female,1973-04-06,Series,735980,53.0,Senior
+1973,Customer_1973,India,Karnataka,Male,1997-02-22,Movies,449776,29.0,Adult
+1974,Customer_1974,India,Uttar Pradesh,Female,1976-07-24,Series,149247,50.0,Senior
+1975,Customer_1975,India,Maharashtra,Male,1993-03-27,Documentary,789322,33.0,Adult
+1976,Customer_1976,India,Telangana,Female,1973-06-04,Sports,819357,53.0,Senior
+1977,Customer_1977,India,Delhi,Female,1971-05-28,Sports,498968,55.0,Senior
+1978,Customer_1978,India,Maharashtra,Female,1997-08-06,Kids,555789,29.0,Adult
+1979,Customer_1979,India,Delhi,Female,1979-03-19,Series,311545,47.0,Senior
+1980,Customer_1980,India,Karnataka,Female,1984-07-26,Sports,507383,42.0,Adult
+1981,Customer_1981,India,Uttar Pradesh,Female,1993-10-03,Sports,317759,33.0,Adult
+1982,Customer_1982,India,Tamil Nadu,Male,1980-07-10,Series,478459,46.0,Senior
+1983,Customer_1983,India,Tamil Nadu,Male,1962-05-04,Sports,220640,64.0,Senior
+1984,Customer_1984,India,Delhi,Female,2006-11-13,Series,645966,20.0,Young
+1985,Customer_1985,India,Karnataka,Male,1963-12-13,Kids,322775,63.0,Senior
+1986,Customer_1986,India,Uttar Pradesh,Male,1968-06-26,Documentary,752119,58.0,Senior
+1987,Customer_1987,India,Maharashtra,Male,1983-03-05,Sports,565972,43.0,Adult
+1988,Customer_1988,India,Karnataka,Female,1979-07-19,Series,906378,47.0,Senior
+1989,Customer_1989,Other,Maharashtra,Male,1990-05-18,Series,299052,36.0,Adult
+1990,Customer_1990,India,Tamil Nadu,Female,2001-03-03,Documentary,345650,25.0,Young
+1991,Customer_1991,India,Telangana,Female,1981-04-12,Documentary,318736,45.0,Adult
+1992,Customer_1992,India,Tamil Nadu,Female,1970-04-08,Series,667698,56.0,Senior
+1993,Customer_1993,India,Tamil Nadu,Male,1996-08-02,Sports,196167,30.0,Adult
+1994,Customer_1994,India,Karnataka,Female,1974-09-25,Documentary,717707,52.0,Senior
+1995,Customer_1995,India,Uttar Pradesh,Female,1973-05-04,Movies,837139,53.0,Senior
+1996,Customer_1996,India,Delhi,Male,1972-11-16,Documentary,707316,54.0,Senior
+1997,Customer_1997,India,Telangana,Female,1991-09-09,Kids,221203,35.0,Adult
+1998,Customer_1998,India,Karnataka,Male,1989-05-07,Documentary,543700,37.0,Adult
+1999,Customer_1999,India,Uttar Pradesh,Female,1988-04-05,Series,580131,38.0,Adult
+2000,Customer_2000,India,Maharashtra,Male,1968-07-25,Kids,451919,58.0,Senior

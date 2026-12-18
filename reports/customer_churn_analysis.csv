@@ -1,0 +1,1001 @@
+customerid,subscription_start_date,subscription_type,renewal_date,plan_type,contract_type,cancellation_date,cancellation_reason,monthly_charges,cltv,churn_score,churned,tenure_end_date,tenure_days,risk_segment,name,country,state,gender,dob,interests,pincode,age,complaint_count,total_escalations,avg_csat_score,latest_complaint_date,support_group
+1001,2025-03-31,App Store,2025-04-30,Basic,Monthly,2026-09-02,Other,202.38,1900.6,85,1,2026-09-02,520.0,High,Customer_1001,India,Tamil Nadu,Female,1979-02-18,Series,578989,48,1,1,2.0,2025-06-16,Escalated
+1002,2021-11-09,Partner,2021-12-09,Standard,Monthly,,,402.25,3888.11,24,0,2026-12-18,1865.0,Low,Customer_1002,India,Delhi,Male,1969-09-09,Series,586649,57,1,1,2.0,2026-01-31,Escalated
+1003,2024-03-06,Partner,2024-04-05,Basic,Monthly,2026-07-04,Competitor,208.92,5925.82,84,1,2026-07-04,850.0,High,Customer_1003,India,Tamil Nadu,Female,1978-03-10,Sports,866907,49,1,0,4.0,2026-10-26,Not escalated
+1004,2023-07-15,Direct,2023-08-14,Standard,Monthly,2026-01-16,Technical,402.76,4412.57,72,1,2026-01-16,916.0,High,Customer_1004,India,Telangana,Female,1980-04-05,Movies,273950,47,1,0,2.0,2026-04-04,Not escalated
+1005,2024-01-23,Direct,2024-02-22,Standard,Monthly,,,387.91,5730.06,10,0,2026-12-18,1060.0,Low,Customer_1005,India,Karnataka,Male,1985-12-17,Series,801782,41,1,0,2.0,2026-07-29,Not escalated
+1006,2021-07-25,Direct,2021-08-24,Standard,Monthly,2026-06-23,Other,412.2,9054.97,66,1,2026-06-23,1794.0,Medium,Customer_1006,India,Uttar Pradesh,Female,1995-12-20,Kids,711676,31,1,0,5.0,2025-01-27,Not escalated
+1007,2023-05-02,App Store,2023-06-01,Standard,Monthly,,,424.97,5353.17,11,0,2026-12-18,1326.0,Low,Customer_1007,India,Tamil Nadu,Male,1994-05-09,Documentary,576129,33,1,0,3.0,2025-03-22,Not escalated
+1008,2024-02-18,App Store,2024-03-19,Standard,Monthly,2025-10-28,Price,390.24,11752.28,88,1,2025-10-28,618.0,High,Customer_1008,India,Tamil Nadu,Male,1973-06-12,Movies,169406,54,1,1,4.0,2026-10-04,Escalated
+1009,2022-09-15,Partner,2022-10-15,Standard,Annual,2026-09-04,Content,371.47,11369.43,75,1,2026-09-04,1450.0,High,Customer_1009,India,Karnataka,Male,2003-11-03,Kids,789157,23,1,3,3.0,2025-11-13,Escalated
+1010,2025-05-17,Direct,2025-06-16,Basic,Monthly,2026-04-07,Competitor,206.49,6520.96,83,1,2026-04-07,325.0,High,Customer_1010,India,Delhi,Female,2003-03-07,Series,297059,24,1,2,4.0,2026-12-13,Escalated
+1011,2023-08-25,Direct,2023-09-24,Premium,Monthly,2026-07-18,Technical,594.03,5576.7,98,1,2026-07-18,1058.0,High,Customer_1011,India,Maharashtra,Male,1989-02-20,Series,905944,38,1,0,4.0,2026-02-01,Not escalated
+1012,2022-10-24,Direct,2022-11-23,Standard,Monthly,,,397.03,7932.84,67,0,2026-12-18,1516.0,Medium,Customer_1012,India,Uttar Pradesh,Male,1972-02-26,Movies,812940,55,1,0,4.0,2026-08-31,Not escalated
+1013,2021-02-26,Direct,2021-03-28,Premium,Annual,,,607.34,19261.0,74,0,2026-12-18,2121.0,High,Customer_1013,India,Telangana,Male,1977-06-07,Sports,427269,50,1,1,5.0,2025-07-13,Escalated
+1014,2021-11-04,Direct,2021-12-04,Premium,Monthly,,,592.15,10759.45,66,0,2026-12-18,1870.0,Medium,Customer_1014,India,Tamil Nadu,Male,1980-06-12,Documentary,491562,47,1,0,4.0,2026-10-28,Not escalated
+1015,2023-05-21,Direct,2023-06-20,Premium,Monthly,,,594.97,16351.54,50,0,2026-12-18,1307.0,Medium,Customer_1015,India,Delhi,Male,1982-12-16,Sports,122966,44,1,0,2.0,2025-03-27,Not escalated
+1016,2023-01-01,Partner,2023-01-31,Standard,Monthly,,,397.5,9738.31,67,0,2026-12-18,1447.0,Medium,Customer_1016,India,Maharashtra,Female,2001-12-30,Movies,548239,25,1,0,1.0,2026-07-09,Not escalated
+1017,2025-05-11,Partner,2025-06-10,Standard,Monthly,2026-12-11,Technical,421.05,7461.78,94,1,2026-12-11,579.0,High,Customer_1017,India,Delhi,Male,1992-01-22,Movies,152145,35,1,0,5.0,2026-06-17,Not escalated
+1018,2024-12-06,Partner,2025-01-05,Basic,Monthly,2026-11-22,Other,199.45,3139.21,75,1,2026-11-22,716.0,High,Customer_1018,India,Karnataka,Male,2003-05-28,Kids,988656,24,1,3,2.0,2025-04-07,Escalated
+1019,2021-10-18,App Store,2021-11-17,Standard,Annual,,,380.46,9997.27,79,0,2026-12-18,1887.0,High,Customer_1019,India,Tamil Nadu,Female,1972-11-19,Kids,676112,54,1,0,2.0,2025-03-27,Not escalated
+1020,2023-12-17,App Store,2024-01-16,Standard,Monthly,,,381.06,4474.21,30,0,2026-12-18,1097.0,Low,Customer_1020,India,Telangana,Male,1973-03-19,Movies,311655,54,1,0,1.0,2026-10-11,Not escalated
+1021,2023-04-10,Partner,2023-05-10,Standard,Monthly,,,401.09,12868.34,78,0,2026-12-18,1348.0,High,Customer_1021,India,Tamil Nadu,Female,1995-05-16,Kids,823345,32,1,0,3.0,2026-10-03,Not escalated
+1022,2021-07-04,Direct,2021-08-03,Premium,Monthly,,,582.06,14051.17,41,0,2026-12-18,1993.0,Medium,Customer_1022,India,Maharashtra,Male,1993-10-21,Kids,117597,33,1,0,3.0,2025-04-30,Not escalated
+1023,2024-04-30,App Store,2024-05-30,Basic,Annual,,,175.57,1952.71,37,0,2026-12-18,962.0,Low,Customer_1023,Other,Uttar Pradesh,Male,1992-09-13,Sports,594386,34,1,2,5.0,2025-02-02,Escalated
+1024,2023-09-08,Partner,2023-10-08,Basic,Annual,,,208.53,5776.03,24,0,2026-12-18,1197.0,Low,Customer_1024,India,Uttar Pradesh,Male,1966-12-27,Documentary,200235,60,1,0,4.0,2026-01-10,Not escalated
+1025,2021-06-09,App Store,2021-07-09,Standard,Annual,2025-12-13,Competitor,409.27,8214.52,67,1,2025-12-13,1648.0,Medium,Customer_1025,India,Tamil Nadu,Male,1985-01-03,Sports,149000,42,1,0,4.0,2026-08-24,Not escalated
+1026,2023-05-05,Direct,2023-06-04,Basic,Monthly,2026-09-09,Price,193.48,2653.44,82,1,2026-09-09,1223.0,High,Customer_1026,India,Karnataka,Male,1972-09-15,Sports,320051,54,1,0,3.0,2026-09-02,Not escalated
+1027,2024-08-29,App Store,2024-09-28,Basic,Annual,,,203.4,7100.68,57,0,2026-12-18,841.0,Medium,Customer_1027,India,Delhi,Female,1986-10-18,Documentary,364921,40,1,0,5.0,2026-06-14,Not escalated
+1028,2022-10-14,Partner,2022-11-13,Basic,Annual,,,201.82,5681.26,32,0,2026-12-18,1526.0,Low,Customer_1028,India,Karnataka,Male,1975-08-01,Sports,753327,51,1,0,5.0,2025-08-25,Not escalated
+1029,2021-07-21,Direct,2021-08-20,Premium,Monthly,,,608.04,14960.11,76,0,2026-12-18,1976.0,High,Customer_1029,India,Karnataka,Female,1983-03-22,Sports,901735,44,1,0,5.0,2026-10-11,Not escalated
+1030,2022-01-09,App Store,2022-02-08,Standard,Monthly,2025-11-15,Price,408.07,12963.68,79,1,2025-11-15,1406.0,High,Customer_1030,India,Telangana,Female,1994-06-13,Sports,798239,33,1,0,2.0,2025-09-25,Not escalated
+1031,2025-11-27,Direct,2025-12-27,Basic,Annual,,,159.91,3714.45,62,0,2026-12-18,386.0,Medium,Customer_1031,India,Tamil Nadu,Male,1967-07-28,Movies,765879,59,1,1,2.0,2025-06-04,Escalated
+1032,2024-02-08,Direct,2024-03-09,Basic,Monthly,,,195.39,3978.37,36,0,2026-12-18,1044.0,Low,Customer_1032,India,Uttar Pradesh,Male,1975-02-05,Kids,608939,52,1,0,1.0,2026-09-08,Not escalated
+1033,2021-11-18,Partner,2021-12-18,Basic,Annual,,,206.77,2750.97,50,0,2026-12-18,1856.0,Medium,Customer_1033,India,Maharashtra,Male,1972-05-19,Documentary,434061,55,1,0,5.0,2025-01-29,Not escalated
+1034,2023-06-01,App Store,2023-07-01,Basic,Monthly,,,192.84,2370.95,3,0,2026-12-18,1296.0,Low,Customer_1034,India,Maharashtra,Male,1964-05-04,Kids,329541,63,1,0,4.0,2025-01-26,Not escalated
+1035,2021-12-18,Direct,2022-01-17,Standard,Monthly,2026-05-24,Other,399.54,8028.81,71,1,2026-05-24,1618.0,High,Customer_1035,India,Delhi,Male,1995-10-16,Series,951209,31,1,0,5.0,2026-05-24,Not escalated
+1036,2023-03-20,App Store,2023-04-19,Standard,Monthly,2025-09-27,Competitor,410.26,8519.99,79,1,2025-09-27,922.0,High,Customer_1036,India,Karnataka,Female,2002-11-11,Movies,569567,24,1,2,4.0,2026-09-30,Escalated
+1037,2021-09-23,Direct,2021-10-23,Basic,Annual,,,200.21,5712.54,78,0,2026-12-18,1912.0,High,Customer_1037,India,Karnataka,Female,1980-10-17,Sports,607904,46,1,0,3.0,2026-05-04,Not escalated
+1038,2024-02-04,Partner,2024-03-05,Standard,Annual,,,421.62,8591.93,28,0,2026-12-18,1048.0,Low,Customer_1038,India,Delhi,Male,1992-04-23,Sports,113461,35,1,0,1.0,2026-06-20,Not escalated
+1039,2023-11-08,Partner,2023-12-08,Basic,Monthly,2025-11-11,Technical,215.9,5312.97,78,1,2025-11-11,734.0,High,Customer_1039,India,Maharashtra,Female,1987-05-20,Kids,512184,40,1,0,1.0,2026-06-05,Not escalated
+1040,2024-03-02,Direct,2024-04-01,Basic,Monthly,2026-09-23,Competitor,197.22,6175.06,77,1,2026-09-23,935.0,High,Customer_1040,India,Telangana,Female,1996-06-04,Sports,713620,31,1,0,4.0,2025-03-11,Not escalated
+1041,2023-03-22,Direct,2023-04-21,Premium,Monthly,2026-01-01,Other,596.03,21345.84,83,1,2026-01-01,1016.0,High,Customer_1041,India,Delhi,Male,1989-01-22,Documentary,545611,38,1,1,2.0,2026-08-31,Escalated
+1042,2022-06-07,Partner,2022-07-07,Standard,Monthly,,,356.25,6067.19,24,0,2026-12-18,1655.0,Low,Customer_1042,India,Tamil Nadu,Female,1989-04-17,Movies,652867,38,1,0,2.0,2026-05-10,Not escalated
+1043,2022-04-01,Partner,2022-05-01,Premium,Annual,2026-04-13,Content,594.1,19756.63,78,1,2026-04-13,1473.0,High,Customer_1043,India,Telangana,Female,1991-03-20,Kids,828734,36,1,0,5.0,2025-06-15,Not escalated
+1044,2022-01-28,Partner,2022-02-27,Basic,Monthly,2026-04-20,Price,178.7,5462.76,99,1,2026-04-20,1543.0,High,Customer_1044,India,Maharashtra,Female,1973-08-06,Documentary,119616,53,1,0,3.0,2026-11-07,Not escalated
+1045,2023-02-24,Partner,2023-03-26,Basic,Monthly,,,202.32,2003.82,12,0,2026-12-18,1393.0,Low,Customer_1045,India,Tamil Nadu,Other,1980-04-29,Series,913951,47,1,1,5.0,2026-11-05,Escalated
+1046,2023-04-05,Partner,2023-05-05,Basic,Monthly,,,201.29,3493.68,3,0,2026-12-18,1353.0,Low,Customer_1046,India,Tamil Nadu,Male,1985-08-26,Sports,835309,41,1,0,3.0,2026-05-20,Not escalated
+1047,2024-05-14,App Store,2024-06-13,Standard,Annual,,,409.44,5786.7,31,0,2026-12-18,948.0,Low,Customer_1047,India,Maharashtra,Male,2001-11-28,Sports,477916,25,1,0,5.0,2025-02-09,Not escalated
+1048,2021-04-06,Partner,2021-05-06,Premium,Monthly,2026-03-16,Technical,619.95,16492.38,81,1,2026-03-16,1805.0,High,Customer_1048,India,Maharashtra,Female,1981-04-24,Sports,787083,46,1,1,1.0,2025-05-10,Escalated
+1049,2022-05-30,Partner,2022-06-29,Basic,Annual,,,198.61,4676.94,23,0,2026-12-18,1663.0,Low,Customer_1049,India,Telangana,Male,1999-02-09,Series,159876,28,1,0,2.0,2025-03-09,Not escalated
+1050,2025-04-06,Direct,2025-05-06,Premium,Monthly,2025-08-15,Competitor,633.21,13839.33,97,1,2025-08-15,131.0,High,Customer_1050,India,Karnataka,Male,1992-11-07,Kids,377401,34,1,0,1.0,2025-04-23,Not escalated
+1051,2025-07-30,Direct,2025-08-29,Premium,Monthly,2025-10-11,Other,602.49,17701.03,79,1,2025-10-11,73.0,High,Customer_1051,India,Karnataka,Other,1988-04-27,Sports,196994,39,1,0,1.0,2026-09-26,Not escalated
+1052,2025-08-27,App Store,2025-09-26,Standard,Annual,,,379.35,6575.14,64,0,2026-12-18,478.0,Medium,Customer_1052,India,Karnataka,Male,2000-08-16,Documentary,671838,26,1,1,5.0,2026-03-12,Escalated
+1053,2022-07-14,Partner,2022-08-13,Basic,Monthly,,,190.57,3566.91,3,0,2026-12-18,1618.0,Low,Customer_1053,India,Tamil Nadu,Male,1989-06-18,Series,870563,38,1,0,3.0,2025-12-12,Not escalated
+1054,2021-12-28,Partner,2022-01-27,Standard,Annual,,,393.41,12682.65,16,0,2026-12-18,1816.0,Low,Customer_1054,India,Telangana,Female,1994-12-22,Documentary,641343,32,1,0,2.0,2026-08-23,Not escalated
+1055,2021-08-29,Direct,2021-09-28,Basic,Monthly,,,207.88,7321.92,45,0,2026-12-18,1937.0,Medium,Customer_1055,India,Telangana,Male,1968-10-06,Documentary,740399,58,1,0,2.0,2025-01-22,Not escalated
+1056,2025-10-10,App Store,2025-11-09,Standard,Annual,,,384.79,11442.89,67,0,2026-12-18,434.0,Medium,Customer_1056,India,Tamil Nadu,Male,1968-04-26,Movies,228862,59,1,0,2.0,2025-10-22,Not escalated
+1057,2025-06-02,Partner,2025-07-02,Standard,Annual,,,394.53,5554.19,32,0,2026-12-18,564.0,Low,Customer_1057,India,Delhi,Female,2006-10-09,Movies,940615,20,1,1,1.0,2025-05-01,Escalated
+1058,2025-01-20,Direct,2025-02-19,Premium,Annual,,,596.58,6654.4,6,0,2026-12-18,697.0,Low,Customer_1058,India,Delhi,Male,1979-11-21,Kids,273933,47,1,0,5.0,2026-06-20,Not escalated
+1059,2024-08-25,Partner,2024-09-24,Standard,Monthly,,,392.28,5436.12,44,0,2026-12-18,845.0,Medium,Customer_1059,India,Karnataka,Male,1978-03-04,Movies,573703,49,1,0,1.0,2025-08-05,Not escalated
+1060,2022-09-19,Direct,2022-10-19,Standard,Annual,,,411.17,8156.51,22,0,2026-12-18,1551.0,Low,Customer_1060,India,Karnataka,Male,1989-12-24,Series,714884,37,1,1,2.0,2026-10-04,Escalated
+1061,2023-05-19,Direct,2023-06-18,Standard,Annual,,,408.62,5977.1,25,0,2026-12-18,1309.0,Low,Customer_1061,India,Telangana,Female,1985-11-18,Documentary,870981,41,1,0,1.0,2026-12-02,Not escalated
+1062,2025-03-17,Direct,2025-04-16,Standard,Monthly,2026-03-19,Price,416.5,13839.94,82,1,2026-03-19,367.0,High,Customer_1062,India,Delhi,Male,1971-06-16,Series,940195,56,1,0,5.0,2025-09-26,Not escalated
+1063,2025-01-27,Partner,2025-02-26,Premium,Monthly,,,594.03,15908.27,75,0,2026-12-18,690.0,High,Customer_1063,India,Delhi,Male,1989-12-24,Movies,638848,37,1,0,2.0,2026-10-31,Not escalated
+1064,2023-08-06,Partner,2023-09-05,Basic,Annual,,,217.04,4268.83,21,0,2026-12-18,1230.0,Low,Customer_1064,India,Tamil Nadu,Male,2004-01-30,Movies,618655,23,1,1,2.0,2026-06-07,Escalated
+1065,2025-03-10,Direct,2025-04-09,Premium,Monthly,2025-10-01,Content,578.54,9063.83,91,1,2025-10-01,205.0,High,Customer_1065,India,Telangana,Male,1990-03-24,Documentary,475419,37,1,0,4.0,2025-06-10,Not escalated
+1066,2022-09-26,App Store,2022-10-26,Standard,Annual,,,378.17,7056.09,43,0,2026-12-18,1544.0,Medium,Customer_1066,Other,Delhi,Female,1995-07-24,Kids,611031,31,1,0,3.0,2026-01-04,Not escalated
+1067,2023-01-26,Direct,2023-02-25,Premium,Annual,,,580.79,12387.91,76,0,2026-12-18,1422.0,High,Customer_1067,India,Delhi,Male,1989-10-07,Sports,707358,37,1,0,2.0,2026-03-29,Not escalated
+1068,2025-03-14,Partner,2025-04-13,Standard,Monthly,,,399.14,11170.74,75,0,2026-12-18,644.0,High,Customer_1068,India,Maharashtra,Female,1996-08-18,Series,682012,30,1,0,3.0,2026-05-28,Not escalated
+1069,2022-11-19,Partner,2022-12-19,Premium,Monthly,2026-03-22,Other,617.04,6479.88,77,1,2026-03-22,1219.0,High,Customer_1069,India,Karnataka,Male,2000-03-28,Kids,633100,27,1,0,3.0,2025-09-06,Not escalated
+1070,2024-10-05,Partner,2024-11-04,Basic,Monthly,,,189.97,6034.84,3,0,2026-12-18,804.0,Low,Customer_1070,India,Delhi,Male,1962-09-01,Kids,496520,64,1,0,2.0,2025-02-18,Not escalated
+1071,2023-04-08,App Store,2023-05-08,Standard,Monthly,,,391.85,4534.36,1,0,2026-12-18,1350.0,Low,Customer_1071,India,Karnataka,Female,2001-03-08,Series,276184,26,1,2,3.0,2025-07-19,Escalated
+1072,2022-06-28,Direct,2022-07-28,Basic,Annual,2025-12-22,Other,195.76,3004.64,66,1,2025-12-22,1273.0,Medium,Customer_1072,India,Maharashtra,Male,1975-03-24,Documentary,148754,52,1,2,2.0,2026-04-11,Escalated
+1073,2022-02-04,Direct,2022-03-06,Basic,Monthly,,,207.59,7435.98,62,0,2026-12-18,1778.0,Medium,Customer_1073,India,Tamil Nadu,Male,1974-09-16,Kids,478693,52,1,0,5.0,2026-02-25,Not escalated
+1074,2024-01-13,Partner,2024-02-12,Basic,Monthly,,,191.84,2556.43,59,0,2026-12-18,1070.0,Medium,Customer_1074,India,Maharashtra,Female,1979-03-13,Documentary,456853,48,1,0,3.0,2026-10-06,Not escalated
+1075,2023-05-26,App Store,2023-06-25,Basic,Annual,,,191.0,2068.91,66,0,2026-12-18,1302.0,Medium,Customer_1075,India,Karnataka,Male,1965-12-28,Series,647250,61,1,0,4.0,2026-09-08,Not escalated
+1076,2022-11-06,Direct,2022-12-06,Basic,Monthly,2026-05-27,Price,178.82,4627.03,78,1,2026-05-27,1298.0,High,Customer_1076,India,Maharashtra,Female,2006-10-03,Documentary,910226,20,1,0,2.0,2026-06-13,Not escalated
+1077,2024-09-19,Partner,2024-10-19,Premium,Annual,,,590.42,11222.48,5,0,2026-12-18,820.0,Low,Customer_1077,India,Maharashtra,Female,1993-05-31,Sports,731386,34,1,0,4.0,2026-03-22,Not escalated
+1078,2021-01-02,Direct,2021-02-01,Basic,Monthly,2026-05-20,Other,216.66,2290.4,99,1,2026-05-20,1964.0,High,Customer_1078,India,Telangana,Male,1998-09-09,Kids,824451,28,1,1,3.0,2025-01-24,Escalated
+1079,2021-06-18,Partner,2021-07-18,Standard,Monthly,2026-01-20,Price,400.36,3244.83,81,1,2026-01-20,1677.0,High,Customer_1079,India,Delhi,Male,1981-01-12,Movies,620298,46,1,1,4.0,2025-04-18,Escalated
+1080,2025-10-23,Direct,2025-11-22,Basic,Monthly,2026-04-14,Price,187.9,1919.68,66,1,2026-04-14,173.0,Medium,Customer_1080,India,Tamil Nadu,Male,1978-05-26,Sports,934680,49,1,0,3.0,2026-09-29,Not escalated
+1081,2024-04-26,App Store,2024-05-26,Standard,Annual,2026-10-15,Other,417.54,9451.68,88,1,2026-10-15,902.0,High,Customer_1081,India,Telangana,Male,1966-08-07,Sports,945588,60,1,1,4.0,2026-04-30,Escalated
+1082,2023-10-01,Direct,2023-10-31,Standard,Annual,,,390.22,5644.53,71,0,2026-12-18,1174.0,High,Customer_1082,India,Maharashtra,Male,1989-11-26,Sports,237548,37,1,0,1.0,2026-11-08,Not escalated
+1083,2021-01-27,Partner,2021-02-26,Basic,Annual,,,220.3,6558.65,12,0,2026-12-18,2151.0,Low,Customer_1083,India,Tamil Nadu,Female,1996-05-15,Series,675357,31,1,0,4.0,2026-11-04,Not escalated
+1084,2023-12-29,App Store,2024-01-28,Standard,Annual,,,420.05,13445.9,59,0,2026-12-18,1085.0,Medium,Customer_1084,India,Karnataka,Male,1965-05-31,Documentary,555361,62,1,0,4.0,2026-03-31,Not escalated
+1085,2023-03-05,App Store,2023-04-04,Premium,Annual,,,599.84,7231.27,44,0,2026-12-18,1384.0,Medium,Customer_1085,Other,Karnataka,Female,1976-09-18,Kids,974815,50,1,0,3.0,2025-02-15,Not escalated
+1086,2024-01-01,App Store,2024-01-31,Standard,Annual,,,376.52,6565.21,75,0,2026-12-18,1082.0,High,Customer_1086,India,Karnataka,Male,1972-08-03,Series,626254,54,1,0,1.0,2026-08-10,Not escalated
+1087,2021-03-16,Partner,2021-04-15,Basic,Monthly,2026-02-24,Price,233.34,2824.36,73,1,2026-02-24,1806.0,High,Customer_1087,India,Tamil Nadu,Male,1986-12-20,Documentary,114351,40,1,0,3.0,2025-08-29,Not escalated
+1088,2023-10-03,Direct,2023-11-02,Standard,Annual,,,404.81,6488.05,18,0,2026-12-18,1172.0,Low,Customer_1088,India,Delhi,Male,1986-11-10,Series,288932,40,1,0,4.0,2026-03-18,Not escalated
+1089,2023-11-22,Direct,2023-12-22,Standard,Annual,,,394.14,5792.96,2,0,2026-12-18,1122.0,Low,Customer_1089,India,Karnataka,Female,1989-06-25,Movies,216569,37,1,0,3.0,2025-12-04,Not escalated
+1090,2022-06-14,Direct,2022-07-14,Basic,Annual,,,213.34,6407.07,56,0,2026-12-18,1648.0,Medium,Customer_1090,India,Delhi,Male,1973-04-10,Documentary,280873,54,1,0,1.0,2025-04-19,Not escalated
+1091,2021-04-10,Partner,2021-05-10,Standard,Monthly,,,409.53,7237.8,69,0,2026-12-18,2078.0,Medium,Customer_1091,India,Karnataka,Male,1997-07-04,Movies,186225,29,1,0,2.0,2025-05-17,Not escalated
+1092,2025-11-10,Partner,2025-12-10,Basic,Monthly,,,218.66,4783.37,2,0,2026-12-18,403.0,Low,Customer_1092,India,Telangana,Female,1963-02-11,Series,803828,64,1,0,5.0,2025-05-18,Not escalated
+1093,2024-07-19,App Store,2024-08-18,Standard,Annual,,,389.06,10453.68,39,0,2026-12-18,882.0,Low,Customer_1093,India,Delhi,Female,1999-01-25,Kids,544718,28,1,0,2.0,2026-03-05,Not escalated
+1094,2024-02-10,Direct,2024-03-11,Basic,Monthly,2026-03-02,Content,203.78,6321.9,70,1,2026-03-02,751.0,Medium,Customer_1094,India,Maharashtra,Male,1986-04-01,Documentary,704666,41,1,1,3.0,2026-11-14,Escalated
+1095,2024-11-01,Partner,2024-12-01,Basic,Monthly,2026-03-10,Price,181.21,2977.98,99,1,2026-03-10,494.0,High,Customer_1095,India,Maharashtra,Female,1992-10-30,Series,999917,34,1,0,2.0,2025-01-28,Not escalated
+1096,2024-05-10,Partner,2024-06-09,Premium,Annual,2026-05-17,Competitor,609.0,8439.63,77,1,2026-05-17,737.0,High,Customer_1096,India,Telangana,Male,1978-01-31,Sports,682468,49,1,0,4.0,2025-01-22,Not escalated
+1097,2021-09-03,Partner,2021-10-03,Premium,Monthly,2026-02-28,Price,598.66,21190.59,74,1,2026-02-28,1639.0,High,Customer_1097,India,Maharashtra,Male,1976-05-14,Kids,531300,51,1,1,3.0,2025-04-27,Escalated
+1098,2023-04-11,Partner,2023-05-11,Premium,Monthly,2026-03-10,Content,603.22,10233.1,67,1,2026-03-10,1064.0,Medium,Customer_1098,India,Karnataka,Male,1965-08-31,Kids,340288,61,1,0,2.0,2026-01-18,Not escalated
+1099,2025-06-11,Direct,2025-07-11,Premium,Monthly,,,596.8,15988.22,79,0,2026-12-18,555.0,High,Customer_1099,India,Karnataka,Male,1971-06-28,Sports,779051,55,1,0,3.0,2026-06-04,Not escalated
+1100,2022-06-10,Partner,2022-07-10,Basic,Monthly,,,195.24,5267.49,74,0,2026-12-18,1652.0,High,Customer_1100,India,Uttar Pradesh,Male,1995-10-18,Movies,556091,31,1,0,3.0,2026-08-17,Not escalated
+1101,2025-11-11,App Store,2025-12-11,Basic,Annual,,,185.98,4164.62,35,0,2026-12-18,402.0,Low,Customer_1101,India,Uttar Pradesh,Female,1997-09-07,Series,781213,29,1,0,3.0,2026-04-02,Not escalated
+1102,2021-04-28,App Store,2021-05-28,Basic,Annual,,,210.86,3035.65,33,0,2026-12-18,2060.0,Low,Customer_1102,India,Telangana,Male,1967-02-10,Documentary,120762,60,1,0,2.0,2026-04-28,Not escalated
+1103,2022-08-27,Direct,2022-09-26,Standard,Annual,,,421.35,5039.69,34,0,2026-12-18,1574.0,Low,Customer_1103,India,Maharashtra,Female,1985-01-14,Kids,246820,42,1,0,1.0,2026-06-08,Not escalated
+1104,2022-10-02,App Store,2022-11-01,Basic,Annual,2026-05-08,Content,190.65,4124.99,68,1,2026-05-08,1314.0,Medium,Customer_1104,India,Uttar Pradesh,Female,2002-08-04,Kids,216951,24,1,0,4.0,2025-02-21,Not escalated
+1105,2024-02-02,Partner,2024-03-03,Premium,Annual,,,607.3,13546.45,23,0,2026-12-18,1050.0,Low,Customer_1105,India,Tamil Nadu,Female,1969-11-17,Sports,713243,57,1,0,2.0,2025-09-13,Not escalated
+1106,2021-11-18,App Store,2021-12-18,Basic,Monthly,,,205.48,6093.36,60,0,2026-12-18,1856.0,Medium,Customer_1106,India,Telangana,Female,1977-10-26,Sports,566425,49,1,1,4.0,2026-07-15,Escalated
+1107,2022-02-23,Partner,2022-03-25,Basic,Annual,,,199.12,5550.54,50,0,2026-12-18,1759.0,Medium,Customer_1107,India,Delhi,Female,2005-10-29,Kids,385266,21,1,1,2.0,2025-09-27,Escalated
+1108,2024-04-23,Partner,2024-05-23,Basic,Monthly,2026-11-17,Technical,176.1,5905.89,79,1,2026-11-17,938.0,High,Customer_1108,India,Maharashtra,Other,1971-10-10,Sports,378704,55,1,1,5.0,2025-08-12,Escalated
+1109,2022-06-04,Direct,2022-07-04,Basic,Monthly,,,179.48,6314.84,39,0,2026-12-18,1658.0,Low,Customer_1109,Other,Karnataka,Male,1979-08-31,Series,646127,47,1,0,4.0,2025-12-17,Not escalated
+1110,2025-05-25,Partner,2025-06-24,Basic,Annual,,,187.29,5315.26,16,0,2026-12-18,572.0,Low,Customer_1110,India,Uttar Pradesh,Male,1979-05-05,Sports,969101,48,1,0,3.0,2025-02-24,Not escalated
+1111,2025-05-08,Partner,2025-06-07,Standard,Annual,,,366.91,3721.32,58,0,2026-12-18,589.0,Medium,Customer_1111,India,Delhi,Male,1968-01-31,Sports,995878,59,1,0,2.0,2025-02-10,Not escalated
+1112,2022-07-07,App Store,2022-08-06,Basic,Monthly,2026-03-19,Competitor,220.12,4257.85,79,1,2026-03-19,1351.0,High,Customer_1112,India,Karnataka,Female,1984-09-10,Series,524335,42,1,0,4.0,2026-02-18,Not escalated
+1113,2023-10-20,App Store,2023-11-19,Standard,Annual,,,404.52,10131.8,29,0,2026-12-18,1155.0,Low,Customer_1113,India,Maharashtra,Male,1986-03-27,Sports,703453,41,1,0,1.0,2026-01-21,Not escalated
+1114,2022-08-31,App Store,2022-09-30,Premium,Monthly,,,598.55,14679.72,6,0,2026-12-18,1570.0,Low,Customer_1114,India,Telangana,Female,1979-03-21,Series,175207,48,1,0,1.0,2026-07-19,Not escalated
+1115,2022-09-22,Partner,2022-10-22,Standard,Monthly,,,366.15,4789.4,11,0,2026-12-18,1548.0,Low,Customer_1115,Other,Karnataka,Male,1998-01-31,Sports,950897,29,1,0,1.0,2025-06-18,Not escalated
+1116,2024-05-09,Partner,2024-06-08,Standard,Monthly,,,371.64,9039.2,61,0,2026-12-18,953.0,Medium,Customer_1116,India,Tamil Nadu,Female,2000-02-27,Movies,116058,27,1,1,2.0,2025-03-07,Escalated
+1117,2022-06-20,Direct,2022-07-20,Basic,Monthly,,,198.96,3539.71,69,0,2026-12-18,1642.0,Medium,Customer_1117,India,Tamil Nadu,Male,1969-01-12,Documentary,408017,58,1,0,3.0,2025-09-13,Not escalated
+1118,2021-09-30,Direct,2021-10-30,Basic,Monthly,2025-11-15,Price,228.56,3997.5,92,1,2025-11-15,1507.0,High,Customer_1118,India,Telangana,Male,1997-04-14,Kids,752731,30,1,0,2.0,2026-07-30,Not escalated
+1119,2022-04-19,Direct,2022-05-19,Basic,Monthly,,,188.52,5910.52,66,0,2026-12-18,1704.0,Medium,Customer_1119,India,Delhi,Male,1984-04-19,Series,972762,43,1,0,1.0,2025-12-20,Not escalated
+1120,2025-08-25,App Store,2025-09-24,Premium,Monthly,,,611.96,12125.45,44,0,2026-12-18,480.0,Medium,Customer_1120,India,Telangana,Male,1994-11-03,Sports,254355,32,1,1,2.0,2025-06-10,Escalated
+1121,2022-04-19,Partner,2022-05-19,Standard,Monthly,,,391.8,8920.14,28,0,2026-12-18,1704.0,Low,Customer_1121,India,Telangana,Male,1996-08-12,Documentary,694911,30,1,0,3.0,2026-11-18,Not escalated
+1122,2022-10-27,App Store,2022-11-26,Basic,Annual,2026-09-24,Competitor,199.83,4748.05,96,1,2026-09-24,1428.0,High,Customer_1122,India,Telangana,Male,1980-02-05,Series,269030,47,1,0,2.0,2025-10-31,Not escalated
+1123,2024-02-23,Direct,2024-03-24,Basic,Annual,,,217.22,5162.0,55,0,2026-12-18,1029.0,Medium,Customer_1123,India,Karnataka,Male,1970-11-24,Series,145245,56,1,0,3.0,2025-09-14,Not escalated
+1124,2021-07-04,Partner,2021-08-03,Premium,Annual,,,593.81,8293.98,72,0,2026-12-18,1993.0,High,Customer_1124,India,Maharashtra,Male,1987-02-08,Series,481426,40,1,0,2.0,2025-12-07,Not escalated
+1125,2022-05-06,App Store,2022-06-05,Standard,Monthly,2026-04-02,Competitor,388.65,9632.57,92,1,2026-04-02,1427.0,High,Customer_1125,India,Karnataka,Male,2000-09-27,Documentary,618960,26,1,1,5.0,2025-09-24,Escalated
+1126,2021-11-15,App Store,2021-12-15,Standard,Annual,,,420.27,7299.86,28,0,2026-12-18,1859.0,Low,Customer_1126,India,Delhi,Male,1995-12-26,Movies,337654,31,1,0,5.0,2025-03-31,Not escalated
+1127,2025-08-15,Partner,2025-09-14,Premium,Annual,,,599.68,15795.91,61,0,2026-12-18,490.0,Medium,Customer_1127,India,Maharashtra,Male,1999-07-30,Movies,975760,27,1,0,4.0,2026-09-21,Not escalated
+1128,2025-08-31,Direct,2025-09-30,Standard,Monthly,,,415.37,5017.48,42,0,2026-12-18,474.0,Medium,Customer_1128,India,Karnataka,Male,1967-04-12,Movies,654918,60,1,0,3.0,2025-11-14,Not escalated
+1129,2024-10-11,App Store,2024-11-10,Standard,Monthly,,,388.72,13929.87,31,0,2026-12-18,798.0,Low,Customer_1129,India,Karnataka,Male,1992-08-10,Movies,494478,34,1,1,1.0,2025-06-09,Escalated
+1130,2022-03-28,Direct,2022-04-27,Basic,Monthly,2025-11-01,Content,220.1,6518.75,91,1,2025-11-01,1314.0,High,Customer_1130,Other,Telangana,Male,1990-03-01,Kids,537122,37,1,0,4.0,2025-05-22,Not escalated
+1131,2024-01-31,App Store,2024-03-01,Basic,Monthly,,,203.1,3997.63,43,0,2026-12-18,1052.0,Medium,Customer_1131,Other,Karnataka,Male,2003-10-14,Documentary,517809,23,1,0,2.0,2026-01-25,Not escalated
+1132,2024-04-24,App Store,2024-05-24,Premium,Monthly,2026-09-14,Competitor,605.52,9953.45,92,1,2026-09-14,873.0,High,Customer_1132,India,Uttar Pradesh,Female,1986-12-02,Documentary,200305,40,1,0,2.0,2025-01-19,Not escalated
+1133,2025-05-07,App Store,2025-06-06,Standard,Monthly,,,400.97,7561.68,5,0,2026-12-18,590.0,Low,Customer_1133,India,Telangana,Other,1965-11-17,Documentary,645751,61,1,0,4.0,2026-05-05,Not escalated
+1134,2021-10-13,Partner,2021-11-12,Basic,Monthly,2025-12-27,Content,191.42,5396.86,95,1,2025-12-27,1536.0,High,Customer_1134,India,Maharashtra,Female,1988-07-21,Movies,806265,38,1,0,1.0,2026-02-12,Not escalated
+1135,2024-09-06,Direct,2024-10-06,Standard,Annual,,,398.97,10513.43,14,0,2026-12-18,833.0,Low,Customer_1135,Other,Telangana,Male,1977-09-10,Sports,479098,49,1,1,2.0,2025-05-21,Escalated
+1136,2021-12-21,Partner,2022-01-20,Basic,Monthly,,,192.36,5320.41,42,0,2026-12-18,1823.0,Medium,Customer_1136,India,Karnataka,Female,1998-10-18,Documentary,483272,28,1,0,4.0,2026-02-13,Not escalated
+1137,2023-11-05,Partner,2023-12-05,Premium,Monthly,2026-01-10,Content,613.39,20175.61,87,1,2026-01-10,797.0,High,Customer_1137,India,Uttar Pradesh,Male,2000-07-20,Series,919411,26,1,1,5.0,2026-04-21,Escalated
+1138,2025-05-25,App Store,2025-06-24,Basic,Annual,,,195.95,4071.11,17,0,2026-12-18,572.0,Low,Customer_1138,India,Delhi,Female,1974-01-29,Series,649750,53,1,0,3.0,2025-11-24,Not escalated
+1139,2021-04-24,Direct,2021-05-24,Standard,Monthly,,,376.55,10071.43,31,0,2026-12-18,2064.0,Low,Customer_1139,India,Tamil Nadu,Female,2004-01-09,Documentary,368042,23,1,0,3.0,2025-10-09,Not escalated
+1140,2021-09-28,Direct,2021-10-28,Standard,Monthly,,,373.81,7611.6,78,0,2026-12-18,1907.0,High,Customer_1140,India,Karnataka,Female,1986-10-24,Movies,103548,40,1,0,5.0,2025-02-07,Not escalated
+1141,2025-01-24,App Store,2025-02-23,Basic,Monthly,,,173.1,4477.53,3,0,2026-12-18,693.0,Low,Customer_1141,India,Delhi,Female,1992-09-26,Documentary,840909,34,1,1,1.0,2025-10-12,Escalated
+1142,2021-02-04,Partner,2021-03-06,Basic,Monthly,,,208.27,4435.12,60,0,2026-12-18,2143.0,Medium,Customer_1142,India,Delhi,Male,2006-03-31,Documentary,663759,21,1,0,3.0,2026-08-10,Not escalated
+1143,2024-06-05,App Store,2024-07-05,Standard,Monthly,,,381.73,11355.16,14,0,2026-12-18,926.0,Low,Customer_1143,India,Uttar Pradesh,Female,1983-02-02,Series,663525,44,1,0,2.0,2026-11-11,Not escalated
+1144,2023-07-05,Partner,2023-08-04,Basic,Monthly,2026-02-03,Technical,203.5,1657.97,70,1,2026-02-03,944.0,Medium,Customer_1144,India,Telangana,Female,1963-08-18,Series,354564,63,1,0,3.0,2025-02-09,Not escalated
+1145,2022-09-25,Direct,2022-10-25,Basic,Monthly,,,201.05,2822.72,33,0,2026-12-18,1545.0,Low,Customer_1145,India,Delhi,Male,2003-11-14,Movies,267522,23,1,0,5.0,2026-02-25,Not escalated
+1146,2025-04-25,App Store,2025-05-25,Standard,Annual,,,398.03,6487.99,1,0,2026-12-18,602.0,Low,Customer_1146,India,Maharashtra,Female,1970-04-18,Sports,544933,57,1,1,3.0,2026-07-30,Escalated
+1147,2025-03-31,Partner,2025-04-30,Basic,Annual,2026-07-21,Content,205.58,7086.56,70,1,2026-07-21,477.0,Medium,Customer_1147,India,Maharashtra,Male,1982-09-24,Sports,782030,44,1,0,5.0,2026-07-15,Not escalated
+1148,2022-08-19,App Store,2022-09-18,Basic,Monthly,2026-11-03,Content,201.37,4469.87,65,1,2026-11-03,1537.0,Medium,Customer_1148,India,Delhi,Other,1974-06-10,Kids,367948,53,1,1,3.0,2026-10-04,Escalated
+1149,2021-01-09,Partner,2021-02-08,Basic,Monthly,2026-07-24,Price,158.35,2882.26,72,1,2026-07-24,2022.0,High,Customer_1149,India,Delhi,Female,2002-08-21,Movies,574335,24,1,0,5.0,2026-07-31,Not escalated
+1150,2021-08-23,Direct,2021-09-22,Premium,Monthly,,,594.15,11479.42,40,0,2026-12-18,1943.0,Low,Customer_1150,India,Karnataka,Male,1967-11-24,Sports,996633,59,1,0,1.0,2025-06-20,Not escalated
+1151,2021-07-16,Partner,2021-08-15,Basic,Annual,,,205.38,4241.31,59,0,2026-12-18,1981.0,Medium,Customer_1151,India,Tamil Nadu,Female,2006-06-19,Movies,297426,20,1,0,2.0,2025-09-16,Not escalated
+1152,2025-11-29,Partner,2025-12-29,Basic,Annual,,,223.6,7222.11,34,0,2026-12-18,384.0,Low,Customer_1152,India,Uttar Pradesh,Male,1966-03-14,Sports,307757,61,1,0,2.0,2025-10-24,Not escalated
+1153,2023-12-26,App Store,2024-01-25,Basic,Monthly,2025-09-11,Technical,224.3,7838.25,87,1,2025-09-11,625.0,High,Customer_1153,India,Karnataka,Female,1977-05-25,Movies,312354,50,1,0,4.0,2026-12-10,Not escalated
+1154,2024-05-20,App Store,2024-06-19,Basic,Monthly,,,178.55,5648.72,39,0,2026-12-18,942.0,Low,Customer_1154,India,Delhi,Female,1991-10-20,Sports,921572,35,1,0,3.0,2025-09-04,Not escalated
+1155,2022-02-26,Partner,2022-03-28,Basic,Monthly,,,193.75,6115.99,27,0,2026-12-18,1756.0,Low,Customer_1155,India,Karnataka,Female,2006-08-29,Documentary,575888,20,1,0,2.0,2025-02-08,Not escalated
+1156,2025-04-03,App Store,2025-05-03,Basic,Annual,,,175.51,2382.1,27,0,2026-12-18,624.0,Low,Customer_1156,India,Telangana,Female,1979-07-04,Documentary,926169,47,1,0,1.0,2025-03-12,Not escalated
+1157,2024-08-12,Direct,2024-09-11,Basic,Annual,,,221.8,3443.0,64,0,2026-12-18,858.0,Medium,Customer_1157,India,Maharashtra,Male,2003-01-17,Sports,952979,24,1,1,2.0,2026-03-16,Escalated
+1158,2024-10-05,Partner,2024-11-04,Basic,Monthly,,,214.19,5288.22,53,0,2026-12-18,804.0,Medium,Customer_1158,India,Telangana,Male,1979-08-08,Documentary,478900,47,1,1,1.0,2025-10-24,Escalated
+1159,2023-05-06,Direct,2023-06-05,Premium,Monthly,2026-08-24,Technical,604.26,15935.45,94,1,2026-08-24,1206.0,High,Customer_1159,India,Tamil Nadu,Male,1972-03-18,Documentary,149432,55,1,0,4.0,2026-05-23,Not escalated
+1160,2024-06-28,App Store,2024-07-28,Basic,Monthly,,,201.49,2755.53,60,0,2026-12-18,903.0,Medium,Customer_1160,India,Tamil Nadu,Male,1994-12-16,Kids,373602,32,1,0,5.0,2025-04-05,Not escalated
+1161,2023-09-21,Direct,2023-10-21,Basic,Annual,,,219.71,6348.72,33,0,2026-12-18,1184.0,Low,Customer_1161,India,Karnataka,Male,1996-03-29,Kids,589403,31,1,0,5.0,2025-03-14,Not escalated
+1162,2022-12-04,Partner,2023-01-03,Premium,Annual,,,617.17,8392.88,28,0,2026-12-18,1475.0,Low,Customer_1162,India,Uttar Pradesh,Male,1996-12-30,Sports,442931,30,1,0,2.0,2026-07-15,Not escalated
+1163,2023-12-22,Partner,2024-01-21,Premium,Monthly,,,616.37,9470.09,8,0,2026-12-18,1092.0,Low,Customer_1163,India,Maharashtra,Male,1996-11-13,Series,102032,30,1,0,3.0,2026-01-11,Not escalated
+1164,2022-08-16,App Store,2022-09-15,Standard,Monthly,,,405.85,6733.16,79,0,2026-12-18,1585.0,High,Customer_1164,India,Karnataka,Male,2001-11-09,Documentary,990404,25,1,0,3.0,2026-07-05,Not escalated
+1165,2025-10-06,App Store,2025-11-05,Basic,Monthly,,,193.76,6139.82,5,0,2026-12-18,438.0,Low,Customer_1165,India,Delhi,Female,1995-10-01,Sports,372879,31,1,0,3.0,2025-10-14,Not escalated
+1166,2024-08-02,App Store,2024-09-01,Basic,Monthly,,,210.51,5999.19,79,0,2026-12-18,868.0,High,Customer_1166,India,Maharashtra,Male,1977-04-30,Series,656915,50,1,0,3.0,2026-05-27,Not escalated
+1167,2024-09-11,App Store,2024-10-11,Basic,Annual,,,211.24,4828.78,6,0,2026-12-18,828.0,Low,Customer_1167,India,Tamil Nadu,Female,1993-05-17,Series,952069,34,1,0,2.0,2025-08-18,Not escalated
+1168,2024-08-01,Partner,2024-08-31,Basic,Monthly,,,196.14,6071.12,40,0,2026-12-18,869.0,Low,Customer_1168,India,Tamil Nadu,Male,1971-11-11,Sports,590301,55,1,0,1.0,2025-01-30,Not escalated
+1169,2023-03-30,Direct,2023-04-29,Basic,Annual,,,193.73,5959.52,9,0,2026-12-18,1359.0,Low,Customer_1169,India,Maharashtra,Male,1970-02-19,Movies,725003,57,1,0,3.0,2025-04-17,Not escalated
+1170,2025-10-02,Partner,2025-11-01,Standard,Monthly,,,416.0,7868.78,39,0,2026-12-18,442.0,Low,Customer_1170,India,Uttar Pradesh,Male,1972-10-04,Movies,132326,54,1,0,1.0,2026-08-12,Not escalated
+1171,2022-01-15,App Store,2022-02-14,Basic,Monthly,,,223.96,6691.98,67,0,2026-12-18,1798.0,Medium,Customer_1171,India,Maharashtra,Male,1982-09-19,Documentary,727082,44,1,0,1.0,2026-09-18,Not escalated
+1172,2023-11-05,Partner,2023-12-05,Standard,Monthly,2025-11-18,Technical,387.76,5341.32,68,1,2025-11-18,744.0,Medium,Customer_1172,India,Delhi,Male,1992-10-03,Kids,863057,34,1,0,3.0,2025-05-27,Not escalated
+1173,2021-05-07,App Store,2021-06-06,Basic,Monthly,,,195.05,4308.73,43,0,2026-12-18,2051.0,Medium,Customer_1173,India,Maharashtra,Male,1965-02-28,Documentary,926462,62,1,0,5.0,2026-10-21,Not escalated
+1174,2022-06-22,Partner,2022-07-22,Basic,Monthly,,,204.26,2310.34,10,0,2026-12-18,1640.0,Low,Customer_1174,India,Uttar Pradesh,Male,1997-09-30,Sports,175424,29,1,0,3.0,2026-03-13,Not escalated
+1175,2023-11-16,App Store,2023-12-16,Standard,Annual,,,406.3,8105.78,75,0,2026-12-18,1128.0,High,Customer_1175,India,Karnataka,Male,1986-02-02,Movies,305538,41,1,0,1.0,2025-01-22,Not escalated
+1176,2023-06-13,App Store,2023-07-13,Premium,Monthly,,,591.16,13342.62,30,0,2026-12-18,1284.0,Low,Customer_1176,India,Karnataka,Female,1986-07-31,Documentary,142275,40,1,1,5.0,2026-02-07,Escalated
+1177,2025-09-15,Direct,2025-10-15,Basic,Monthly,,,227.25,2326.52,43,0,2026-12-18,459.0,Medium,Customer_1177,India,Delhi,Male,1973-06-13,Movies,926133,54,1,1,4.0,2026-12-11,Escalated
+1178,2024-01-26,Direct,2024-02-25,Standard,Monthly,2026-02-25,Price,405.33,8492.94,83,1,2026-02-25,761.0,High,Customer_1178,India,Uttar Pradesh,Female,1982-05-22,Series,347372,45,1,0,2.0,2025-02-04,Not escalated
+1179,2023-01-22,Direct,2023-02-21,Basic,Monthly,2026-09-21,Competitor,206.97,5432.3,99,1,2026-09-21,1338.0,High,Customer_1179,India,Uttar Pradesh,Male,1971-01-09,Kids,578350,56,1,0,2.0,2025-08-09,Not escalated
+1180,2023-02-19,App Store,2023-03-21,Basic,Annual,2026-12-14,Content,225.38,5678.33,86,1,2026-12-14,1394.0,High,Customer_1180,India,Tamil Nadu,Female,1965-08-24,Movies,528209,61,1,0,5.0,2026-04-30,Not escalated
+1181,2024-01-22,Partner,2024-02-21,Standard,Annual,,,392.26,3735.06,15,0,2026-12-18,1061.0,Low,Customer_1181,India,Uttar Pradesh,Female,1989-05-30,Series,719876,38,1,0,3.0,2025-10-16,Not escalated
+1182,2024-12-15,Partner,2025-01-14,Basic,Monthly,2026-12-05,Technical,197.67,2109.04,92,1,2026-12-05,720.0,High,Customer_1182,India,Uttar Pradesh,Female,1967-08-22,Kids,905759,59,1,1,1.0,2025-10-16,Escalated
+1183,2022-05-20,Partner,2022-06-19,Basic,Annual,2026-05-06,Content,180.2,3214.4,92,1,2026-05-06,1447.0,High,Customer_1183,India,Delhi,Female,1999-05-07,Sports,391372,28,1,0,2.0,2025-11-26,Not escalated
+1184,2023-12-04,App Store,2024-01-03,Standard,Annual,,,396.41,12524.65,14,0,2026-12-18,1110.0,Low,Customer_1184,India,Maharashtra,Male,1965-10-13,Kids,811070,61,1,0,2.0,2025-02-14,Not escalated
+1185,2023-11-16,App Store,2023-12-16,Basic,Annual,,,176.67,5715.83,31,0,2026-12-18,1128.0,Low,Customer_1185,India,Tamil Nadu,Female,1998-12-22,Kids,361847,28,1,0,3.0,2025-06-16,Not escalated
+1186,2021-01-18,Partner,2021-02-17,Basic,Monthly,,,210.22,3504.19,66,0,2026-12-18,2160.0,Medium,Customer_1186,India,Telangana,Male,1968-09-28,Series,277868,58,1,1,2.0,2026-06-19,Escalated
+1187,2025-07-25,Direct,2025-08-24,Basic,Monthly,,,205.3,5774.88,74,0,2026-12-18,511.0,High,Customer_1187,India,Maharashtra,Female,1989-06-06,Sports,195629,38,1,0,3.0,2025-01-23,Not escalated
+1188,2023-11-07,Partner,2023-12-07,Premium,Monthly,2025-12-02,Competitor,594.84,14375.46,75,1,2025-12-02,756.0,High,Customer_1188,Other,Karnataka,Female,1963-08-08,Documentary,434871,63,1,2,2.0,2025-02-13,Escalated
+1189,2022-03-19,Partner,2022-04-18,Standard,Annual,,,397.49,14125.13,74,0,2026-12-18,1735.0,High,Customer_1189,India,Tamil Nadu,Male,2001-03-02,Documentary,604438,26,1,0,4.0,2026-11-15,Not escalated
+1190,2024-03-02,Partner,2024-04-01,Basic,Annual,2025-11-21,Competitor,210.42,2240.98,90,1,2025-11-21,629.0,High,Customer_1190,India,Maharashtra,Female,1986-01-17,Series,802215,41,1,1,3.0,2026-05-24,Escalated
+1191,2024-05-22,Direct,2024-06-21,Basic,Monthly,2026-07-30,Technical,181.96,4247.07,85,1,2026-07-30,799.0,High,Customer_1191,India,Uttar Pradesh,Male,1966-06-03,Movies,863533,61,1,0,5.0,2025-10-14,Not escalated
+1192,2025-07-30,Partner,2025-08-29,Standard,Monthly,,,402.06,9887.08,68,0,2026-12-18,506.0,Medium,Customer_1192,India,Maharashtra,Female,2004-11-04,Documentary,574382,22,1,0,5.0,2025-04-13,Not escalated
+1193,2021-03-04,App Store,2021-04-03,Basic,Annual,2026-06-01,Technical,209.49,3480.62,83,1,2026-06-01,1915.0,High,Customer_1193,India,Karnataka,Female,1995-01-23,Sports,468053,32,1,2,2.0,2025-08-03,Escalated
+1194,2023-01-26,App Store,2023-02-25,Standard,Annual,,,372.27,3467.58,68,0,2026-12-18,1422.0,Medium,Customer_1194,Other,Tamil Nadu,Male,2003-03-22,Movies,257042,24,1,0,1.0,2025-11-11,Not escalated
+1195,2021-11-25,Direct,2021-12-25,Standard,Monthly,,,409.27,3871.26,51,0,2026-12-18,1849.0,Medium,Customer_1195,India,Karnataka,Female,1992-07-13,Movies,922683,34,1,0,3.0,2026-05-18,Not escalated
+1196,2023-11-15,App Store,2023-12-15,Basic,Annual,,,173.89,3599.75,10,0,2026-12-18,1129.0,Low,Customer_1196,India,Karnataka,Female,1989-06-05,Series,456449,38,1,0,2.0,2026-10-11,Not escalated
+1197,2023-07-05,App Store,2023-08-04,Basic,Monthly,,,197.24,5402.26,45,0,2026-12-18,1262.0,Medium,Customer_1197,India,Telangana,Male,1979-02-23,Movies,788175,48,1,1,5.0,2025-04-02,Escalated
+1198,2023-05-18,Partner,2023-06-17,Basic,Monthly,2026-09-23,Other,181.55,5011.67,69,1,2026-09-23,1224.0,Medium,Customer_1198,India,Uttar Pradesh,Male,1995-05-23,Sports,663341,32,1,0,3.0,2025-12-10,Not escalated
+1199,2025-11-29,App Store,2025-12-29,Basic,Monthly,2025-12-25,Competitor,220.47,2880.92,90,1,2025-12-25,26.0,High,Customer_1199,India,Karnataka,Male,1999-11-04,Sports,938327,27,1,0,2.0,2026-02-01,Not escalated
+1200,2023-08-29,Direct,2023-09-28,Basic,Annual,,,181.64,5816.7,40,0,2026-12-18,1207.0,Low,Customer_1200,India,Maharashtra,Female,1999-05-03,Series,975902,28,1,0,2.0,2025-01-31,Not escalated
+1201,2023-01-21,Partner,2023-02-20,Premium,Annual,,,574.25,10658.39,52,0,2026-12-18,1427.0,Medium,Customer_1201,India,Tamil Nadu,Male,1964-10-11,Documentary,736150,62,1,1,5.0,2026-08-25,Escalated
+1202,2021-05-03,Direct,2021-06-02,Basic,Monthly,,,201.0,7035.46,37,0,2026-12-18,2055.0,Low,Customer_1202,India,Uttar Pradesh,Female,1964-02-11,Series,695630,63,1,1,1.0,2026-06-23,Escalated
+1203,2022-06-13,Partner,2022-07-13,Standard,Monthly,,,392.79,4441.85,64,0,2026-12-18,1649.0,Medium,Customer_1203,India,Delhi,Female,1997-01-08,Series,223537,30,1,0,5.0,2025-04-29,Not escalated
+1204,2025-06-27,Partner,2025-07-27,Standard,Monthly,,,376.43,11827.71,11,0,2026-12-18,539.0,Low,Customer_1204,India,Karnataka,Male,1998-03-11,Movies,114575,29,1,0,2.0,2026-06-02,Not escalated
+1205,2023-04-05,Direct,2023-05-05,Basic,Monthly,2026-04-29,Other,206.89,6917.05,98,1,2026-04-29,1120.0,High,Customer_1205,India,Karnataka,Male,2004-07-16,Movies,591426,22,1,0,5.0,2025-02-26,Not escalated
+1206,2025-07-21,Partner,2025-08-20,Basic,Monthly,,,169.13,5248.94,76,0,2026-12-18,515.0,High,Customer_1206,India,Maharashtra,Female,1963-11-02,Kids,734506,63,1,0,3.0,2025-04-27,Not escalated
+1207,2023-08-31,Partner,2023-09-30,Basic,Monthly,2025-09-13,Other,183.46,5622.6,80,1,2025-09-13,744.0,High,Customer_1207,India,Karnataka,Female,1975-03-23,Documentary,771527,52,1,0,3.0,2026-10-09,Not escalated
+1208,2023-09-28,App Store,2023-10-28,Standard,Monthly,2025-10-13,Competitor,390.37,7072.21,73,1,2025-10-13,746.0,High,Customer_1208,India,Telangana,Male,1972-10-06,Movies,325778,54,1,0,2.0,2026-02-01,Not escalated
+1209,2023-02-24,Partner,2023-03-26,Basic,Monthly,2025-11-26,Technical,211.03,5903.27,68,1,2025-11-26,1006.0,Medium,Customer_1209,India,Karnataka,Male,1993-11-29,Series,552883,33,1,1,4.0,2025-07-10,Escalated
+1210,2023-10-14,Direct,2023-11-13,Standard,Monthly,,,418.43,10135.09,47,0,2026-12-18,1161.0,Medium,Customer_1210,India,Delhi,Male,1978-02-26,Movies,875942,49,1,0,4.0,2026-01-09,Not escalated
+1211,2021-05-02,App Store,2021-06-01,Premium,Annual,,,615.54,12240.27,74,0,2026-12-18,2056.0,High,Customer_1211,India,Telangana,Other,2004-04-15,Movies,186136,23,1,1,3.0,2026-07-20,Escalated
+1212,2021-04-16,App Store,2021-05-16,Standard,Monthly,2026-05-15,Other,396.7,14204.69,89,1,2026-05-15,1855.0,High,Customer_1212,India,Telangana,Male,1976-07-30,Sports,445500,50,1,1,3.0,2026-11-16,Escalated
+1213,2023-05-19,App Store,2023-06-18,Premium,Monthly,2026-02-10,Other,562.59,9076.11,65,1,2026-02-10,998.0,Medium,Customer_1213,India,Karnataka,Female,1980-11-29,Documentary,950071,46,1,0,3.0,2026-12-13,Not escalated
+1214,2023-12-28,Partner,2024-01-27,Standard,Annual,,,404.86,7922.31,30,0,2026-12-18,1086.0,Low,Customer_1214,India,Tamil Nadu,Male,1992-01-27,Documentary,279653,35,1,0,3.0,2026-08-15,Not escalated
+1215,2023-10-03,Partner,2023-11-02,Premium,Monthly,,,621.06,20668.94,17,0,2026-12-18,1172.0,Low,Customer_1215,India,Telangana,Female,1975-01-11,Documentary,385002,52,1,1,5.0,2026-06-18,Escalated
+1216,2023-02-23,App Store,2023-03-25,Premium,Monthly,2026-10-23,Content,617.51,9937.11,90,1,2026-10-23,1338.0,High,Customer_1216,India,Tamil Nadu,Male,1977-11-28,Movies,521151,49,1,0,1.0,2026-05-21,Not escalated
+1217,2022-06-21,App Store,2022-07-21,Standard,Monthly,2026-07-07,Technical,405.94,4982.94,83,1,2026-07-07,1477.0,High,Customer_1217,India,Karnataka,Male,1987-03-28,Movies,719556,40,1,1,2.0,2025-04-29,Escalated
+1218,2024-07-18,App Store,2024-08-17,Standard,Monthly,,,381.16,6357.75,51,0,2026-12-18,883.0,Medium,Customer_1218,India,Karnataka,Female,1998-08-01,Series,329677,28,1,1,5.0,2025-12-27,Escalated
+1219,2024-01-10,Direct,2024-02-09,Premium,Monthly,,,591.12,17296.6,66,0,2026-12-18,1073.0,Medium,Customer_1219,India,Uttar Pradesh,Female,2005-12-01,Kids,813076,21,1,3,4.0,2026-09-10,Escalated
+1220,2021-03-28,App Store,2021-04-27,Basic,Monthly,,,228.01,7313.63,25,0,2026-12-18,2091.0,Low,Customer_1220,India,Maharashtra,Male,1964-10-23,Documentary,312239,62,1,1,2.0,2026-10-20,Escalated
+1221,2023-04-07,Direct,2023-05-07,Standard,Monthly,2026-02-24,Competitor,377.75,4232.48,84,1,2026-02-24,1054.0,High,Customer_1221,India,Maharashtra,Male,1994-04-29,Documentary,431397,33,1,0,3.0,2026-09-17,Not escalated
+1222,2024-07-22,Partner,2024-08-21,Standard,Monthly,2026-11-02,Price,381.78,9700.25,85,1,2026-11-02,833.0,High,Customer_1222,India,Delhi,Male,1993-05-29,Movies,615935,34,1,0,1.0,2026-05-12,Not escalated
+1223,2024-12-02,Partner,2025-01-01,Premium,Monthly,2025-08-22,Content,613.14,14644.26,83,1,2025-08-22,263.0,High,Customer_1223,India,Telangana,Male,1976-05-08,Kids,110877,51,1,1,1.0,2025-07-19,Escalated
+1224,2022-06-08,Partner,2022-07-08,Basic,Monthly,2026-10-02,Other,192.53,5145.62,84,1,2026-10-02,1577.0,High,Customer_1224,India,Uttar Pradesh,Male,1995-07-03,Kids,790610,31,1,0,5.0,2026-11-13,Not escalated
+1225,2025-08-16,Partner,2025-09-15,Standard,Monthly,,,381.27,10214.06,15,0,2026-12-18,489.0,Low,Customer_1225,India,Maharashtra,Female,1990-01-30,Series,701931,37,1,0,4.0,2026-03-08,Not escalated
+1226,2024-04-05,App Store,2024-05-05,Standard,Monthly,2025-08-18,Other,421.92,14710.28,86,1,2025-08-18,500.0,High,Customer_1226,India,Uttar Pradesh,Male,1974-12-31,Sports,851458,52,1,0,1.0,2026-02-08,Not escalated
+1227,2023-03-11,App Store,2023-04-10,Premium,Annual,,,605.92,10726.49,60,0,2026-12-18,1378.0,Medium,Customer_1227,India,Karnataka,Female,1980-03-15,Documentary,347397,47,1,1,4.0,2026-09-05,Escalated
+1228,2024-02-20,App Store,2024-03-21,Basic,Monthly,,,193.27,3168.37,67,0,2026-12-18,1032.0,Medium,Customer_1228,India,Delhi,Male,1977-06-16,Documentary,457902,50,1,0,3.0,2026-11-07,Not escalated
+1229,2025-05-11,App Store,2025-06-10,Standard,Monthly,,,381.81,9268.17,32,0,2026-12-18,586.0,Low,Customer_1229,India,Telangana,Male,2006-10-08,Kids,908711,20,1,1,3.0,2026-07-10,Escalated
+1230,2022-02-19,Direct,2022-03-21,Standard,Monthly,,,429.71,8604.39,53,0,2026-12-18,1763.0,Medium,Customer_1230,India,Karnataka,Female,1986-09-07,Movies,160123,40,1,1,5.0,2026-09-02,Escalated
+1231,2021-10-02,Partner,2021-11-01,Premium,Monthly,,,598.63,12729.94,3,0,2026-12-18,1903.0,Low,Customer_1231,India,Karnataka,Male,1985-08-09,Series,542081,41,1,2,5.0,2025-06-10,Escalated
+1232,2023-03-16,App Store,2023-04-15,Premium,Annual,2025-08-29,Technical,619.96,6162.25,87,1,2025-08-29,897.0,High,Customer_1232,India,Maharashtra,Female,1978-07-16,Documentary,535577,48,1,0,1.0,2025-03-17,Not escalated
+1233,2021-06-03,Partner,2021-07-03,Standard,Monthly,2026-07-22,Other,412.4,5010.98,69,1,2026-07-22,1875.0,Medium,Customer_1233,India,Uttar Pradesh,Male,2000-03-02,Sports,502743,27,1,0,2.0,2025-10-08,Not escalated
+1234,2025-03-06,Direct,2025-04-05,Standard,Monthly,2025-09-28,Competitor,391.19,13374.98,88,1,2025-09-28,206.0,High,Customer_1234,India,Telangana,Female,1999-10-22,Kids,490402,27,1,0,2.0,2025-07-05,Not escalated
+1235,2025-11-08,App Store,2025-12-08,Basic,Annual,,,191.31,1896.3,12,0,2026-12-18,405.0,Low,Customer_1235,India,Uttar Pradesh,Female,1972-09-10,Movies,772551,54,1,1,5.0,2025-07-04,Escalated
+1236,2024-01-11,App Store,2024-02-10,Premium,Annual,,,620.69,15221.85,56,0,2026-12-18,1072.0,Medium,Customer_1236,India,Tamil Nadu,Female,1976-09-12,Movies,277280,50,1,0,4.0,2025-04-13,Not escalated
+1237,2021-05-06,Partner,2021-06-05,Basic,Annual,2026-01-01,Technical,220.94,6435.56,71,1,2026-01-01,1701.0,High,Customer_1237,India,Delhi,Male,1970-07-02,Documentary,902033,56,1,0,4.0,2026-10-10,Not escalated
+1238,2024-03-01,App Store,2024-03-31,Standard,Monthly,2026-03-17,Price,370.85,3089.99,99,1,2026-03-17,746.0,High,Customer_1238,India,Tamil Nadu,Male,1994-10-23,Movies,906529,32,1,0,1.0,2025-01-20,Not escalated
+1239,2023-03-20,Direct,2023-04-19,Standard,Monthly,2026-11-30,Content,407.25,5798.0,79,1,2026-11-30,1351.0,High,Customer_1239,India,Karnataka,Male,1962-02-12,Series,261452,65,1,1,5.0,2026-01-31,Escalated
+1240,2022-05-22,App Store,2022-06-21,Basic,Annual,,,197.18,3659.27,14,0,2026-12-18,1671.0,Low,Customer_1240,India,Karnataka,Female,1994-09-16,Sports,976732,32,1,0,3.0,2025-12-03,Not escalated
+1241,2022-07-24,Partner,2022-08-23,Basic,Monthly,,,183.5,4072.03,59,0,2026-12-18,1608.0,Medium,Customer_1241,India,Tamil Nadu,Male,1977-09-14,Documentary,335842,49,1,0,2.0,2025-06-08,Not escalated
+1242,2023-09-23,Direct,2023-10-23,Basic,Monthly,2026-01-24,Price,202.93,3564.4,87,1,2026-01-24,854.0,High,Customer_1242,India,Tamil Nadu,Male,1999-09-08,Movies,146572,27,1,1,3.0,2026-01-06,Escalated
+1243,2024-03-17,App Store,2024-04-16,Premium,Annual,,,578.76,15147.29,62,0,2026-12-18,1006.0,Medium,Customer_1243,India,Maharashtra,Male,1965-09-03,Sports,458258,61,1,0,3.0,2026-06-15,Not escalated
+1244,2021-10-27,Direct,2021-11-26,Standard,Monthly,,,392.0,5620.94,36,0,2026-12-18,1878.0,Low,Customer_1244,India,Delhi,Male,1992-01-12,Kids,816170,35,1,0,2.0,2026-12-04,Not escalated
+1245,2024-01-28,Partner,2024-02-27,Basic,Monthly,2026-06-24,Other,187.02,1629.6,68,1,2026-06-24,878.0,Medium,Customer_1245,India,Telangana,Male,1970-11-22,Sports,860137,56,1,0,5.0,2026-08-21,Not escalated
+1246,2025-08-19,Direct,2025-09-18,Standard,Monthly,2025-10-23,Technical,391.5,3149.22,77,1,2025-10-23,65.0,High,Customer_1246,India,Tamil Nadu,Male,1992-01-31,Series,681144,35,1,1,5.0,2026-10-20,Escalated
+1247,2025-05-23,App Store,2025-06-22,Basic,Monthly,,,197.93,3498.28,53,0,2026-12-18,574.0,Medium,Customer_1247,India,Telangana,Male,1971-06-01,Kids,830068,56,1,0,1.0,2026-03-26,Not escalated
+1248,2024-01-15,Partner,2024-02-14,Premium,Monthly,,,583.77,10581.74,23,0,2026-12-18,1068.0,Low,Customer_1248,India,Maharashtra,Female,1986-07-22,Documentary,335292,40,1,1,5.0,2025-06-21,Escalated
+1249,2022-09-17,Partner,2022-10-17,Basic,Annual,,,222.6,7693.26,72,0,2026-12-18,1553.0,High,Customer_1249,India,Maharashtra,Male,2004-03-02,Documentary,891089,23,1,0,3.0,2026-04-28,Not escalated
+1250,2024-09-03,Direct,2024-10-03,Basic,Monthly,2026-04-10,Other,206.4,1910.0,65,1,2026-04-10,584.0,Medium,Customer_1250,India,Delhi,Male,1998-06-01,Kids,671639,29,1,0,4.0,2025-10-26,Not escalated
+1251,2024-02-03,Direct,2024-03-04,Basic,Monthly,,,225.92,5160.42,65,0,2026-12-18,1049.0,Medium,Customer_1251,India,Telangana,Female,1976-03-30,Documentary,220224,51,1,0,4.0,2026-08-10,Not escalated
+1252,2024-11-04,Direct,2024-12-04,Standard,Monthly,,,396.6,9589.3,38,0,2026-12-18,774.0,Low,Customer_1252,India,Tamil Nadu,Female,1998-04-19,Kids,215778,29,1,1,3.0,2025-10-31,Escalated
+1253,2021-05-29,App Store,2021-06-28,Basic,Monthly,,,190.77,5261.38,33,0,2026-12-18,2029.0,Low,Customer_1253,India,Delhi,Male,1994-08-06,Series,340572,32,1,2,4.0,2025-02-19,Escalated
+1254,2021-04-18,Partner,2021-05-18,Standard,Monthly,,,425.38,11010.78,36,0,2026-12-18,2070.0,Low,Customer_1254,India,Maharashtra,Female,1982-08-13,Kids,162465,44,1,0,4.0,2026-05-11,Not escalated
+1255,2024-03-18,Direct,2024-04-17,Basic,Annual,,,190.33,1566.02,35,0,2026-12-18,1005.0,Low,Customer_1255,India,Maharashtra,Female,1995-08-07,Documentary,354473,31,1,0,5.0,2026-01-14,Not escalated
+1256,2022-07-09,Direct,2022-08-08,Basic,Monthly,2026-04-01,Competitor,196.33,5044.11,82,1,2026-04-01,1362.0,High,Customer_1256,India,Tamil Nadu,Female,2001-03-08,Sports,994139,26,1,1,3.0,2025-02-12,Escalated
+1257,2022-03-12,App Store,2022-04-11,Basic,Monthly,,,209.8,3572.24,71,0,2026-12-18,1742.0,High,Customer_1257,India,Tamil Nadu,Female,1978-11-26,Series,316084,48,1,0,4.0,2025-10-18,Not escalated
+1258,2023-02-09,Partner,2023-03-11,Basic,Annual,,,180.43,5348.0,56,0,2026-12-18,1408.0,Medium,Customer_1258,India,Karnataka,Female,1975-12-31,Sports,672732,51,1,0,5.0,2026-03-13,Not escalated
+1259,2024-08-17,App Store,2024-09-16,Premium,Monthly,,,609.67,8092.9,3,0,2026-12-18,853.0,Low,Customer_1259,India,Karnataka,Male,1974-01-05,Sports,979771,53,1,2,5.0,2026-09-24,Escalated
+1260,2021-11-25,App Store,2021-12-25,Basic,Annual,,,207.75,5828.17,5,0,2026-12-18,1849.0,Low,Customer_1260,Other,Telangana,Male,1964-07-12,Sports,327900,62,1,0,1.0,2025-03-02,Not escalated
+1261,2025-11-13,Partner,2025-12-13,Premium,Monthly,,,618.04,15768.59,2,0,2026-12-18,400.0,Low,Customer_1261,India,Karnataka,Female,2001-05-19,Series,726562,26,1,0,3.0,2025-10-17,Not escalated
+1262,2023-02-08,Partner,2023-03-10,Basic,Monthly,,,212.35,5577.19,55,0,2026-12-18,1409.0,Medium,Customer_1262,India,Tamil Nadu,Other,1987-10-14,Sports,505030,39,1,0,3.0,2026-11-08,Not escalated
+1263,2021-10-02,App Store,2021-11-01,Basic,Annual,,,218.5,2824.45,17,0,2026-12-18,1903.0,Low,Customer_1263,India,Maharashtra,Male,1996-06-15,Documentary,356779,31,1,0,4.0,2025-11-24,Not escalated
+1264,2021-05-10,App Store,2021-06-09,Basic,Monthly,,,197.34,5276.25,31,0,2026-12-18,2048.0,Low,Customer_1264,India,Karnataka,Male,1966-06-16,Sports,955078,61,1,1,4.0,2025-02-09,Escalated
+1265,2025-04-15,App Store,2025-05-15,Basic,Monthly,,,186.06,5327.9,66,0,2026-12-18,612.0,Medium,Customer_1265,India,Uttar Pradesh,Female,1982-09-14,Series,691039,44,1,0,5.0,2025-03-06,Not escalated
+1266,2021-07-26,Direct,2021-08-25,Standard,Monthly,,,430.65,9346.61,11,0,2026-12-18,1971.0,Low,Customer_1266,India,Karnataka,Male,2002-07-23,Movies,494852,24,1,0,3.0,2026-08-03,Not escalated
+1267,2023-02-05,App Store,2023-03-07,Standard,Annual,2026-10-01,Competitor,376.1,6593.12,89,1,2026-10-01,1334.0,High,Customer_1267,India,Maharashtra,Female,1975-11-08,Sports,830883,51,1,0,4.0,2026-03-04,Not escalated
+1268,2024-05-06,Partner,2024-06-05,Basic,Monthly,2026-07-29,Technical,177.6,2249.04,69,1,2026-07-29,814.0,Medium,Customer_1268,Other,Karnataka,Male,2005-01-17,Sports,910399,22,1,0,5.0,2025-01-27,Not escalated
+1269,2023-07-26,Direct,2023-08-25,Standard,Monthly,,,407.48,6568.13,23,0,2026-12-18,1241.0,Low,Customer_1269,India,Karnataka,Female,1994-08-25,Kids,803333,32,1,0,1.0,2025-06-19,Not escalated
+1270,2022-04-25,Partner,2022-05-25,Standard,Annual,,,423.37,12441.66,8,0,2026-12-18,1698.0,Low,Customer_1270,India,Karnataka,Female,1974-07-16,Series,881927,52,1,1,4.0,2025-11-21,Escalated
+1271,2021-07-17,App Store,2021-08-16,Premium,Annual,,,601.84,11713.74,50,0,2026-12-18,1980.0,Medium,Customer_1271,Other,Karnataka,Female,1984-03-22,Movies,389809,43,1,0,2.0,2026-05-19,Not escalated
+1272,2024-07-23,App Store,2024-08-22,Premium,Monthly,,,613.99,16992.77,59,0,2026-12-18,878.0,Medium,Customer_1272,India,Karnataka,Female,1972-10-03,Sports,409740,54,1,0,5.0,2025-07-02,Not escalated
+1273,2023-06-15,Direct,2023-07-15,Standard,Monthly,,,369.06,10600.35,15,0,2026-12-18,1282.0,Low,Customer_1273,India,Karnataka,Female,1981-04-17,Documentary,309417,46,1,0,3.0,2025-11-08,Not escalated
+1274,2021-03-29,Partner,2021-04-28,Standard,Monthly,,,391.51,10522.52,42,0,2026-12-18,2090.0,Medium,Customer_1274,India,Telangana,Female,1969-01-24,Movies,726407,58,1,0,4.0,2025-12-16,Not escalated
+1275,2021-11-27,Direct,2021-12-27,Standard,Monthly,,,370.89,9961.76,24,0,2026-12-18,1847.0,Low,Customer_1275,India,Telangana,Female,1981-09-05,Movies,822849,45,1,1,4.0,2025-03-10,Escalated
+1276,2023-10-25,App Store,2023-11-24,Standard,Monthly,2026-07-31,Competitor,410.71,10309.9,72,1,2026-07-31,1010.0,High,Customer_1276,India,Maharashtra,Male,2004-06-03,Sports,694447,23,1,1,2.0,2026-03-29,Escalated
+1277,2021-11-04,Direct,2021-12-04,Standard,Monthly,,,375.79,8461.22,37,0,2026-12-18,1870.0,Low,Customer_1277,India,Maharashtra,Female,2003-10-10,Sports,639283,23,1,0,3.0,2025-10-07,Not escalated
+1278,2022-12-16,Partner,2023-01-15,Basic,Monthly,,,179.83,2434.69,56,0,2026-12-18,1463.0,Medium,Customer_1278,India,Delhi,Male,1972-01-16,Series,794089,55,1,0,4.0,2026-11-17,Not escalated
+1279,2021-08-16,Direct,2021-09-15,Standard,Monthly,,,406.71,12851.42,19,0,2026-12-18,1950.0,Low,Customer_1279,India,Uttar Pradesh,Female,2005-03-29,Movies,263315,22,1,0,4.0,2025-08-07,Not escalated
+1280,2024-12-26,Partner,2025-01-25,Premium,Annual,,,614.93,21522.18,63,0,2026-12-18,722.0,Medium,Customer_1280,India,Tamil Nadu,Female,1990-01-17,Documentary,429335,37,1,1,2.0,2025-11-30,Escalated
+1281,2024-02-26,App Store,2024-03-27,Basic,Monthly,,,196.62,4141.12,79,0,2026-12-18,1026.0,High,Customer_1281,India,Karnataka,Male,2006-04-03,Sports,736329,21,1,0,5.0,2025-04-14,Not escalated
+1282,2024-12-02,Direct,2025-01-01,Premium,Annual,2026-09-22,Content,607.55,20736.1,82,1,2026-09-22,659.0,High,Customer_1282,India,Karnataka,Male,1993-05-03,Documentary,147012,34,1,1,1.0,2026-04-29,Escalated
+1283,2021-04-06,Partner,2021-05-06,Premium,Annual,,,607.07,21820.43,13,0,2026-12-18,2082.0,Low,Customer_1283,India,Maharashtra,Male,1980-03-19,Series,919803,47,1,0,2.0,2025-03-11,Not escalated
+1284,2022-11-17,Partner,2022-12-17,Basic,Monthly,2025-10-31,Content,195.77,4231.27,77,1,2025-10-31,1079.0,High,Customer_1284,India,Maharashtra,Female,1999-03-14,Sports,253935,28,1,1,5.0,2025-11-10,Escalated
+1285,2022-05-04,Direct,2022-06-03,Standard,Annual,2025-11-20,Competitor,382.58,10820.11,69,1,2025-11-20,1296.0,Medium,Customer_1285,India,Telangana,Male,1986-01-07,Series,808294,41,1,1,4.0,2026-07-25,Escalated
+1286,2024-02-12,Partner,2024-03-13,Premium,Annual,,,607.47,15810.09,12,0,2026-12-18,1040.0,Low,Customer_1286,India,Maharashtra,Male,1962-03-10,Movies,654897,65,1,0,3.0,2026-08-27,Not escalated
+1287,2025-02-09,Partner,2025-03-11,Premium,Monthly,,,608.2,8906.12,38,0,2026-12-18,677.0,Low,Customer_1287,India,Karnataka,Female,2003-10-23,Documentary,862858,23,1,1,3.0,2026-08-03,Escalated
+1288,2022-02-20,Partner,2022-03-22,Basic,Annual,2025-11-26,Price,212.41,1979.34,99,1,2025-11-26,1375.0,High,Customer_1288,India,Maharashtra,Female,2004-02-12,Sports,797589,23,1,0,5.0,2026-05-20,Not escalated
+1289,2024-11-06,App Store,2024-12-06,Basic,Monthly,,,203.68,4214.94,11,0,2026-12-18,772.0,Low,Customer_1289,India,Delhi,Male,1994-10-12,Sports,564256,32,1,0,2.0,2025-11-28,Not escalated
+1290,2023-11-26,Direct,2023-12-26,Standard,Annual,,,381.47,11460.02,4,0,2026-12-18,1118.0,Low,Customer_1290,India,Karnataka,Male,1969-10-15,Movies,780443,57,1,0,2.0,2025-04-20,Not escalated
+1291,2025-02-13,App Store,2025-03-15,Basic,Monthly,,,209.36,3580.85,10,0,2026-12-18,673.0,Low,Customer_1291,India,Tamil Nadu,Female,1988-09-23,Sports,411847,38,1,0,3.0,2025-01-21,Not escalated
+1292,2021-05-29,Partner,2021-06-28,Basic,Monthly,,,198.98,5962.29,5,0,2026-12-18,2029.0,Low,Customer_1292,India,Karnataka,Female,1978-03-22,Sports,625312,49,1,0,5.0,2025-08-30,Not escalated
+1293,2025-12-15,App Store,2026-01-14,Basic,Monthly,,,191.76,5049.89,40,0,2026-12-18,368.0,Low,Customer_1293,India,Uttar Pradesh,Female,2005-06-15,Sports,923558,22,1,1,3.0,2026-01-09,Escalated
+1294,2023-03-05,App Store,2023-04-04,Basic,Annual,2026-11-16,Price,194.58,5346.12,66,1,2026-11-16,1352.0,Medium,Customer_1294,India,Karnataka,Male,1973-12-03,Kids,176282,53,1,0,4.0,2025-10-15,Not escalated
+1295,2022-05-27,Partner,2022-06-26,Standard,Monthly,2026-07-24,Price,388.65,6218.69,87,1,2026-07-24,1519.0,High,Customer_1295,India,Tamil Nadu,Male,2003-12-12,Sports,420220,23,1,0,5.0,2026-04-30,Not escalated
+1296,2021-11-30,App Store,2021-12-30,Standard,Monthly,,,412.33,8725.45,21,0,2026-12-18,1844.0,Low,Customer_1296,India,Uttar Pradesh,Male,1974-12-22,Movies,115559,52,1,1,5.0,2026-06-29,Escalated
+1297,2025-12-04,Direct,2026-01-03,Standard,Monthly,,,377.73,4943.62,19,0,2026-12-18,379.0,Low,Customer_1297,India,Uttar Pradesh,Female,2000-04-29,Series,580843,27,1,0,3.0,2025-12-07,Not escalated
+1298,2025-06-02,Partner,2025-07-02,Standard,Monthly,,,384.1,5724.72,78,0,2026-12-18,564.0,High,Customer_1298,India,Tamil Nadu,Male,1968-05-17,Sports,803926,59,1,0,3.0,2025-05-18,Not escalated
+1299,2021-08-28,App Store,2021-09-27,Basic,Annual,,,194.07,2040.8,76,0,2026-12-18,1938.0,High,Customer_1299,India,Tamil Nadu,Male,1993-08-30,Series,134701,33,1,0,1.0,2026-11-02,Not escalated
+1300,2023-03-24,App Store,2023-04-23,Basic,Annual,2026-09-05,Price,223.21,2578.0,88,1,2026-09-05,1261.0,High,Customer_1300,India,Telangana,Female,1998-09-18,Documentary,594438,28,1,0,1.0,2026-10-01,Not escalated
+1301,2024-09-01,App Store,2024-10-01,Basic,Monthly,,,214.81,2984.65,37,0,2026-12-18,838.0,Low,Customer_1301,India,Tamil Nadu,Female,1991-11-02,Movies,473696,35,1,1,3.0,2026-08-16,Escalated
+1302,2023-12-15,Partner,2024-01-14,Basic,Monthly,2025-09-09,Price,174.39,4228.36,95,1,2025-09-09,634.0,High,Customer_1302,India,Karnataka,Female,2006-12-10,Series,804440,20,1,0,4.0,2026-07-24,Not escalated
+1303,2021-12-12,Partner,2022-01-11,Basic,Monthly,,,219.27,4463.0,74,0,2026-12-18,1832.0,High,Customer_1303,India,Delhi,Male,1999-07-21,Movies,298117,27,1,0,5.0,2026-09-04,Not escalated
+1304,2022-10-21,Partner,2022-11-20,Basic,Monthly,,,219.24,3392.59,1,0,2026-12-18,1519.0,Low,Customer_1304,India,Delhi,Male,1980-01-24,Movies,246509,47,1,0,3.0,2026-09-18,Not escalated
+1305,2022-11-04,Partner,2022-12-04,Basic,Annual,,,181.39,5824.64,13,0,2026-12-18,1505.0,Low,Customer_1305,India,Tamil Nadu,Male,1993-06-14,Movies,185216,34,1,0,3.0,2026-11-28,Not escalated
+1306,2022-06-12,Direct,2022-07-12,Basic,Annual,2025-10-01,Price,161.18,3659.45,98,1,2025-10-01,1207.0,High,Customer_1306,India,Delhi,Male,1991-01-24,Movies,466680,36,1,1,5.0,2026-04-18,Escalated
+1307,2025-10-21,Partner,2025-11-20,Standard,Monthly,2025-09-26,Price,397.92,13468.42,69,1,2025-09-26,,Medium,Customer_1307,India,Maharashtra,Female,1970-09-05,Sports,538776,56,1,1,2.0,2025-07-31,Escalated
+1308,2022-01-06,Partner,2022-02-05,Standard,Monthly,2026-02-19,Other,415.84,10719.95,68,1,2026-02-19,1505.0,Medium,Customer_1308,India,Telangana,Male,2001-05-30,Kids,927251,26,1,0,1.0,2026-08-30,Not escalated
+1309,2024-07-14,Direct,2024-08-13,Premium,Monthly,,,622.87,5258.3,48,0,2026-12-18,887.0,Medium,Customer_1309,India,Maharashtra,Female,1989-03-05,Kids,519283,38,1,0,5.0,2026-05-04,Not escalated
+1310,2025-07-24,App Store,2025-08-23,Standard,Monthly,,,385.94,12958.83,3,0,2026-12-18,512.0,Low,Customer_1310,India,Karnataka,Female,1998-08-10,Movies,254438,28,1,0,3.0,2025-02-05,Not escalated
+1311,2024-12-22,Partner,2025-01-21,Standard,Monthly,2026-12-11,Price,425.28,13612.78,81,1,2026-12-11,719.0,High,Customer_1311,India,Delhi,Other,1985-04-07,Kids,729113,42,1,1,1.0,2026-08-22,Escalated
+1312,2024-12-30,App Store,2025-01-29,Basic,Annual,,,165.58,4269.91,51,0,2026-12-18,718.0,Medium,Customer_1312,India,Maharashtra,Male,1992-01-23,Documentary,155374,35,1,0,2.0,2025-01-26,Not escalated
+1313,2021-10-17,Partner,2021-11-16,Standard,Monthly,2026-10-07,Competitor,393.48,9039.68,91,1,2026-10-07,1816.0,High,Customer_1313,India,Maharashtra,Male,2004-11-24,Series,410760,22,1,0,2.0,2025-12-24,Not escalated
+1314,2021-09-01,App Store,2021-10-01,Basic,Annual,,,192.74,3986.24,60,0,2026-12-18,1934.0,Medium,Customer_1314,India,Maharashtra,Male,2003-10-27,Documentary,688119,23,1,0,2.0,2025-07-29,Not escalated
+1315,2024-11-30,Direct,2024-12-30,Basic,Monthly,,,216.29,4650.43,8,0,2026-12-18,748.0,Low,Customer_1315,India,Maharashtra,Male,1968-08-25,Series,328563,58,1,1,3.0,2026-05-05,Escalated
+1316,2024-09-25,Direct,2024-10-25,Basic,Monthly,,,218.47,6453.21,49,0,2026-12-18,814.0,Medium,Customer_1316,India,Maharashtra,Male,2004-06-02,Sports,635082,23,1,0,5.0,2026-05-05,Not escalated
+1317,2024-09-16,Partner,2024-10-16,Basic,Monthly,,,213.31,4771.31,7,0,2026-12-18,823.0,Low,Customer_1317,India,Maharashtra,Male,1971-10-12,Series,507970,55,1,0,4.0,2026-03-18,Not escalated
+1318,2023-02-04,Partner,2023-03-06,Basic,Monthly,2026-12-14,Price,178.74,2310.87,91,1,2026-12-14,1409.0,High,Customer_1318,India,Telangana,Female,1965-10-14,Documentary,956826,61,1,0,5.0,2026-09-19,Not escalated
+1319,2023-08-14,App Store,2023-09-13,Standard,Monthly,,,411.94,3966.56,60,0,2026-12-18,1222.0,Medium,Customer_1319,India,Maharashtra,Male,1986-01-12,Documentary,358704,41,1,0,5.0,2026-05-11,Not escalated
+1320,2021-01-29,App Store,2021-02-28,Premium,Monthly,,,606.64,6996.51,63,0,2026-12-18,2149.0,Medium,Customer_1320,India,Uttar Pradesh,Female,1992-12-10,Movies,915820,34,1,0,2.0,2025-04-01,Not escalated
+1321,2022-06-16,App Store,2022-07-16,Standard,Annual,,,373.93,5624.04,23,0,2026-12-18,1646.0,Low,Customer_1321,India,Uttar Pradesh,Male,1972-01-25,Kids,663283,55,1,0,1.0,2026-12-15,Not escalated
+1322,2021-08-18,Partner,2021-09-17,Standard,Monthly,,,367.99,6732.95,19,0,2026-12-18,1948.0,Low,Customer_1322,India,Delhi,Male,1962-10-22,Sports,774486,64,1,0,1.0,2025-11-13,Not escalated
+1323,2021-08-26,Partner,2021-09-25,Standard,Annual,,,414.57,13675.69,78,0,2026-12-18,1940.0,High,Customer_1323,India,Maharashtra,Male,2001-07-24,Kids,251907,25,1,0,4.0,2025-08-23,Not escalated
+1324,2021-03-24,Partner,2021-04-23,Basic,Annual,2026-09-28,Other,196.3,2884.52,73,1,2026-09-28,2014.0,High,Customer_1324,India,Delhi,Male,1963-08-12,Sports,117241,63,1,1,2.0,2026-09-10,Escalated
+1325,2022-01-19,Partner,2022-02-18,Standard,Monthly,,,379.72,6435.78,15,0,2026-12-18,1794.0,Low,Customer_1325,India,Tamil Nadu,Male,1964-07-16,Movies,757684,62,1,0,4.0,2026-10-01,Not escalated
+1326,2025-12-18,Partner,2026-01-17,Standard,Monthly,,,395.88,5639.08,3,0,2026-12-18,365.0,Low,Customer_1326,India,Telangana,Other,2000-07-26,Kids,532347,26,1,0,3.0,2025-11-26,Not escalated
+1327,2024-06-24,App Store,2024-07-24,Basic,Monthly,2026-05-31,Content,204.46,4759.99,75,1,2026-05-31,706.0,High,Customer_1327,India,Tamil Nadu,Male,2004-07-07,Series,377964,22,1,0,5.0,2026-07-17,Not escalated
+1328,2025-09-28,Direct,2025-10-28,Basic,Monthly,,,197.76,4999.06,53,0,2026-12-18,446.0,Medium,Customer_1328,India,Delhi,Male,1974-10-30,Sports,906490,52,1,1,3.0,2025-02-02,Escalated
+1329,2022-04-15,App Store,2022-05-15,Premium,Annual,,,575.72,13183.74,30,0,2026-12-18,1708.0,Low,Customer_1329,India,Telangana,Female,2003-06-27,Movies,393844,23,1,0,5.0,2026-08-06,Not escalated
+1330,2023-12-30,Partner,2024-01-29,Standard,Annual,,,427.28,14806.1,64,0,2026-12-18,1084.0,Medium,Customer_1330,India,Maharashtra,Male,1979-12-17,Movies,490285,47,1,2,2.0,2026-09-17,Escalated
+1331,2025-06-17,App Store,2025-07-17,Basic,Monthly,2026-07-27,Technical,214.06,7678.46,93,1,2026-07-27,405.0,High,Customer_1331,India,Tamil Nadu,Female,2004-01-25,Movies,751777,23,1,0,4.0,2026-04-30,Not escalated
+1332,2022-10-05,Direct,2022-11-04,Standard,Monthly,,,393.97,12389.21,79,0,2026-12-18,1535.0,High,Customer_1332,India,Karnataka,Male,1975-12-03,Kids,965930,51,1,0,3.0,2026-04-29,Not escalated
+1333,2024-04-14,Partner,2024-05-14,Basic,Annual,,,194.57,5943.78,69,0,2026-12-18,978.0,Medium,Customer_1333,India,Telangana,Female,1996-07-23,Movies,909086,30,1,0,1.0,2026-08-28,Not escalated
+1334,2024-06-19,Partner,2024-07-19,Basic,Annual,,,204.39,3730.01,38,0,2026-12-18,912.0,Low,Customer_1334,Other,Tamil Nadu,Male,2002-08-27,Movies,687238,24,1,0,2.0,2025-09-09,Not escalated
+1335,2025-02-28,App Store,2025-03-30,Basic,Monthly,,,182.06,4412.03,66,0,2026-12-18,658.0,Medium,Customer_1335,Other,Karnataka,Male,2003-12-25,Kids,199361,23,1,0,2.0,2026-04-19,Not escalated
+1336,2025-11-06,App Store,2025-12-06,Basic,Annual,2025-09-01,Technical,203.84,3636.76,96,1,2025-09-01,,High,Customer_1336,India,Telangana,Female,1998-07-01,Kids,198511,28,1,1,1.0,2025-12-14,Escalated
+1337,2024-01-29,Direct,2024-02-28,Standard,Monthly,,,379.04,11356.78,1,0,2026-12-18,1054.0,Low,Customer_1337,India,Karnataka,Female,1982-08-30,Sports,723572,44,1,0,5.0,2026-06-30,Not escalated
+1338,2023-11-30,Partner,2023-12-30,Basic,Monthly,,,197.94,2535.86,25,0,2026-12-18,1114.0,Low,Customer_1338,India,Tamil Nadu,Male,2003-07-14,Documentary,558344,23,1,0,2.0,2026-10-11,Not escalated
+1339,2025-05-06,Direct,2025-06-05,Standard,Monthly,,,381.47,5366.07,33,0,2026-12-18,591.0,Low,Customer_1339,India,Karnataka,Female,1970-11-25,Series,219794,56,1,0,3.0,2026-11-05,Not escalated
+1340,2024-06-03,App Store,2024-07-03,Basic,Monthly,,,182.23,1655.27,78,0,2026-12-18,928.0,High,Customer_1340,India,Uttar Pradesh,Male,1979-10-24,Series,726054,47,1,0,3.0,2026-11-11,Not escalated
+1341,2022-10-23,App Store,2022-11-22,Standard,Annual,,,423.69,10613.57,66,0,2026-12-18,1517.0,Medium,Customer_1341,India,Karnataka,Male,1993-08-10,Sports,948071,33,1,1,3.0,2025-04-18,Escalated
+1342,2024-02-25,Direct,2024-03-26,Standard,Monthly,2026-03-29,Technical,399.89,10908.63,81,1,2026-03-29,763.0,High,Customer_1342,India,Uttar Pradesh,Male,1962-08-12,Documentary,158832,64,1,1,4.0,2026-06-16,Escalated
+1343,2023-09-30,App Store,2023-10-30,Standard,Monthly,,,402.11,3254.74,1,0,2026-12-18,1175.0,Low,Customer_1343,India,Tamil Nadu,Female,1977-05-13,Kids,843083,50,1,1,5.0,2026-05-18,Escalated
+1344,2022-02-22,Partner,2022-03-24,Standard,Monthly,2026-04-12,Technical,368.83,8225.65,73,1,2026-04-12,1510.0,High,Customer_1344,India,Telangana,Male,1976-10-04,Documentary,410184,50,1,1,5.0,2025-11-08,Escalated
+1345,2023-08-01,Partner,2023-08-31,Premium,Monthly,,,590.04,10946.71,43,0,2026-12-18,1235.0,Medium,Customer_1345,Other,Tamil Nadu,Female,1999-02-26,Kids,458006,28,1,0,5.0,2026-10-12,Not escalated
+1346,2024-02-13,App Store,2024-03-14,Standard,Monthly,,,405.92,12253.37,59,0,2026-12-18,1039.0,Medium,Customer_1346,India,Tamil Nadu,Male,1975-01-06,Movies,745372,52,1,0,3.0,2025-10-24,Not escalated
+1347,2025-07-09,Direct,2025-08-08,Standard,Monthly,,,401.91,3652.94,21,0,2026-12-18,527.0,Low,Customer_1347,India,Uttar Pradesh,Female,1981-10-31,Documentary,322190,45,1,1,4.0,2025-12-18,Escalated
+1348,2023-11-26,Partner,2023-12-26,Standard,Annual,,,366.69,3432.16,65,0,2026-12-18,1118.0,Medium,Customer_1348,India,Maharashtra,Female,1962-09-14,Kids,241364,64,1,1,1.0,2025-06-12,Escalated
+1349,2021-10-29,Direct,2021-11-28,Basic,Monthly,2026-12-13,Competitor,202.11,5126.69,78,1,2026-12-13,1871.0,High,Customer_1349,India,Telangana,Male,1985-06-25,Series,967474,41,1,1,5.0,2026-09-22,Escalated
+1350,2025-12-09,Partner,2026-01-08,Basic,Annual,2026-03-12,Technical,204.5,5023.72,72,1,2026-03-12,93.0,High,Customer_1350,India,Karnataka,Male,1976-06-27,Kids,413505,50,1,0,1.0,2026-12-06,Not escalated
+1351,2023-11-22,App Store,2023-12-22,Basic,Monthly,2026-02-11,Other,218.26,6825.1,93,1,2026-02-11,812.0,High,Customer_1351,India,Telangana,Male,1991-08-21,Sports,252625,35,1,1,1.0,2025-06-25,Escalated
+1352,2022-06-09,App Store,2022-07-09,Basic,Annual,,,189.17,4650.46,75,0,2026-12-18,1653.0,High,Customer_1352,India,Karnataka,Female,2005-03-04,Kids,720918,22,1,0,5.0,2026-04-03,Not escalated
+1353,2024-10-09,App Store,2024-11-08,Basic,Annual,,,165.37,5718.89,31,0,2026-12-18,800.0,Low,Customer_1353,India,Delhi,Male,2001-03-23,Kids,295043,26,1,0,4.0,2026-11-04,Not escalated
+1354,2022-12-04,App Store,2023-01-03,Basic,Monthly,2026-09-27,Content,184.05,3092.55,79,1,2026-09-27,1393.0,High,Customer_1354,India,Telangana,Female,1967-12-28,Documentary,797986,59,1,1,1.0,2025-11-24,Escalated
+1355,2022-11-07,Direct,2022-12-07,Standard,Monthly,,,382.54,7322.5,71,0,2026-12-18,1502.0,High,Customer_1355,India,Delhi,Male,1973-10-14,Documentary,163428,53,1,0,5.0,2026-01-27,Not escalated
+1356,2025-03-13,App Store,2025-04-12,Basic,Annual,,,210.05,7430.5,2,0,2026-12-18,645.0,Low,Customer_1356,India,Delhi,Female,1990-07-31,Series,566660,36,1,0,1.0,2025-02-21,Not escalated
+1357,2025-05-04,App Store,2025-06-03,Standard,Monthly,,,358.25,3944.58,43,0,2026-12-18,593.0,Medium,Customer_1357,India,Tamil Nadu,Male,1975-08-07,Sports,462659,51,1,1,1.0,2025-02-26,Escalated
+1358,2023-08-15,Partner,2023-09-14,Basic,Annual,2026-10-26,Other,192.27,5822.96,73,1,2026-10-26,1168.0,High,Customer_1358,India,Tamil Nadu,Male,2006-10-13,Series,961170,20,1,1,5.0,2025-12-06,Escalated
+1359,2022-11-13,App Store,2022-12-13,Standard,Monthly,,,420.39,3499.29,72,0,2026-12-18,1496.0,High,Customer_1359,India,Delhi,Other,2005-04-22,Kids,569155,22,1,2,2.0,2026-08-28,Escalated
+1360,2025-04-26,Partner,2025-05-26,Basic,Monthly,2026-02-12,Other,199.11,4305.23,71,1,2026-02-12,292.0,High,Customer_1360,India,Telangana,Male,1984-03-02,Movies,932796,43,1,0,2.0,2025-07-13,Not escalated
+1361,2021-11-13,Direct,2021-12-13,Basic,Monthly,,,212.44,2612.01,58,0,2026-12-18,1861.0,Medium,Customer_1361,India,Uttar Pradesh,Female,1978-11-15,Sports,323673,48,1,0,4.0,2026-07-30,Not escalated
+1362,2024-09-26,Direct,2024-10-26,Basic,Annual,,,174.37,4318.82,64,0,2026-12-18,813.0,Medium,Customer_1362,India,Karnataka,Male,1964-11-03,Series,526092,62,1,1,4.0,2025-05-11,Escalated
+1363,2023-12-03,Direct,2024-01-02,Standard,Monthly,,,374.97,11379.87,28,0,2026-12-18,1111.0,Low,Customer_1363,India,Karnataka,Male,1972-10-25,Sports,832438,54,1,0,3.0,2025-10-24,Not escalated
+1364,2025-04-09,Partner,2025-05-09,Basic,Annual,,,220.56,1968.54,59,0,2026-12-18,618.0,Medium,Customer_1364,India,Karnataka,Female,1995-05-29,Documentary,244246,32,1,1,5.0,2026-04-14,Escalated
+1365,2023-02-07,Direct,2023-03-09,Premium,Annual,,,600.52,7557.93,39,0,2026-12-18,1410.0,Low,Customer_1365,India,Telangana,Female,1970-04-28,Sports,934961,57,1,1,1.0,2025-02-01,Escalated
+1366,2025-02-28,Direct,2025-03-30,Basic,Monthly,2026-05-24,Technical,200.55,3528.29,79,1,2026-05-24,450.0,High,Customer_1366,India,Maharashtra,Female,1984-11-15,Documentary,795637,42,1,0,5.0,2025-12-23,Not escalated
+1367,2021-01-28,Partner,2021-02-27,Standard,Monthly,,,382.23,5795.51,31,0,2026-12-18,2150.0,Low,Customer_1367,India,Tamil Nadu,Male,1969-10-31,Movies,709191,57,1,0,2.0,2026-03-23,Not escalated
+1368,2024-10-16,App Store,2024-11-15,Basic,Monthly,2026-10-11,Other,200.51,3755.58,87,1,2026-10-11,725.0,High,Customer_1368,India,Telangana,Male,1999-03-01,Sports,318825,28,1,0,4.0,2026-08-07,Not escalated
+1369,2021-05-08,App Store,2021-06-07,Standard,Monthly,,,381.81,13230.6,66,0,2026-12-18,2050.0,Medium,Customer_1369,India,Maharashtra,Male,2005-10-19,Documentary,836229,21,1,0,2.0,2025-09-20,Not escalated
+1370,2024-03-19,Partner,2024-04-18,Basic,Annual,,,216.8,2348.76,18,0,2026-12-18,1004.0,Low,Customer_1370,India,Uttar Pradesh,Female,2004-05-20,Series,858538,23,1,1,2.0,2026-06-12,Escalated
+1371,2021-12-23,Partner,2022-01-22,Basic,Monthly,,,239.92,4762.87,15,0,2026-12-18,1821.0,Low,Customer_1371,India,Tamil Nadu,Male,1962-06-02,Documentary,363352,65,1,0,2.0,2026-09-02,Not escalated
+1372,2025-10-26,Partner,2025-11-25,Basic,Monthly,2025-11-03,Price,206.26,4289.91,66,1,2025-11-03,8.0,Medium,Customer_1372,India,Maharashtra,Male,2003-05-11,Documentary,628429,24,1,1,3.0,2026-09-26,Escalated
+1373,2024-11-05,App Store,2024-12-05,Basic,Annual,,,189.48,3003.18,74,0,2026-12-18,773.0,High,Customer_1373,India,Maharashtra,Male,1964-09-26,Sports,154576,62,1,0,5.0,2025-09-25,Not escalated
+1374,2021-07-11,App Store,2021-08-10,Basic,Monthly,2026-01-05,Competitor,161.0,2543.51,95,1,2026-01-05,1639.0,High,Customer_1374,India,Maharashtra,Male,1974-04-14,Series,454683,53,1,1,1.0,2025-03-14,Escalated
+1375,2025-06-17,Direct,2025-07-17,Premium,Monthly,2025-08-30,Technical,573.73,16071.93,90,1,2025-08-30,74.0,High,Customer_1375,Other,Karnataka,Male,2000-05-30,Kids,235601,27,1,0,4.0,2026-06-24,Not escalated
+1376,2022-04-06,App Store,2022-05-06,Basic,Monthly,,,222.32,5624.61,29,0,2026-12-18,1717.0,Low,Customer_1376,India,Karnataka,Male,1968-02-14,Kids,600744,59,1,0,5.0,2026-07-19,Not escalated
+1377,2023-09-24,Partner,2023-10-24,Basic,Monthly,,,183.56,5646.18,49,0,2026-12-18,1181.0,Medium,Customer_1377,India,Uttar Pradesh,Female,2000-06-29,Movies,593950,26,1,1,4.0,2025-10-15,Escalated
+1378,2021-06-05,Direct,2021-07-05,Premium,Annual,,,593.44,11478.35,49,0,2026-12-18,2022.0,Medium,Customer_1378,India,Delhi,Female,2000-07-14,Documentary,579527,26,1,0,5.0,2026-09-09,Not escalated
+1379,2021-07-12,Partner,2021-08-11,Basic,Monthly,2026-02-22,Other,208.83,5218.22,73,1,2026-02-22,1686.0,High,Customer_1379,India,Maharashtra,Male,1981-02-05,Series,709438,46,1,1,1.0,2026-10-17,Escalated
+1380,2022-03-17,Direct,2022-04-16,Basic,Monthly,2026-01-31,Price,221.23,7305.12,93,1,2026-01-31,1416.0,High,Customer_1380,India,Tamil Nadu,Female,1994-01-05,Movies,932258,33,1,0,2.0,2025-09-28,Not escalated
+1381,2023-09-03,Direct,2023-10-03,Standard,Monthly,,,396.01,12607.85,44,0,2026-12-18,1202.0,Medium,Customer_1381,India,Delhi,Female,1993-11-25,Documentary,277059,33,1,1,3.0,2025-12-16,Escalated
+1382,2023-09-19,App Store,2023-10-19,Premium,Monthly,2026-11-29,Other,592.93,20017.71,72,1,2026-11-29,1167.0,High,Customer_1382,India,Uttar Pradesh,Male,1998-03-17,Movies,292926,29,1,0,3.0,2026-11-27,Not escalated
+1383,2025-04-12,Direct,2025-05-12,Standard,Monthly,,,400.07,6213.61,53,0,2026-12-18,615.0,Medium,Customer_1383,India,Tamil Nadu,Male,1979-08-26,Sports,293876,47,1,0,2.0,2026-07-05,Not escalated
+1384,2021-10-29,Partner,2021-11-28,Basic,Monthly,,,189.59,6747.85,31,0,2026-12-18,1876.0,Low,Customer_1384,Other,Delhi,Male,2005-10-08,Documentary,935341,21,1,1,2.0,2026-08-01,Escalated
+1385,2024-09-30,App Store,2024-10-30,Premium,Annual,,,590.39,18218.8,52,0,2026-12-18,809.0,Medium,Customer_1385,India,Maharashtra,Male,1995-12-16,Kids,183393,31,1,0,5.0,2025-08-28,Not escalated
+1386,2021-01-11,App Store,2021-02-10,Basic,Annual,2025-09-08,Price,205.18,6207.64,93,1,2025-09-08,1701.0,High,Customer_1386,India,Uttar Pradesh,Female,1982-02-02,Series,128206,45,1,0,2.0,2025-09-08,Not escalated
+1387,2022-06-16,App Store,2022-07-16,Premium,Monthly,2026-12-08,Content,601.78,16062.83,99,1,2026-12-08,1636.0,High,Customer_1387,India,Telangana,Other,1985-02-05,Kids,244400,42,1,0,5.0,2025-07-13,Not escalated
+1388,2021-11-16,Direct,2021-12-16,Premium,Annual,,,630.97,22419.31,66,0,2026-12-18,1858.0,Medium,Customer_1388,India,Uttar Pradesh,Male,1975-07-03,Kids,792282,51,1,1,1.0,2026-10-09,Escalated
+1389,2021-08-15,Partner,2021-09-14,Premium,Monthly,2026-02-04,Technical,605.58,12331.89,68,1,2026-02-04,1634.0,Medium,Customer_1389,India,Karnataka,Female,1997-04-03,Series,621662,30,1,0,3.0,2025-05-04,Not escalated
+1390,2023-12-04,Partner,2024-01-03,Basic,Annual,,,216.27,6220.6,5,0,2026-12-18,1110.0,Low,Customer_1390,India,Tamil Nadu,Male,1977-11-04,Movies,927700,49,1,0,4.0,2026-07-24,Not escalated
+1391,2025-07-03,Direct,2025-08-02,Basic,Monthly,2025-11-07,Content,182.93,5042.78,69,1,2025-11-07,127.0,Medium,Customer_1391,India,Telangana,Female,1972-10-20,Documentary,283861,54,1,0,5.0,2025-01-23,Not escalated
+1392,2024-05-02,Direct,2024-06-01,Standard,Monthly,2026-10-23,Other,406.88,11595.47,79,1,2026-10-23,904.0,High,Customer_1392,India,Karnataka,Female,1989-07-12,Movies,454646,37,1,0,4.0,2025-04-17,Not escalated
+1393,2025-04-09,Direct,2025-05-09,Standard,Monthly,2026-08-15,Other,388.16,11272.56,95,1,2026-08-15,493.0,High,Customer_1393,India,Telangana,Male,1995-06-06,Kids,599850,32,1,1,1.0,2026-01-30,Escalated
+1394,2023-12-16,Direct,2024-01-15,Standard,Monthly,,,404.93,5402.24,69,0,2026-12-18,1098.0,Medium,Customer_1394,India,Telangana,Male,1982-01-07,Sports,165760,45,1,0,4.0,2025-06-16,Not escalated
+1395,2021-04-09,App Store,2021-05-09,Premium,Annual,,,609.33,10829.89,44,0,2026-12-18,2079.0,Medium,Customer_1395,India,Karnataka,Female,1980-12-12,Documentary,926680,46,1,0,2.0,2025-09-05,Not escalated
+1396,2022-09-24,Partner,2022-10-24,Standard,Monthly,,,399.75,7588.5,4,0,2026-12-18,1546.0,Low,Customer_1396,India,Delhi,Other,2002-09-30,Documentary,824199,24,1,0,5.0,2025-06-25,Not escalated
+1397,2025-02-13,App Store,2025-03-15,Basic,Monthly,2026-10-07,Price,235.11,6805.02,80,1,2026-10-07,601.0,High,Customer_1397,India,Tamil Nadu,Male,1981-07-26,Series,229385,45,1,0,4.0,2026-12-05,Not escalated
+1398,2021-03-22,Direct,2021-04-21,Basic,Monthly,2026-08-11,Content,220.42,6183.87,97,1,2026-08-11,1968.0,High,Customer_1398,India,Maharashtra,Male,2000-01-15,Kids,858577,27,1,0,1.0,2026-10-20,Not escalated
+1399,2021-06-27,Direct,2021-07-27,Basic,Annual,,,216.66,6788.88,59,0,2026-12-18,2000.0,Medium,Customer_1399,India,Delhi,Male,1981-05-26,Documentary,503911,46,1,0,2.0,2025-03-25,Not escalated
+1400,2025-03-03,App Store,2025-04-02,Basic,Annual,,,210.46,6330.33,60,0,2026-12-18,655.0,Medium,Customer_1400,India,Delhi,Female,1965-01-28,Kids,402631,62,1,1,5.0,2025-06-19,Escalated
+1401,2021-04-26,Direct,2021-05-26,Basic,Monthly,2026-03-07,Price,225.45,5566.12,97,1,2026-03-07,1776.0,High,Customer_1401,India,Maharashtra,Female,1982-10-29,Movies,951535,44,1,0,5.0,2025-10-13,Not escalated
+1402,2025-10-18,App Store,2025-11-17,Standard,Monthly,,,377.45,4498.66,58,0,2026-12-18,426.0,Medium,Customer_1402,India,Uttar Pradesh,Female,1972-09-25,Series,566733,54,1,1,4.0,2026-05-13,Escalated
+1403,2024-10-17,Direct,2024-11-16,Standard,Monthly,,,419.55,10821.35,44,0,2026-12-18,792.0,Medium,Customer_1403,Other,Tamil Nadu,Female,1993-01-19,Kids,304472,34,1,0,2.0,2026-02-26,Not escalated
+1404,2024-04-29,Direct,2024-05-29,Standard,Annual,,,384.13,12613.93,59,0,2026-12-18,963.0,Medium,Customer_1404,India,Karnataka,Female,1965-06-26,Kids,828521,61,1,1,2.0,2026-03-18,Escalated
+1405,2023-09-07,App Store,2023-10-07,Basic,Annual,,,190.53,4955.47,54,0,2026-12-18,1198.0,Medium,Customer_1405,India,Uttar Pradesh,Female,1970-06-06,Series,744161,57,1,0,4.0,2026-02-17,Not escalated
+1406,2021-06-13,Direct,2021-07-13,Standard,Monthly,,,407.42,13476.45,36,0,2026-12-18,2014.0,Low,Customer_1406,India,Uttar Pradesh,Male,1965-10-03,Movies,272838,61,1,1,3.0,2025-10-04,Escalated
+1407,2023-01-27,App Store,2023-02-26,Standard,Annual,,,417.5,15018.93,52,0,2026-12-18,1421.0,Medium,Customer_1407,Other,Maharashtra,Female,1973-08-18,Sports,709630,53,1,1,2.0,2025-07-06,Escalated
+1408,2025-01-14,Direct,2025-02-13,Premium,Monthly,2026-06-30,Technical,581.7,10504.14,66,1,2026-06-30,532.0,Medium,Customer_1408,India,Tamil Nadu,Male,1977-10-10,Series,666077,49,1,1,2.0,2026-03-24,Escalated
+1409,2025-07-09,Direct,2025-08-08,Standard,Annual,,,391.31,11055.33,60,0,2026-12-18,527.0,Medium,Customer_1409,India,Karnataka,Male,1983-05-15,Documentary,347819,44,1,0,1.0,2025-05-14,Not escalated
+1410,2023-03-28,App Store,2023-04-27,Standard,Monthly,,,400.46,9258.17,73,0,2026-12-18,1361.0,High,Customer_1410,India,Uttar Pradesh,Female,1965-03-27,Kids,487567,62,1,0,3.0,2026-10-15,Not escalated
+1411,2025-03-13,Direct,2025-04-12,Standard,Monthly,2025-10-14,Other,396.2,8216.88,99,1,2025-10-14,215.0,High,Customer_1411,India,Telangana,Female,1968-11-01,Movies,855369,58,1,1,3.0,2025-06-01,Escalated
+1412,2024-11-19,Partner,2024-12-19,Basic,Monthly,,,211.81,3117.05,53,0,2026-12-18,759.0,Medium,Customer_1412,Other,Telangana,Female,1988-03-28,Sports,256974,39,1,1,3.0,2025-09-01,Escalated
+1413,2021-04-16,Partner,2021-05-16,Premium,Monthly,,,650.54,9683.68,9,0,2026-12-18,2072.0,Low,Customer_1413,India,Karnataka,Male,2003-02-16,Sports,750099,24,1,0,5.0,2025-12-26,Not escalated
+1414,2024-02-07,App Store,2024-03-08,Basic,Annual,,,205.29,2705.56,30,0,2026-12-18,1045.0,Low,Customer_1414,India,Uttar Pradesh,Female,2006-10-25,Kids,848295,20,1,0,4.0,2026-03-30,Not escalated
+1415,2024-01-30,Direct,2024-02-29,Basic,Monthly,,,187.97,4827.36,53,0,2026-12-18,1053.0,Medium,Customer_1415,India,Karnataka,Male,1996-06-24,Movies,943073,30,1,0,3.0,2026-04-02,Not escalated
+1416,2023-09-19,App Store,2023-10-19,Basic,Annual,2025-12-11,Technical,179.55,2150.56,79,1,2025-12-11,814.0,High,Customer_1416,India,Maharashtra,Male,2004-03-01,Sports,392212,23,1,1,2.0,2026-04-10,Escalated
+1417,2024-11-11,App Store,2024-12-11,Standard,Annual,2025-12-14,Price,394.12,7913.46,77,1,2025-12-14,398.0,High,Customer_1417,India,Karnataka,Male,1997-06-20,Sports,339947,29,1,0,4.0,2025-02-25,Not escalated
+1418,2025-06-13,App Store,2025-07-13,Standard,Annual,,,384.9,8719.27,31,0,2026-12-18,553.0,Low,Customer_1418,India,Tamil Nadu,Female,2002-01-20,Movies,940982,25,1,0,5.0,2026-11-29,Not escalated
+1419,2023-10-03,Partner,2023-11-02,Standard,Annual,,,406.01,8230.05,10,0,2026-12-18,1172.0,Low,Customer_1419,India,Karnataka,Male,1962-11-11,Documentary,516493,64,1,0,1.0,2025-09-30,Not escalated
+1420,2022-08-09,Partner,2022-09-08,Basic,Monthly,2026-02-17,Price,205.78,6572.21,93,1,2026-02-17,1288.0,High,Customer_1420,Other,Uttar Pradesh,Female,2002-09-09,Series,612039,24,1,0,2.0,2025-01-25,Not escalated
+1421,2025-11-30,App Store,2025-12-30,Basic,Monthly,,,192.05,3919.5,11,0,2026-12-18,383.0,Low,Customer_1421,India,Telangana,Male,1978-10-15,Series,561717,48,1,1,1.0,2025-12-02,Escalated
+1422,2025-10-26,Direct,2025-11-25,Premium,Monthly,2026-01-27,Price,628.77,6488.47,95,1,2026-01-27,93.0,High,Customer_1422,India,Karnataka,Male,1991-03-01,Kids,563058,36,1,0,2.0,2025-09-27,Not escalated
+1423,2024-03-15,Direct,2024-04-14,Basic,Monthly,2026-08-12,Competitor,187.97,6725.86,70,1,2026-08-12,880.0,Medium,Customer_1423,India,Karnataka,Female,1999-02-22,Series,662092,28,1,0,1.0,2025-10-25,Not escalated
+1424,2021-07-10,Partner,2021-08-09,Premium,Annual,,,597.21,18907.39,77,0,2026-12-18,1987.0,High,Customer_1424,India,Karnataka,Male,1975-06-11,Sports,480974,52,1,0,3.0,2025-12-29,Not escalated
+1425,2023-01-04,App Store,2023-02-03,Basic,Monthly,2026-03-07,Technical,208.59,5523.72,72,1,2026-03-07,1158.0,High,Customer_1425,India,Telangana,Female,1963-05-02,Sports,452844,64,1,0,5.0,2025-10-03,Not escalated
+1426,2021-12-29,Direct,2022-01-28,Standard,Monthly,,,412.38,12032.04,7,0,2026-12-18,1815.0,Low,Customer_1426,India,Tamil Nadu,Female,1971-06-04,Kids,460603,56,1,0,5.0,2025-03-26,Not escalated
+1427,2023-07-30,App Store,2023-08-29,Standard,Monthly,2026-08-29,Price,418.16,4846.2,85,1,2026-08-29,1126.0,High,Customer_1427,India,Maharashtra,Male,1963-02-14,Series,690677,64,1,0,2.0,2025-08-06,Not escalated
+1428,2025-02-17,Partner,2025-03-19,Premium,Monthly,,,605.43,17827.26,58,0,2026-12-18,669.0,Medium,Customer_1428,India,Tamil Nadu,Female,1980-06-08,Movies,836168,47,1,2,4.0,2025-05-03,Escalated
+1429,2022-02-14,App Store,2022-03-16,Basic,Annual,,,214.76,2967.33,24,0,2026-12-18,1768.0,Low,Customer_1429,India,Karnataka,Female,1976-09-08,Documentary,599616,50,1,1,2.0,2025-11-26,Escalated
+1430,2025-12-26,Direct,2026-01-25,Premium,Monthly,2026-10-06,Other,589.02,12776.63,93,1,2026-10-06,284.0,High,Customer_1430,India,Tamil Nadu,Female,2000-05-23,Documentary,709750,27,1,1,2.0,2025-06-25,Escalated
+1431,2021-08-25,Partner,2021-09-24,Standard,Annual,2026-06-26,Content,412.77,5359.21,67,1,2026-06-26,1766.0,Medium,Customer_1431,India,Uttar Pradesh,Female,1968-08-24,Sports,471745,58,1,0,4.0,2025-04-15,Not escalated
+1432,2021-06-29,Direct,2021-07-29,Standard,Annual,2026-01-13,Competitor,412.57,12008.25,89,1,2026-01-13,1659.0,High,Customer_1432,India,Tamil Nadu,Female,1973-05-06,Series,796320,54,1,0,4.0,2026-07-22,Not escalated
+1433,2025-11-15,Partner,2025-12-15,Standard,Annual,,,421.69,6277.34,77,0,2026-12-18,398.0,High,Customer_1433,India,Telangana,Female,1995-07-22,Series,454406,31,1,0,3.0,2025-04-26,Not escalated
+1434,2021-07-03,App Store,2021-08-02,Basic,Monthly,,,173.97,2625.18,5,0,2026-12-18,1994.0,Low,Customer_1434,India,Tamil Nadu,Male,1991-01-09,Movies,478975,36,1,2,1.0,2025-08-25,Escalated
+1435,2024-09-04,Direct,2024-10-04,Standard,Annual,,,385.39,4261.73,19,0,2026-12-18,835.0,Low,Customer_1435,India,Karnataka,Female,1979-07-05,Movies,149727,47,1,0,3.0,2026-02-11,Not escalated
+1436,2024-10-25,Direct,2024-11-24,Basic,Monthly,2026-07-21,Technical,211.35,5955.2,92,1,2026-07-21,634.0,High,Customer_1436,Other,Karnataka,Female,2006-05-24,Documentary,335293,21,1,0,2.0,2025-06-24,Not escalated
+1437,2022-08-26,Partner,2022-09-25,Basic,Monthly,,,159.23,2592.85,70,0,2026-12-18,1575.0,Medium,Customer_1437,India,Karnataka,Female,1970-03-13,Documentary,764590,57,1,0,1.0,2026-08-22,Not escalated
+1438,2021-04-28,Partner,2021-05-28,Standard,Annual,,,406.38,9148.36,44,0,2026-12-18,2060.0,Medium,Customer_1438,India,Delhi,Female,1994-05-12,Documentary,178178,33,1,2,1.0,2025-08-16,Escalated
+1439,2022-07-18,Direct,2022-08-17,Standard,Annual,,,414.9,7178.94,11,0,2026-12-18,1614.0,Low,Customer_1439,India,Tamil Nadu,Male,2003-08-10,Sports,301577,23,1,0,3.0,2025-11-09,Not escalated
+1440,2021-05-06,App Store,2021-06-05,Basic,Monthly,,,190.35,5651.8,20,0,2026-12-18,2052.0,Low,Customer_1440,Other,Telangana,Female,1992-02-10,Series,798989,35,1,0,1.0,2025-04-06,Not escalated
+1441,2024-05-12,Partner,2024-06-11,Basic,Annual,,,192.55,2761.46,61,0,2026-12-18,950.0,Medium,Customer_1441,India,Tamil Nadu,Other,1969-05-24,Kids,885839,58,1,0,4.0,2025-10-10,Not escalated
+1442,2025-06-11,Partner,2025-07-11,Basic,Monthly,,,182.89,6281.06,45,0,2026-12-18,555.0,Medium,Customer_1442,India,Karnataka,Male,1994-08-24,Sports,473748,32,1,0,1.0,2025-12-15,Not escalated
+1443,2025-12-26,Partner,2026-01-25,Basic,Monthly,2025-08-28,Competitor,191.18,3249.59,69,1,2025-08-28,,Medium,Customer_1443,India,Tamil Nadu,Male,1982-09-24,Documentary,466207,44,1,0,2.0,2025-12-17,Not escalated
+1444,2025-01-01,Direct,2025-01-31,Standard,Annual,,,391.61,4271.62,40,0,2026-12-18,716.0,Low,Customer_1444,India,Karnataka,Female,1970-06-21,Movies,558300,56,1,0,5.0,2025-11-25,Not escalated
+1445,2024-11-15,App Store,2024-12-15,Basic,Monthly,,,188.76,2780.16,33,0,2026-12-18,763.0,Low,Customer_1445,India,Maharashtra,Male,2005-06-18,Movies,793130,22,1,0,4.0,2025-04-04,Not escalated
+1446,2025-05-29,Partner,2025-06-28,Premium,Annual,,,587.93,5920.66,1,0,2026-12-18,568.0,Low,Customer_1446,India,Telangana,Female,1972-10-21,Kids,522408,54,1,0,3.0,2025-06-17,Not escalated
+1447,2024-11-06,Direct,2024-12-06,Basic,Monthly,,,194.93,4117.83,20,0,2026-12-18,772.0,Low,Customer_1447,India,Uttar Pradesh,Male,1993-12-30,Movies,256088,33,1,1,1.0,2026-10-13,Escalated
+1448,2024-04-02,Direct,2024-05-02,Basic,Annual,,,194.75,2922.62,74,0,2026-12-18,990.0,High,Customer_1448,India,Telangana,Male,1975-09-13,Documentary,488023,51,1,1,1.0,2025-12-10,Escalated
+1449,2025-12-25,Partner,2026-01-24,Premium,Annual,,,627.11,20575.03,56,0,2026-12-18,358.0,Medium,Customer_1449,India,Karnataka,Female,1998-07-09,Series,329181,28,1,0,5.0,2026-05-31,Not escalated
+1450,2022-08-12,Partner,2022-09-11,Basic,Annual,,,193.09,4340.59,6,0,2026-12-18,1589.0,Low,Customer_1450,India,Telangana,Female,2000-09-22,Kids,715508,26,1,0,4.0,2026-08-25,Not escalated
+1451,2023-01-24,Direct,2023-02-23,Basic,Monthly,2026-01-15,Competitor,204.16,2967.33,92,1,2026-01-15,1087.0,High,Customer_1451,India,Karnataka,Female,1971-07-13,Series,228431,55,1,1,5.0,2025-04-21,Escalated
+1452,2025-07-13,Partner,2025-08-12,Premium,Annual,,,590.35,12182.21,28,0,2026-12-18,523.0,Low,Customer_1452,India,Uttar Pradesh,Female,1970-08-26,Documentary,647860,56,1,0,5.0,2025-04-27,Not escalated
+1453,2022-07-22,App Store,2022-08-21,Premium,Monthly,,,590.16,7959.98,37,0,2026-12-18,1610.0,Low,Customer_1453,India,Telangana,Female,1962-11-06,Kids,216875,64,1,0,1.0,2025-03-01,Not escalated
+1454,2022-06-30,App Store,2022-07-30,Standard,Annual,,,373.43,4856.24,36,0,2026-12-18,1632.0,Low,Customer_1454,India,Karnataka,Female,1976-07-11,Kids,974847,50,1,1,5.0,2026-03-17,Escalated
+1455,2021-10-05,App Store,2021-11-04,Basic,Monthly,,,175.43,2880.28,56,0,2026-12-18,1900.0,Medium,Customer_1455,India,Karnataka,Female,1986-01-10,Documentary,676048,41,1,0,3.0,2026-02-23,Not escalated
+1456,2022-05-19,Partner,2022-06-18,Standard,Monthly,2026-01-05,Content,380.9,4202.26,83,1,2026-01-05,1327.0,High,Customer_1456,India,Karnataka,Female,1998-03-20,Movies,225013,29,1,1,4.0,2025-06-22,Escalated
+1457,2023-12-20,App Store,2024-01-19,Premium,Annual,,,601.76,7992.66,4,0,2026-12-18,1094.0,Low,Customer_1457,India,Uttar Pradesh,Female,1993-09-14,Movies,963007,33,1,0,3.0,2026-08-05,Not escalated
+1458,2025-06-07,App Store,2025-07-07,Premium,Monthly,2025-11-16,Competitor,615.14,21077.96,86,1,2025-11-16,162.0,High,Customer_1458,India,Delhi,Male,1977-11-01,Series,616166,49,1,1,4.0,2026-11-10,Escalated
+1459,2021-09-06,Partner,2021-10-06,Basic,Monthly,2026-06-26,Content,172.2,4592.66,79,1,2026-06-26,1754.0,High,Customer_1459,India,Tamil Nadu,Male,1991-06-01,Documentary,645970,36,1,0,5.0,2026-02-27,Not escalated
+1460,2024-05-28,App Store,2024-06-27,Basic,Annual,,,190.76,6445.95,14,0,2026-12-18,934.0,Low,Customer_1460,India,Telangana,Female,1985-03-27,Documentary,156916,42,1,0,5.0,2025-10-04,Not escalated
+1461,2024-10-31,Partner,2024-11-30,Basic,Monthly,,,178.5,2711.72,29,0,2026-12-18,778.0,Low,Customer_1461,India,Telangana,Female,1999-06-03,Documentary,268978,28,1,0,3.0,2026-02-02,Not escalated
+1462,2025-06-24,Direct,2025-07-24,Basic,Monthly,2025-09-03,Content,195.04,6240.57,84,1,2025-09-03,71.0,High,Customer_1462,India,Karnataka,Female,1987-03-22,Movies,827125,40,1,1,2.0,2026-07-23,Escalated
+1463,2024-10-01,Partner,2024-10-31,Standard,Monthly,,,415.14,7532.15,14,0,2026-12-18,808.0,Low,Customer_1463,India,Uttar Pradesh,Male,1996-04-11,Movies,520841,31,1,0,4.0,2025-12-19,Not escalated
+1464,2021-10-12,Partner,2021-11-11,Basic,Monthly,2025-11-12,Technical,192.3,2314.8,93,1,2025-11-12,1492.0,High,Customer_1464,India,Maharashtra,Female,2001-12-08,Movies,654679,25,1,0,3.0,2025-02-27,Not escalated
+1465,2023-06-12,Partner,2023-07-12,Basic,Monthly,,,198.29,6054.15,18,0,2026-12-18,1285.0,Low,Customer_1465,India,Telangana,Male,2001-01-16,Series,988436,26,1,0,2.0,2026-06-09,Not escalated
+1466,2025-10-05,App Store,2025-11-04,Basic,Monthly,,,220.83,2135.47,43,0,2026-12-18,439.0,Medium,Customer_1466,India,Telangana,Female,1983-09-02,Documentary,485540,43,1,0,4.0,2026-03-13,Not escalated
+1467,2024-01-24,App Store,2024-02-23,Standard,Monthly,2026-05-11,Other,405.87,7847.85,90,1,2026-05-11,838.0,High,Customer_1467,India,Telangana,Female,1990-07-02,Movies,442808,36,1,0,1.0,2026-05-13,Not escalated
+1468,2025-10-25,Direct,2025-11-24,Basic,Monthly,,,187.6,5804.5,53,0,2026-12-18,419.0,Medium,Customer_1468,India,Uttar Pradesh,Female,2002-06-26,Kids,822011,24,1,1,3.0,2026-05-26,Escalated
+1469,2024-05-04,Partner,2024-06-03,Basic,Monthly,2026-09-06,Other,201.38,5091.12,81,1,2026-09-06,855.0,High,Customer_1469,India,Karnataka,Female,1983-11-07,Sports,159418,43,1,1,4.0,2025-09-15,Escalated
+1470,2021-04-29,Partner,2021-05-29,Basic,Annual,2026-03-31,Content,186.59,4199.36,84,1,2026-03-31,1797.0,High,Customer_1470,India,Delhi,Male,1999-08-05,Documentary,509501,27,1,0,5.0,2026-03-31,Not escalated
+1471,2025-07-28,Direct,2025-08-27,Premium,Annual,,,605.31,10836.11,41,0,2026-12-18,508.0,Medium,Customer_1471,India,Maharashtra,Male,2006-04-14,Documentary,869314,21,1,0,4.0,2025-10-09,Not escalated
+1472,2021-11-04,Direct,2021-12-04,Basic,Monthly,,,206.73,2088.3,69,0,2026-12-18,1870.0,Medium,Customer_1472,India,Delhi,Female,2001-01-06,Movies,305007,26,1,1,5.0,2026-12-04,Escalated
+1473,2022-11-27,Partner,2022-12-27,Standard,Monthly,2026-02-04,Content,378.49,13529.96,68,1,2026-02-04,1165.0,Medium,Customer_1473,India,Karnataka,Female,1986-10-22,Kids,373604,40,1,0,5.0,2025-09-11,Not escalated
+1474,2022-03-11,Partner,2022-04-10,Basic,Annual,,,201.63,2599.75,60,0,2026-12-18,1743.0,Medium,Customer_1474,India,Karnataka,Male,1964-01-27,Kids,525250,63,1,1,2.0,2026-10-05,Escalated
+1475,2024-08-06,App Store,2024-09-05,Basic,Monthly,2026-07-30,Price,197.24,2987.92,76,1,2026-07-30,723.0,High,Customer_1475,India,Maharashtra,Male,1996-02-10,Kids,166865,31,1,0,5.0,2026-03-29,Not escalated
+1476,2021-02-24,Direct,2021-03-26,Basic,Monthly,,,207.17,3025.85,12,0,2026-12-18,2123.0,Low,Customer_1476,India,Maharashtra,Male,1994-03-03,Movies,163748,33,1,0,2.0,2025-04-17,Not escalated
+1477,2024-03-15,Partner,2024-04-14,Basic,Monthly,,,211.47,7067.83,34,0,2026-12-18,1008.0,Low,Customer_1477,India,Delhi,Male,1996-01-25,Sports,326295,31,1,0,4.0,2026-04-26,Not escalated
+1478,2025-04-28,App Store,2025-05-28,Basic,Monthly,,,206.16,6057.66,79,0,2026-12-18,599.0,High,Customer_1478,Other,Telangana,Male,1991-01-02,Sports,908074,36,1,0,2.0,2025-08-17,Not escalated
+1479,2024-12-09,Partner,2025-01-08,Standard,Annual,,,394.45,8206.62,62,0,2026-12-18,739.0,Medium,Customer_1479,India,Telangana,Male,1974-09-20,Series,299640,52,1,0,3.0,2026-04-16,Not escalated
+1480,2022-07-15,Partner,2022-08-14,Standard,Annual,,,413.0,14352.51,56,0,2026-12-18,1617.0,Medium,Customer_1480,India,Maharashtra,Female,1992-06-29,Kids,757861,34,1,1,4.0,2025-03-27,Escalated
+1481,2025-06-26,App Store,2025-07-26,Basic,Annual,,,185.9,1761.95,24,0,2026-12-18,540.0,Low,Customer_1481,India,Maharashtra,Male,1977-05-29,Documentary,483464,50,1,0,5.0,2025-02-21,Not escalated
+1482,2022-10-24,Direct,2022-11-23,Basic,Monthly,2026-06-20,Content,179.19,5917.35,69,1,2026-06-20,1335.0,Medium,Customer_1482,India,Karnataka,Male,1966-08-02,Documentary,784283,60,1,1,5.0,2025-03-22,Escalated
+1483,2024-05-26,Partner,2024-06-25,Standard,Monthly,2026-07-17,Competitor,351.07,3402.56,74,1,2026-07-17,782.0,High,Customer_1483,India,Telangana,Male,1964-06-05,Series,397175,63,1,0,5.0,2026-03-16,Not escalated
+1484,2023-07-15,Partner,2023-08-14,Basic,Monthly,,,197.95,3751.48,52,0,2026-12-18,1252.0,Medium,Customer_1484,India,Maharashtra,Male,1981-08-30,Kids,887043,45,1,0,3.0,2026-05-10,Not escalated
+1485,2021-05-04,Partner,2021-06-03,Basic,Monthly,2026-07-21,Content,186.68,1775.73,89,1,2026-07-21,1904.0,High,Customer_1485,India,Karnataka,Female,1974-11-27,Kids,433755,52,1,0,5.0,2025-10-20,Not escalated
+1486,2021-01-06,App Store,2021-02-05,Basic,Monthly,,,204.97,7373.0,54,0,2026-12-18,2172.0,Medium,Customer_1486,India,Maharashtra,Male,1965-08-23,Kids,812414,61,1,0,1.0,2025-05-26,Not escalated
+1487,2021-12-01,Partner,2021-12-31,Basic,Annual,2026-03-28,Technical,169.43,5693.34,65,1,2026-03-28,1578.0,Medium,Customer_1487,Other,Delhi,Female,1971-08-08,Kids,848270,55,1,2,5.0,2025-12-17,Escalated
+1488,2025-09-03,Partner,2025-10-03,Basic,Monthly,,,189.29,4613.82,18,0,2026-12-18,471.0,Low,Customer_1488,India,Maharashtra,Female,1993-06-28,Documentary,488666,33,1,0,2.0,2025-07-20,Not escalated
+1489,2025-10-08,Direct,2025-11-07,Premium,Annual,2026-03-01,Price,606.05,8545.09,81,1,2026-03-01,144.0,High,Customer_1489,India,Telangana,Male,2001-01-15,Movies,700237,26,1,1,3.0,2025-04-14,Escalated
+1490,2025-11-04,Direct,2025-12-04,Premium,Monthly,,,583.55,9190.78,69,0,2026-12-18,409.0,Medium,Customer_1490,India,Delhi,Female,2001-10-24,Sports,206772,25,1,1,5.0,2025-07-10,Escalated
+1491,2021-04-01,Direct,2021-05-01,Premium,Monthly,,,605.14,12458.15,75,0,2026-12-18,2087.0,High,Customer_1491,India,Telangana,Female,1967-04-25,Documentary,546784,60,1,1,4.0,2026-04-03,Escalated
+1492,2025-11-02,Partner,2025-12-02,Basic,Annual,2026-10-09,Competitor,190.64,3248.09,95,1,2026-10-09,341.0,High,Customer_1492,India,Telangana,Male,1981-12-19,Sports,436027,45,1,0,5.0,2026-06-26,Not escalated
+1493,2022-02-26,Direct,2022-03-28,Basic,Annual,,,198.51,1706.55,42,0,2026-12-18,1756.0,Medium,Customer_1493,India,Telangana,Male,1993-08-26,Movies,958966,33,1,0,4.0,2026-02-17,Not escalated
+1494,2021-03-09,App Store,2021-04-08,Basic,Monthly,,,207.93,5484.19,65,0,2026-12-18,2110.0,Medium,Customer_1494,India,Maharashtra,Female,1991-06-10,Kids,940675,36,1,1,4.0,2025-11-10,Escalated
+1495,2024-10-15,Partner,2024-11-14,Basic,Monthly,2026-02-25,Content,213.29,5369.79,65,1,2026-02-25,498.0,Medium,Customer_1495,India,Tamil Nadu,Female,1994-04-24,Series,805015,33,1,0,1.0,2025-05-07,Not escalated
+1496,2022-11-30,App Store,2022-12-30,Basic,Monthly,2026-04-19,Competitor,200.39,6677.14,74,1,2026-04-19,1236.0,High,Customer_1496,India,Delhi,Female,1970-12-01,Kids,954180,56,1,0,5.0,2026-05-21,Not escalated
+1497,2022-06-18,Direct,2022-07-18,Basic,Monthly,,,186.79,3988.32,25,0,2026-12-18,1644.0,Low,Customer_1497,India,Delhi,Female,1979-06-10,Sports,978323,48,1,0,4.0,2026-08-27,Not escalated
+1498,2024-10-19,App Store,2024-11-18,Basic,Monthly,,,192.13,3391.45,27,0,2026-12-18,790.0,Low,Customer_1498,India,Telangana,Male,1967-06-07,Sports,791083,60,1,0,4.0,2026-05-11,Not escalated
+1499,2022-09-01,Direct,2022-10-01,Basic,Monthly,2026-12-06,Price,208.55,4655.35,91,1,2026-12-06,1557.0,High,Customer_1499,India,Maharashtra,Female,1993-05-29,Sports,634438,34,1,0,3.0,2025-10-28,Not escalated
+1500,2024-10-06,App Store,2024-11-05,Basic,Monthly,,,183.68,2470.76,24,0,2026-12-18,803.0,Low,Customer_1500,India,Delhi,Male,1985-09-22,Sports,283987,41,1,0,5.0,2026-07-08,Not escalated
+1501,2021-12-23,Partner,2022-01-22,Standard,Monthly,2026-03-02,Competitor,396.33,10112.41,68,1,2026-03-02,1530.0,Medium,Customer_1501,India,Tamil Nadu,Male,2001-07-03,Series,833858,25,1,1,3.0,2026-03-13,Escalated
+1502,2021-06-06,App Store,2021-07-06,Basic,Annual,2026-11-26,Technical,193.21,5711.47,78,1,2026-11-26,1999.0,High,Customer_1502,Other,Uttar Pradesh,Female,1963-04-19,Sports,275004,64,1,0,1.0,2026-06-21,Not escalated
+1503,2022-08-17,Partner,2022-09-16,Premium,Annual,,,597.45,7346.8,1,0,2026-12-18,1584.0,Low,Customer_1503,India,Uttar Pradesh,Female,1983-12-17,Kids,266681,43,1,0,1.0,2025-01-27,Not escalated
+1504,2024-01-18,Direct,2024-02-17,Basic,Monthly,2025-10-09,Other,183.86,3109.94,87,1,2025-10-09,630.0,High,Customer_1504,India,Delhi,Female,1982-02-09,Sports,891793,45,1,1,4.0,2025-12-24,Escalated
+1505,2022-02-15,Partner,2022-03-17,Standard,Monthly,2026-06-22,Content,371.22,11989.82,85,1,2026-06-22,1588.0,High,Customer_1505,India,Delhi,Male,1988-05-17,Series,202991,39,1,1,4.0,2025-07-31,Escalated
+1506,2021-09-18,App Store,2021-10-18,Basic,Monthly,,,206.81,4581.85,24,0,2026-12-18,1917.0,Low,Customer_1506,India,Tamil Nadu,Male,1994-10-18,Kids,227724,32,1,0,2.0,2025-12-19,Not escalated
+1507,2024-09-29,Direct,2024-10-29,Standard,Annual,,,413.46,9464.69,19,0,2026-12-18,810.0,Low,Customer_1507,India,Maharashtra,Female,1964-04-30,Series,559884,63,1,2,4.0,2026-12-10,Escalated
+1508,2023-06-20,App Store,2023-07-20,Basic,Annual,,,172.12,4858.51,21,0,2026-12-18,1277.0,Low,Customer_1508,India,Tamil Nadu,Female,1984-12-27,Movies,625723,42,1,0,5.0,2026-06-16,Not escalated
+1509,2023-02-27,Direct,2023-03-29,Basic,Annual,,,204.53,4945.74,77,0,2026-12-18,1390.0,High,Customer_1509,India,Delhi,Female,1976-08-19,Movies,141021,50,1,0,3.0,2025-05-10,Not escalated
+1510,2022-03-14,App Store,2022-04-13,Standard,Monthly,,,415.25,4131.0,53,0,2026-12-18,1740.0,Medium,Customer_1510,India,Karnataka,Female,2005-04-20,Series,440426,22,1,0,5.0,2025-12-25,Not escalated
+1511,2021-02-02,App Store,2021-03-04,Basic,Monthly,,,207.94,6344.44,52,0,2026-12-18,2145.0,Medium,Customer_1511,India,Karnataka,Male,1994-07-27,Documentary,302724,32,1,2,1.0,2025-08-13,Escalated
+1512,2021-04-08,Direct,2021-05-08,Basic,Monthly,,,192.75,6522.55,15,0,2026-12-18,2080.0,Low,Customer_1512,India,Tamil Nadu,Male,1970-10-28,Kids,371809,56,1,0,3.0,2025-07-03,Not escalated
+1513,2024-05-29,Partner,2024-06-28,Premium,Monthly,,,584.85,5551.26,72,0,2026-12-18,933.0,High,Customer_1513,India,Karnataka,Male,2003-01-11,Movies,262777,24,1,0,3.0,2025-11-20,Not escalated
+1514,2021-05-27,App Store,2021-06-26,Basic,Annual,,,200.21,2281.39,16,0,2026-12-18,2031.0,Low,Customer_1514,India,Maharashtra,Male,2002-06-01,Series,709643,25,1,0,2.0,2025-11-09,Not escalated
+1515,2022-03-27,Direct,2022-04-26,Standard,Monthly,,,402.72,11137.34,77,0,2026-12-18,1727.0,High,Customer_1515,India,Maharashtra,Male,1970-07-24,Sports,525690,56,1,1,1.0,2026-07-05,Escalated
+1516,2025-07-22,App Store,2025-08-21,Standard,Monthly,2026-05-18,Competitor,400.44,9981.08,88,1,2026-05-18,300.0,High,Customer_1516,India,Karnataka,Female,1993-02-03,Series,963611,34,1,0,3.0,2026-06-26,Not escalated
+1517,2022-09-21,Partner,2022-10-21,Basic,Monthly,2026-11-17,Technical,196.3,3672.87,92,1,2026-11-17,1518.0,High,Customer_1517,India,Maharashtra,Male,1994-08-30,Series,107476,32,1,0,2.0,2026-09-04,Not escalated
+1518,2024-09-21,Partner,2024-10-21,Basic,Monthly,,,182.76,4221.57,69,0,2026-12-18,818.0,Medium,Customer_1518,India,Tamil Nadu,Male,1981-07-22,Sports,799869,45,1,1,2.0,2026-05-23,Escalated
+1519,2022-09-19,App Store,2022-10-19,Basic,Monthly,,,205.34,5686.58,79,0,2026-12-18,1551.0,High,Customer_1519,India,Karnataka,Female,1998-03-19,Movies,918755,29,1,0,2.0,2025-10-04,Not escalated
+1520,2025-08-29,Partner,2025-09-28,Standard,Monthly,,,406.06,8984.22,46,0,2026-12-18,476.0,Medium,Customer_1520,India,Tamil Nadu,Male,2005-01-17,Movies,537545,22,1,0,3.0,2025-03-09,Not escalated
+1521,2025-02-09,Direct,2025-03-11,Basic,Annual,2025-12-02,Competitor,202.01,2409.02,87,1,2025-12-02,296.0,High,Customer_1521,India,Tamil Nadu,Male,2006-10-11,Series,729419,20,1,0,5.0,2026-02-13,Not escalated
+1522,2023-05-09,App Store,2023-06-08,Basic,Annual,2026-11-22,Competitor,200.66,2107.77,91,1,2026-11-22,1293.0,High,Customer_1522,India,Maharashtra,Female,2003-05-31,Sports,496639,24,1,0,3.0,2025-10-23,Not escalated
+1523,2024-06-03,Direct,2024-07-03,Basic,Annual,,,224.19,4548.38,42,0,2026-12-18,928.0,Medium,Customer_1523,India,Karnataka,Male,1999-11-07,Sports,635532,27,1,0,3.0,2025-04-24,Not escalated
+1524,2023-01-25,Partner,2023-02-24,Premium,Annual,,,589.63,19953.54,27,0,2026-12-18,1423.0,Low,Customer_1524,India,Telangana,Female,1975-09-04,Movies,916896,51,1,0,2.0,2025-08-31,Not escalated
+1525,2025-09-21,Partner,2025-10-21,Standard,Annual,,,418.22,9877.44,52,0,2026-12-18,453.0,Medium,Customer_1525,India,Karnataka,Female,1993-07-31,Movies,577201,33,1,0,3.0,2026-06-17,Not escalated
+1526,2022-10-17,Direct,2022-11-16,Premium,Monthly,2025-08-12,Content,587.99,10601.55,98,1,2025-08-12,1030.0,High,Customer_1526,India,Maharashtra,Male,2003-10-02,Movies,620295,23,1,1,2.0,2026-06-04,Escalated
+1527,2025-03-08,Direct,2025-04-07,Standard,Monthly,2026-05-01,Other,415.63,13900.24,65,1,2026-05-01,419.0,Medium,Customer_1527,India,Uttar Pradesh,Female,2006-05-01,Sports,988027,21,1,0,5.0,2025-09-28,Not escalated
+1528,2024-01-31,Partner,2024-03-01,Standard,Monthly,,,417.5,7883.11,22,0,2026-12-18,1052.0,Low,Customer_1528,India,Uttar Pradesh,Female,1985-07-10,Movies,546974,41,1,0,3.0,2026-05-30,Not escalated
+1529,2024-03-21,App Store,2024-04-20,Standard,Monthly,,,394.6,8782.26,1,0,2026-12-18,1002.0,Low,Customer_1529,India,Tamil Nadu,Female,1969-03-13,Sports,255866,58,1,1,3.0,2026-06-27,Escalated
+1530,2022-10-04,Direct,2022-11-03,Premium,Monthly,2026-05-22,Technical,623.91,7026.46,74,1,2026-05-22,1326.0,High,Customer_1530,India,Maharashtra,Female,1991-09-30,Sports,714551,35,1,1,1.0,2025-10-30,Escalated
+1531,2025-03-01,Direct,2025-03-31,Standard,Monthly,2025-08-22,Other,406.04,11631.92,87,1,2025-08-22,174.0,High,Customer_1531,India,Telangana,Female,2004-02-09,Sports,723592,23,1,0,5.0,2025-09-29,Not escalated
+1532,2024-09-24,App Store,2024-10-24,Basic,Annual,,,185.84,5130.76,64,0,2026-12-18,815.0,Medium,Customer_1532,India,Telangana,Female,1996-09-20,Movies,313438,30,1,0,3.0,2026-06-23,Not escalated
+1533,2025-01-28,Direct,2025-02-27,Standard,Monthly,2026-11-30,Technical,393.39,11895.65,95,1,2026-11-30,671.0,High,Customer_1533,India,Maharashtra,Female,1984-07-09,Movies,755849,42,1,0,1.0,2026-11-14,Not escalated
+1534,2025-01-03,Direct,2025-02-02,Standard,Monthly,,,415.99,7115.66,27,0,2026-12-18,714.0,Low,Customer_1534,India,Telangana,Male,1998-06-28,Kids,157361,28,1,0,1.0,2025-06-29,Not escalated
+1535,2021-10-15,Direct,2021-11-14,Basic,Monthly,2026-01-25,Content,212.85,4301.59,66,1,2026-01-25,1563.0,Medium,Customer_1535,India,Karnataka,Female,1962-12-23,Documentary,388002,64,1,0,2.0,2026-03-19,Not escalated
+1536,2025-05-19,Direct,2025-06-18,Basic,Monthly,,,183.13,2328.24,65,0,2026-12-18,578.0,Medium,Customer_1536,India,Karnataka,Female,1972-08-24,Movies,869599,54,1,0,4.0,2025-10-01,Not escalated
+1537,2025-03-18,Partner,2025-04-17,Basic,Annual,,,196.91,6893.06,41,0,2026-12-18,640.0,Medium,Customer_1537,India,Delhi,Female,1991-06-26,Sports,655756,35,1,0,1.0,2026-08-19,Not escalated
+1538,2022-03-20,Partner,2022-04-19,Premium,Monthly,,,602.05,6267.44,36,0,2026-12-18,1734.0,Low,Customer_1538,India,Karnataka,Male,1964-03-09,Sports,646534,63,1,0,1.0,2026-05-12,Not escalated
+1539,2025-11-28,Partner,2025-12-28,Basic,Annual,,,191.39,5009.13,52,0,2026-12-18,385.0,Medium,Customer_1539,India,Karnataka,Male,1992-05-12,Kids,658856,35,1,0,3.0,2025-10-20,Not escalated
+1540,2023-08-21,Direct,2023-09-20,Premium,Annual,,,634.37,17602.0,64,0,2026-12-18,1215.0,Medium,Customer_1540,India,Tamil Nadu,Male,2000-09-03,Kids,248389,26,1,1,3.0,2026-09-22,Escalated
+1541,2022-08-11,Direct,2022-09-10,Basic,Monthly,2026-09-16,Content,202.5,2514.37,97,1,2026-09-16,1497.0,High,Customer_1541,India,Uttar Pradesh,Male,1964-10-13,Documentary,965188,62,1,1,5.0,2026-05-10,Escalated
+1542,2022-02-13,Direct,2022-03-15,Standard,Monthly,2025-12-19,Price,398.07,7256.44,71,1,2025-12-19,1405.0,High,Customer_1542,India,Delhi,Male,1963-10-28,Movies,368242,63,1,1,4.0,2025-08-02,Escalated
+1543,2022-10-28,App Store,2022-11-27,Basic,Monthly,,,216.86,1996.75,71,0,2026-12-18,1512.0,High,Customer_1543,India,Tamil Nadu,Male,1992-12-01,Series,807794,34,1,0,4.0,2025-06-26,Not escalated
+1544,2021-03-10,Direct,2021-04-09,Premium,Monthly,2026-01-31,Technical,593.52,13998.19,83,1,2026-01-31,1788.0,High,Customer_1544,India,Uttar Pradesh,Male,1980-03-26,Series,990939,47,1,1,2.0,2026-04-15,Escalated
+1545,2024-06-15,Direct,2024-07-15,Standard,Monthly,2025-10-14,Technical,414.11,14849.27,68,1,2025-10-14,486.0,Medium,Customer_1545,India,Karnataka,Female,1999-03-09,Documentary,316831,28,1,0,4.0,2026-09-28,Not escalated
+1546,2024-07-16,Partner,2024-08-15,Basic,Annual,,,173.98,3486.0,8,0,2026-12-18,885.0,Low,Customer_1546,India,Delhi,Male,1978-02-14,Kids,670980,49,1,1,3.0,2026-11-29,Escalated
+1547,2024-05-04,App Store,2024-06-03,Basic,Monthly,2026-02-11,Content,192.2,6865.43,70,1,2026-02-11,648.0,Medium,Customer_1547,India,Maharashtra,Female,1975-12-11,Sports,138099,51,1,0,2.0,2025-11-24,Not escalated
+1548,2023-09-30,Partner,2023-10-30,Basic,Annual,,,214.74,2476.88,16,0,2026-12-18,1175.0,Low,Customer_1548,India,Karnataka,Male,1975-01-20,Series,672500,52,1,0,2.0,2025-08-20,Not escalated
+1549,2022-10-25,Direct,2022-11-24,Basic,Monthly,,,222.55,4225.94,49,0,2026-12-18,1515.0,Medium,Customer_1549,India,Tamil Nadu,Male,1981-05-27,Sports,496917,46,1,0,5.0,2025-10-29,Not escalated
+1550,2024-08-14,Partner,2024-09-13,Standard,Annual,,,387.4,12882.99,52,0,2026-12-18,856.0,Medium,Customer_1550,India,Delhi,Male,1975-04-25,Sports,164947,52,1,0,3.0,2026-03-09,Not escalated
+1551,2025-05-11,Partner,2025-06-10,Premium,Monthly,,,585.65,19061.43,17,0,2026-12-18,586.0,Low,Customer_1551,India,Delhi,Female,1982-01-07,Sports,704808,45,1,0,3.0,2026-12-02,Not escalated
+1552,2021-06-09,Partner,2021-07-09,Standard,Monthly,2026-03-08,Price,407.51,6952.35,75,1,2026-03-08,1733.0,High,Customer_1552,India,Karnataka,Male,1970-02-10,Documentary,972091,57,1,0,4.0,2026-07-12,Not escalated
+1553,2022-12-01,App Store,2022-12-31,Standard,Monthly,2026-06-09,Other,389.65,10520.98,97,1,2026-06-09,1286.0,High,Customer_1553,India,Karnataka,Female,1998-11-26,Series,174776,28,1,0,2.0,2026-11-22,Not escalated
+1554,2025-12-23,Partner,2026-01-22,Basic,Monthly,2026-01-09,Content,194.97,6397.45,72,1,2026-01-09,17.0,High,Customer_1554,India,Uttar Pradesh,Female,1985-03-28,Documentary,903503,42,1,0,2.0,2026-01-28,Not escalated
+1555,2025-04-23,App Store,2025-05-23,Premium,Annual,,,612.15,18041.63,14,0,2026-12-18,604.0,Low,Customer_1555,India,Karnataka,Male,1988-04-02,Documentary,859185,39,1,0,5.0,2026-05-16,Not escalated
+1556,2025-12-21,App Store,2026-01-20,Premium,Monthly,,,590.84,15123.93,48,0,2026-12-18,362.0,Medium,Customer_1556,India,Maharashtra,Female,1982-12-29,Sports,593003,44,1,0,5.0,2026-10-29,Not escalated
+1557,2021-12-01,Direct,2021-12-31,Basic,Monthly,2025-10-08,Competitor,169.52,2080.37,98,1,2025-10-08,1407.0,High,Customer_1557,India,Maharashtra,Male,2000-08-03,Kids,911239,26,1,0,3.0,2025-10-18,Not escalated
+1558,2023-04-30,Direct,2023-05-30,Premium,Monthly,,,579.48,5820.34,45,0,2026-12-18,1328.0,Medium,Customer_1558,India,Delhi,Male,1992-06-01,Movies,378449,35,1,0,5.0,2026-04-03,Not escalated
+1559,2021-08-27,Partner,2021-09-26,Basic,Monthly,2026-11-05,Price,199.15,5020.46,75,1,2026-11-05,1896.0,High,Customer_1559,India,Telangana,Male,1964-01-27,Kids,748066,63,1,2,2.0,2025-02-13,Escalated
+1560,2025-05-01,Direct,2025-05-31,Standard,Monthly,2025-09-06,Price,371.05,8165.96,84,1,2025-09-06,128.0,High,Customer_1560,India,Delhi,Male,2002-03-31,Movies,728249,25,1,0,4.0,2026-03-01,Not escalated
+1561,2022-03-21,Direct,2022-04-20,Premium,Monthly,,,594.54,8718.94,46,0,2026-12-18,1733.0,Medium,Customer_1561,Other,Karnataka,Female,1978-05-30,Sports,622432,49,1,2,1.0,2026-10-15,Escalated
+1562,2021-06-14,Direct,2021-07-14,Standard,Monthly,,,378.12,6124.62,40,0,2026-12-18,2013.0,Low,Customer_1562,India,Maharashtra,Female,1977-02-02,Kids,850036,50,1,0,4.0,2025-08-12,Not escalated
+1563,2024-09-08,App Store,2024-10-08,Basic,Monthly,,,223.6,4243.58,54,0,2026-12-18,831.0,Medium,Customer_1563,India,Tamil Nadu,Female,1985-08-22,Documentary,888657,41,1,0,1.0,2025-08-13,Not escalated
+1564,2025-01-22,Partner,2025-02-21,Standard,Monthly,,,431.48,9438.45,38,0,2026-12-18,695.0,Low,Customer_1564,India,Telangana,Male,2005-06-19,Sports,807508,21,1,0,2.0,2025-03-08,Not escalated
+1565,2025-05-25,Direct,2025-06-24,Basic,Annual,2026-01-31,Other,183.13,3466.15,66,1,2026-01-31,251.0,Medium,Customer_1565,India,Telangana,Female,2005-06-07,Kids,629545,22,1,1,5.0,2025-08-20,Escalated
+1566,2025-11-09,Direct,2025-12-09,Standard,Monthly,,,402.85,7591.37,48,0,2026-12-18,404.0,Medium,Customer_1566,India,Telangana,Male,1994-08-01,Movies,979341,32,1,0,2.0,2026-04-09,Not escalated
+1567,2025-01-27,Partner,2025-02-26,Basic,Annual,,,184.59,2074.89,62,0,2026-12-18,690.0,Medium,Customer_1567,India,Tamil Nadu,Male,2002-05-15,Documentary,600003,25,1,0,3.0,2025-09-06,Not escalated
+1568,2024-12-06,Direct,2025-01-05,Standard,Monthly,,,394.36,12712.8,39,0,2026-12-18,742.0,Low,Customer_1568,India,Karnataka,Male,2002-09-28,Series,673169,24,1,1,5.0,2025-06-08,Escalated
+1569,2025-01-22,App Store,2025-02-21,Premium,Monthly,2025-11-03,Technical,626.05,15686.51,72,1,2025-11-03,285.0,High,Customer_1569,India,Maharashtra,Female,1999-10-12,Sports,269931,27,1,1,5.0,2025-12-22,Escalated
+1570,2025-12-29,Partner,2026-01-28,Basic,Monthly,,,192.0,2321.45,1,0,2026-12-18,354.0,Low,Customer_1570,India,Delhi,Other,1998-05-27,Kids,389102,29,1,0,3.0,2025-06-10,Not escalated
+1571,2023-04-26,App Store,2023-05-26,Basic,Monthly,2025-10-17,Price,194.71,3868.59,77,1,2025-10-17,905.0,High,Customer_1571,India,Maharashtra,Male,1969-04-10,Documentary,914224,58,1,0,1.0,2025-02-10,Not escalated
+1572,2024-10-17,Direct,2024-11-16,Standard,Monthly,,,384.86,7569.44,61,0,2026-12-18,792.0,Medium,Customer_1572,India,Tamil Nadu,Female,1978-04-03,Movies,548134,49,1,0,2.0,2025-07-08,Not escalated
+1573,2025-02-06,Partner,2025-03-08,Basic,Monthly,,,216.19,5365.27,26,0,2026-12-18,680.0,Low,Customer_1573,India,Delhi,Female,2005-08-11,Movies,560113,21,1,1,4.0,2026-01-01,Escalated
+1574,2021-08-01,Direct,2021-08-31,Basic,Monthly,,,150.05,3758.5,76,0,2026-12-18,1965.0,High,Customer_1574,India,Tamil Nadu,Female,1978-09-19,Movies,834684,48,1,0,2.0,2026-01-07,Not escalated
+1575,2024-06-15,Direct,2024-07-15,Basic,Annual,,,192.36,5014.1,27,0,2026-12-18,916.0,Low,Customer_1575,India,Tamil Nadu,Female,2000-10-30,Series,393466,26,1,0,4.0,2025-05-11,Not escalated
+1576,2022-09-11,Direct,2022-10-11,Basic,Monthly,,,198.31,5461.71,34,0,2026-12-18,1559.0,Low,Customer_1576,India,Delhi,Female,1988-01-17,Series,338808,39,1,0,5.0,2025-04-16,Not escalated
+1577,2021-08-30,App Store,2021-09-29,Standard,Monthly,2025-10-30,Price,389.08,4238.6,75,1,2025-10-30,1522.0,High,Customer_1577,India,Uttar Pradesh,Female,2005-04-08,Documentary,107986,22,1,0,4.0,2026-06-17,Not escalated
+1578,2021-11-08,Partner,2021-12-08,Standard,Monthly,,,411.95,6812.76,49,0,2026-12-18,1866.0,Medium,Customer_1578,India,Telangana,Female,2002-12-03,Documentary,308267,24,1,1,4.0,2026-12-11,Escalated
+1579,2021-07-28,App Store,2021-08-27,Basic,Monthly,2026-08-22,Competitor,217.03,1841.66,83,1,2026-08-22,1851.0,High,Customer_1579,Other,Tamil Nadu,Male,2001-01-06,Movies,560868,26,1,0,3.0,2025-06-02,Not escalated
+1580,2025-06-28,Direct,2025-07-28,Basic,Annual,,,177.82,3686.2,7,0,2026-12-18,538.0,Low,Customer_1580,India,Maharashtra,Female,1987-06-28,Series,752350,39,1,0,1.0,2026-07-06,Not escalated
+1581,2024-11-10,App Store,2024-12-10,Basic,Monthly,2026-07-04,Technical,230.4,4613.54,71,1,2026-07-04,601.0,High,Customer_1581,India,Delhi,Male,1986-02-25,Documentary,396219,41,1,0,3.0,2025-01-20,Not escalated
+1582,2021-07-06,Direct,2021-08-05,Basic,Monthly,,,177.65,5073.89,69,0,2026-12-18,1991.0,Medium,Customer_1582,India,Delhi,Female,1991-02-12,Kids,499984,36,1,0,5.0,2026-11-22,Not escalated
+1583,2024-02-17,App Store,2024-03-18,Standard,Monthly,,,418.33,5304.12,2,0,2026-12-18,1035.0,Low,Customer_1583,India,Karnataka,Male,1979-02-02,Sports,299488,48,1,0,4.0,2025-03-21,Not escalated
+1584,2024-04-20,Direct,2024-05-20,Basic,Monthly,,,201.25,5168.47,6,0,2026-12-18,972.0,Low,Customer_1584,India,Maharashtra,Male,1974-07-31,Movies,834912,52,1,0,4.0,2025-08-30,Not escalated
+1585,2023-08-07,Partner,2023-09-06,Standard,Annual,2025-09-12,Competitor,391.44,6492.99,67,1,2025-09-12,767.0,Medium,Customer_1585,India,Uttar Pradesh,Male,1974-03-17,Movies,572369,53,1,1,5.0,2026-05-19,Escalated
+1586,2024-01-12,Partner,2024-02-11,Premium,Monthly,2026-02-03,Other,592.86,11082.72,87,1,2026-02-03,753.0,High,Customer_1586,India,Telangana,Male,1980-12-09,Sports,229315,46,1,1,2.0,2026-11-23,Escalated
+1587,2025-07-15,Partner,2025-08-14,Standard,Annual,,,398.5,11213.8,78,0,2026-12-18,521.0,High,Customer_1587,India,Karnataka,Male,1982-06-12,Series,648613,45,1,0,2.0,2025-05-05,Not escalated
+1588,2023-08-06,Direct,2023-09-05,Standard,Monthly,2026-10-25,Technical,402.13,4022.65,83,1,2026-10-25,1176.0,High,Customer_1588,India,Maharashtra,Male,1984-11-15,Sports,402126,42,1,1,5.0,2026-09-25,Escalated
+1589,2024-04-19,Direct,2024-05-19,Basic,Annual,,,185.2,3259.13,53,0,2026-12-18,973.0,Medium,Customer_1589,India,Karnataka,Male,1996-04-11,Movies,878624,31,1,0,3.0,2026-10-12,Not escalated
+1590,2023-11-09,Direct,2023-12-09,Basic,Monthly,2026-04-23,Technical,195.49,3705.91,99,1,2026-04-23,896.0,High,Customer_1590,India,Karnataka,Male,1985-01-29,Sports,341289,42,1,0,4.0,2025-06-13,Not escalated
+1591,2022-12-25,Partner,2023-01-24,Basic,Monthly,2026-01-28,Content,187.44,5256.0,94,1,2026-01-28,1130.0,High,Customer_1591,India,Uttar Pradesh,Female,2006-07-11,Sports,878256,20,1,1,4.0,2025-08-31,Escalated
+1592,2025-06-15,Partner,2025-07-15,Standard,Annual,2026-08-10,Technical,380.77,5170.2,80,1,2026-08-10,421.0,High,Customer_1592,India,Delhi,Female,1963-07-11,Series,728080,63,1,0,1.0,2026-09-19,Not escalated
+1593,2023-01-26,Direct,2023-02-25,Premium,Monthly,2025-12-11,Other,586.74,20258.7,95,1,2025-12-11,1050.0,High,Customer_1593,India,Maharashtra,Female,1990-05-03,Movies,221830,37,1,0,2.0,2026-04-22,Not escalated
+1594,2024-12-31,Partner,2025-01-30,Basic,Monthly,,,181.75,6531.61,33,0,2026-12-18,717.0,Low,Customer_1594,India,Telangana,Male,1972-12-19,Documentary,783395,54,1,0,2.0,2025-09-08,Not escalated
+1595,2024-01-11,App Store,2024-02-10,Basic,Annual,,,192.7,5960.11,21,0,2026-12-18,1072.0,Low,Customer_1595,India,Karnataka,Male,1963-12-16,Series,748532,63,1,0,1.0,2025-09-13,Not escalated
+1596,2024-06-04,Direct,2024-07-04,Basic,Monthly,2026-03-24,Price,205.49,3368.38,77,1,2026-03-24,658.0,High,Customer_1596,India,Maharashtra,Female,1984-08-18,Sports,510401,42,1,0,4.0,2026-04-08,Not escalated
+1597,2024-10-20,Direct,2024-11-19,Standard,Annual,,,400.81,10656.84,6,0,2026-12-18,789.0,Low,Customer_1597,India,Telangana,Male,1968-03-22,Kids,244632,59,1,0,5.0,2026-03-04,Not escalated
+1598,2024-09-05,Direct,2024-10-05,Standard,Annual,,,428.62,4426.85,64,0,2026-12-18,834.0,Medium,Customer_1598,India,Telangana,Male,1985-06-05,Documentary,530225,42,1,1,5.0,2026-10-23,Escalated
+1599,2023-10-28,Partner,2023-11-27,Standard,Annual,,,365.84,11851.69,41,0,2026-12-18,1147.0,Medium,Customer_1599,India,Uttar Pradesh,Female,2001-01-11,Movies,647754,26,1,0,1.0,2026-12-11,Not escalated
+1600,2024-01-29,Direct,2024-02-28,Premium,Annual,2026-07-28,Technical,606.04,13604.26,81,1,2026-07-28,911.0,High,Customer_1600,India,Telangana,Female,2005-10-15,Movies,218828,21,1,1,3.0,2025-02-09,Escalated
+1601,2023-07-18,Direct,2023-08-17,Basic,Monthly,2026-04-05,Other,199.1,2576.41,78,1,2026-04-05,992.0,High,Customer_1601,India,Delhi,Male,2000-11-17,Movies,406971,26,1,1,2.0,2026-07-09,Escalated
+1602,2022-09-12,Partner,2022-10-12,Standard,Monthly,,,411.24,7060.03,70,0,2026-12-18,1558.0,Medium,Customer_1602,India,Tamil Nadu,Female,1964-08-05,Series,731644,62,1,0,1.0,2025-03-09,Not escalated
+1603,2024-07-11,Direct,2024-08-10,Standard,Monthly,,,409.75,12464.92,36,0,2026-12-18,890.0,Low,Customer_1603,India,Uttar Pradesh,Male,1985-08-12,Sports,597590,41,1,0,4.0,2026-11-18,Not escalated
+1604,2024-11-10,Direct,2024-12-10,Basic,Monthly,,,196.53,6360.96,34,0,2026-12-18,768.0,Low,Customer_1604,India,Tamil Nadu,Female,1992-08-16,Sports,993084,34,1,0,5.0,2025-01-25,Not escalated
+1605,2025-02-25,Partner,2025-03-27,Premium,Annual,,,601.59,13567.04,37,0,2026-12-18,661.0,Low,Customer_1605,India,Uttar Pradesh,Male,1986-12-02,Series,295064,40,1,0,1.0,2026-02-22,Not escalated
+1606,2022-11-02,Partner,2022-12-02,Basic,Monthly,,,187.84,4028.93,24,0,2026-12-18,1507.0,Low,Customer_1606,India,Tamil Nadu,Male,1995-06-21,Series,800128,31,1,0,4.0,2025-06-02,Not escalated
+1607,2021-04-25,App Store,2021-05-25,Standard,Monthly,,,408.21,11846.49,26,0,2026-12-18,2063.0,Low,Customer_1607,Other,Tamil Nadu,Female,1967-10-31,Movies,482900,59,1,0,1.0,2025-05-09,Not escalated
+1608,2022-09-09,Partner,2022-10-09,Standard,Monthly,2026-07-10,Competitor,370.82,11544.85,95,1,2026-07-10,1400.0,High,Customer_1608,India,Karnataka,Male,1962-01-13,Movies,300800,65,1,0,5.0,2026-04-15,Not escalated
+1609,2024-10-10,Partner,2024-11-09,Premium,Monthly,,,610.65,17962.7,39,0,2026-12-18,799.0,Low,Customer_1609,India,Tamil Nadu,Female,2003-02-28,Documentary,956048,24,1,0,1.0,2025-07-20,Not escalated
+1610,2025-01-29,App Store,2025-02-28,Standard,Annual,,,398.65,7480.26,38,0,2026-12-18,688.0,Low,Customer_1610,India,Delhi,Male,1974-08-29,Kids,660809,52,1,1,3.0,2026-04-28,Escalated
+1611,2023-07-28,Partner,2023-08-27,Basic,Monthly,,,191.69,4978.94,31,0,2026-12-18,1239.0,Low,Customer_1611,India,Delhi,Female,1991-11-20,Kids,581886,35,1,1,1.0,2025-06-14,Escalated
+1612,2024-11-22,Direct,2024-12-22,Premium,Monthly,,,595.51,19059.94,78,0,2026-12-18,756.0,High,Customer_1612,India,Telangana,Female,2004-11-06,Kids,365460,22,1,0,3.0,2025-02-15,Not escalated
+1613,2021-05-17,Direct,2021-06-16,Standard,Annual,2026-10-14,Technical,396.61,4858.19,97,1,2026-10-14,1976.0,High,Customer_1613,India,Uttar Pradesh,Male,1965-07-04,Series,893303,61,1,0,3.0,2025-06-01,Not escalated
+1614,2024-03-22,Partner,2024-04-21,Standard,Annual,,,418.46,7895.43,72,0,2026-12-18,1001.0,High,Customer_1614,India,Uttar Pradesh,Female,2004-03-12,Kids,127158,23,1,0,3.0,2025-07-27,Not escalated
+1615,2024-05-24,Direct,2024-06-23,Standard,Monthly,,,447.5,4289.43,69,0,2026-12-18,938.0,Medium,Customer_1615,India,Maharashtra,Male,1997-09-20,Kids,203620,29,1,0,5.0,2026-04-02,Not escalated
+1616,2023-07-17,Partner,2023-08-16,Basic,Annual,,,217.3,4226.17,2,0,2026-12-18,1250.0,Low,Customer_1616,India,Tamil Nadu,Male,2005-10-31,Kids,261840,21,1,1,5.0,2026-10-03,Escalated
+1617,2024-08-01,App Store,2024-08-31,Standard,Monthly,2026-12-11,Content,390.52,11568.72,82,1,2026-12-11,862.0,High,Customer_1617,India,Tamil Nadu,Male,1985-10-14,Movies,687709,41,1,1,2.0,2025-12-29,Escalated
+1618,2023-06-17,Partner,2023-07-17,Premium,Annual,,,608.45,8224.29,17,0,2026-12-18,1280.0,Low,Customer_1618,India,Maharashtra,Female,1980-01-06,Movies,192334,47,1,0,5.0,2026-09-18,Not escalated
+1619,2023-08-15,App Store,2023-09-14,Basic,Monthly,,,209.1,4845.44,4,0,2026-12-18,1221.0,Low,Customer_1619,Other,Karnataka,Female,1992-07-22,Series,817445,34,1,0,3.0,2025-12-27,Not escalated
+1620,2024-01-08,Direct,2024-02-07,Standard,Monthly,2026-07-10,Price,385.12,3475.48,97,1,2026-07-10,914.0,High,Customer_1620,India,Karnataka,Female,2003-10-05,Series,276339,23,1,1,1.0,2025-04-19,Escalated
+1621,2022-03-31,App Store,2022-04-30,Premium,Annual,,,580.09,19220.82,10,0,2026-12-18,1723.0,Low,Customer_1621,India,Tamil Nadu,Female,2001-10-03,Kids,708823,25,1,0,4.0,2026-09-29,Not escalated
+1622,2022-07-03,Partner,2022-08-02,Standard,Monthly,,,398.05,12323.68,24,0,2026-12-18,1629.0,Low,Customer_1622,India,Delhi,Female,1965-01-02,Sports,816043,62,1,0,4.0,2025-03-28,Not escalated
+1623,2023-02-04,Partner,2023-03-06,Premium,Monthly,,,611.12,13862.31,8,0,2026-12-18,1413.0,Low,Customer_1623,India,Uttar Pradesh,Male,1970-09-26,Kids,890732,56,1,0,2.0,2025-10-25,Not escalated
+1624,2022-01-04,Partner,2022-02-03,Basic,Monthly,2025-08-16,Other,174.82,4853.36,82,1,2025-08-16,1320.0,High,Customer_1624,India,Delhi,Female,1964-11-05,Kids,363548,62,1,2,3.0,2026-11-15,Escalated
+1625,2022-09-03,Partner,2022-10-03,Premium,Monthly,,,588.19,6416.95,5,0,2026-12-18,1567.0,Low,Customer_1625,India,Uttar Pradesh,Female,1983-02-09,Kids,167230,44,1,2,3.0,2025-08-01,Escalated
+1626,2022-10-03,Partner,2022-11-02,Basic,Monthly,,,207.59,6573.52,67,0,2026-12-18,1537.0,Medium,Customer_1626,India,Maharashtra,Male,1982-06-04,Movies,781335,45,1,0,1.0,2026-12-17,Not escalated
+1627,2022-07-28,Partner,2022-08-27,Standard,Monthly,,,399.63,11200.56,5,0,2026-12-18,1604.0,Low,Customer_1627,India,Tamil Nadu,Female,1971-08-20,Sports,503836,55,1,0,2.0,2025-10-16,Not escalated
+1628,2023-01-19,App Store,2023-02-18,Basic,Monthly,2026-06-29,Content,220.24,2501.73,82,1,2026-06-29,1257.0,High,Customer_1628,India,Karnataka,Male,1979-04-01,Sports,953975,48,1,0,3.0,2025-12-28,Not escalated
+1629,2023-07-11,App Store,2023-08-10,Standard,Annual,2026-07-21,Technical,377.83,13397.59,71,1,2026-07-21,1106.0,High,Customer_1629,India,Delhi,Male,1987-05-09,Documentary,269323,40,1,0,2.0,2025-07-14,Not escalated
+1630,2024-06-24,App Store,2024-07-24,Premium,Annual,,,634.28,5474.38,73,0,2026-12-18,907.0,High,Customer_1630,India,Tamil Nadu,Male,1993-11-07,Documentary,616845,33,1,0,5.0,2026-03-30,Not escalated
+1631,2022-07-08,Partner,2022-08-07,Standard,Monthly,2026-10-03,Content,375.93,9623.17,83,1,2026-10-03,1548.0,High,Customer_1631,India,Uttar Pradesh,Male,1985-02-22,Series,207230,42,1,2,2.0,2026-09-25,Escalated
+1632,2025-03-24,App Store,2025-04-23,Standard,Monthly,,,368.56,4720.94,50,0,2026-12-18,634.0,Medium,Customer_1632,India,Tamil Nadu,Male,2004-02-07,Movies,536867,23,1,1,4.0,2026-03-22,Escalated
+1633,2023-05-26,Partner,2023-06-25,Basic,Monthly,2026-01-23,Content,198.12,5574.94,79,1,2026-01-23,973.0,High,Customer_1633,India,Karnataka,Female,1998-04-29,Series,100929,29,1,0,1.0,2025-07-03,Not escalated
+1634,2024-08-09,Partner,2024-09-08,Standard,Monthly,,,381.98,3808.87,24,0,2026-12-18,861.0,Low,Customer_1634,India,Maharashtra,Female,1973-10-25,Documentary,775113,53,1,0,2.0,2025-02-19,Not escalated
+1635,2021-11-14,Direct,2021-12-14,Standard,Annual,,,398.42,4092.1,62,0,2026-12-18,1860.0,Medium,Customer_1635,Other,Karnataka,Female,1967-12-11,Series,644397,59,1,0,5.0,2026-07-25,Not escalated
+1636,2023-04-09,Partner,2023-05-09,Basic,Monthly,,,197.89,4166.81,18,0,2026-12-18,1349.0,Low,Customer_1636,India,Karnataka,Male,2002-05-27,Sports,187381,25,1,0,5.0,2026-04-16,Not escalated
+1637,2022-10-31,Partner,2022-11-30,Standard,Monthly,,,396.06,14191.73,49,0,2026-12-18,1509.0,Medium,Customer_1637,India,Telangana,Male,2002-08-15,Series,549525,24,1,0,5.0,2025-04-14,Not escalated
+1638,2023-06-25,App Store,2023-07-25,Premium,Monthly,,,586.36,9230.75,73,0,2026-12-18,1272.0,High,Customer_1638,India,Telangana,Male,2003-02-17,Documentary,485390,24,1,0,1.0,2026-05-13,Not escalated
+1639,2021-10-17,Direct,2021-11-16,Standard,Monthly,,,405.49,10198.39,58,0,2026-12-18,1888.0,Medium,Customer_1639,India,Tamil Nadu,Female,1971-05-20,Series,706282,56,1,0,5.0,2026-06-29,Not escalated
+1640,2023-05-15,Direct,2023-06-14,Standard,Annual,,,394.24,8878.59,22,0,2026-12-18,1313.0,Low,Customer_1640,India,Tamil Nadu,Male,1992-12-25,Kids,548941,34,1,1,2.0,2025-05-15,Escalated
+1641,2024-06-07,Partner,2024-07-07,Basic,Annual,,,215.55,6806.93,59,0,2026-12-18,924.0,Medium,Customer_1641,India,Tamil Nadu,Female,1992-04-13,Sports,513078,35,1,0,1.0,2026-01-08,Not escalated
+1642,2024-08-23,Direct,2024-09-22,Standard,Monthly,,,396.29,6372.54,70,0,2026-12-18,847.0,Medium,Customer_1642,India,Tamil Nadu,Female,2006-06-02,Documentary,847945,21,1,0,1.0,2025-11-05,Not escalated
+1643,2022-03-30,App Store,2022-04-29,Basic,Monthly,,,184.53,4343.55,71,0,2026-12-18,1724.0,High,Customer_1643,India,Karnataka,Female,1963-03-30,Kids,567163,64,1,0,4.0,2026-01-11,Not escalated
+1644,2022-09-21,App Store,2022-10-21,Basic,Annual,,,173.68,6012.36,59,0,2026-12-18,1549.0,Medium,Customer_1644,India,Maharashtra,Female,1987-06-17,Sports,832795,40,1,0,3.0,2025-10-22,Not escalated
+1645,2023-08-18,Direct,2023-09-17,Basic,Monthly,2026-06-29,Technical,196.42,3400.5,70,1,2026-06-29,1046.0,Medium,Customer_1645,India,Telangana,Male,1971-02-12,Sports,896805,56,1,0,3.0,2026-06-13,Not escalated
+1646,2024-12-16,Partner,2025-01-15,Basic,Annual,,,179.96,3653.79,63,0,2026-12-18,732.0,Medium,Customer_1646,India,Tamil Nadu,Female,1975-02-26,Movies,863437,52,1,0,5.0,2025-07-24,Not escalated
+1647,2022-12-14,App Store,2023-01-13,Basic,Annual,,,178.75,5878.51,59,0,2026-12-18,1465.0,Medium,Customer_1647,India,Karnataka,Female,2000-08-08,Sports,959990,26,1,0,1.0,2026-04-09,Not escalated
+1648,2024-05-10,Direct,2024-06-09,Standard,Monthly,,,406.91,7043.6,11,0,2026-12-18,952.0,Low,Customer_1648,India,Delhi,Female,1970-12-10,Movies,728084,56,1,0,1.0,2025-12-17,Not escalated
+1649,2025-06-02,Direct,2025-07-02,Basic,Annual,,,172.33,3215.48,64,0,2026-12-18,564.0,Medium,Customer_1649,India,Telangana,Female,1982-03-26,Documentary,605583,45,1,0,5.0,2026-08-10,Not escalated
+1650,2022-06-29,App Store,2022-07-29,Basic,Monthly,,,220.18,3636.34,15,0,2026-12-18,1633.0,Low,Customer_1650,India,Karnataka,Female,1979-10-21,Movies,577499,47,1,0,4.0,2026-12-10,Not escalated
+1651,2025-02-11,Direct,2025-03-13,Basic,Annual,,,201.4,6176.31,44,0,2026-12-18,675.0,Medium,Customer_1651,India,Maharashtra,Other,1997-12-20,Documentary,284050,29,1,0,4.0,2025-11-14,Not escalated
+1652,2022-08-31,Partner,2022-09-30,Standard,Monthly,2026-05-04,Content,398.34,13563.81,73,1,2026-05-04,1342.0,High,Customer_1652,India,Uttar Pradesh,Male,1968-11-23,Series,845090,58,1,0,3.0,2026-09-12,Not escalated
+1653,2022-09-03,App Store,2022-10-03,Basic,Monthly,,,183.48,4710.07,17,0,2026-12-18,1567.0,Low,Customer_1653,India,Telangana,Female,1965-01-30,Kids,723946,62,1,0,1.0,2025-03-19,Not escalated
+1654,2024-04-08,App Store,2024-05-08,Basic,Monthly,2026-01-08,Other,210.47,5358.91,73,1,2026-01-08,640.0,High,Customer_1654,India,Maharashtra,Female,1988-09-12,Sports,885953,38,1,0,3.0,2025-02-15,Not escalated
+1655,2024-02-10,App Store,2024-03-11,Standard,Monthly,2026-07-24,Price,398.96,7548.36,67,1,2026-07-24,895.0,Medium,Customer_1655,India,Tamil Nadu,Male,2002-10-27,Sports,731337,24,1,0,5.0,2026-05-10,Not escalated
+1656,2023-10-01,Direct,2023-10-31,Basic,Monthly,2026-02-23,Price,188.71,1575.64,94,1,2026-02-23,876.0,High,Customer_1656,India,Maharashtra,Female,1968-10-22,Sports,532435,58,1,0,1.0,2026-05-30,Not escalated
+1657,2022-02-27,App Store,2022-03-29,Premium,Monthly,,,602.0,7747.89,34,0,2026-12-18,1755.0,Low,Customer_1657,India,Tamil Nadu,Male,1967-01-27,Series,365714,60,1,0,1.0,2025-12-27,Not escalated
+1658,2021-06-26,App Store,2021-07-26,Basic,Monthly,2025-09-30,Price,173.76,2107.41,71,1,2025-09-30,1557.0,High,Customer_1658,India,Maharashtra,Female,1984-03-15,Sports,987094,43,1,0,2.0,2026-07-28,Not escalated
+1659,2025-07-18,Direct,2025-08-17,Basic,Monthly,,,174.47,1961.86,8,0,2026-12-18,518.0,Low,Customer_1659,India,Telangana,Male,1980-12-07,Movies,760251,46,1,0,3.0,2025-04-24,Not escalated
+1660,2025-05-15,App Store,2025-06-14,Basic,Monthly,,,182.2,4794.29,48,0,2026-12-18,582.0,Medium,Customer_1660,India,Maharashtra,Male,1996-12-12,Kids,887335,30,1,0,4.0,2026-10-07,Not escalated
+1661,2025-06-08,App Store,2025-07-08,Standard,Annual,,,404.24,4777.22,14,0,2026-12-18,558.0,Low,Customer_1661,India,Maharashtra,Female,2003-12-11,Documentary,626507,23,1,3,1.0,2026-02-04,Escalated
+1662,2023-07-26,Direct,2023-08-25,Basic,Annual,,,198.95,2068.63,68,0,2026-12-18,1241.0,Medium,Customer_1662,India,Uttar Pradesh,Male,1964-07-09,Movies,559422,62,1,0,5.0,2026-08-07,Not escalated
+1663,2025-06-04,Partner,2025-07-04,Premium,Monthly,2026-02-18,Content,614.73,11503.0,95,1,2026-02-18,259.0,High,Customer_1663,India,Karnataka,Male,1985-04-05,Documentary,130873,42,1,0,1.0,2025-05-15,Not escalated
+1664,2023-05-15,App Store,2023-06-14,Basic,Monthly,,,185.2,2772.93,5,0,2026-12-18,1313.0,Low,Customer_1664,India,Karnataka,Male,1994-08-12,Sports,162358,32,1,0,2.0,2026-09-08,Not escalated
+1665,2021-05-18,Direct,2021-06-17,Standard,Annual,,,407.62,4925.72,24,0,2026-12-18,2040.0,Low,Customer_1665,India,Maharashtra,Male,1975-10-21,Movies,736086,51,1,0,5.0,2026-02-08,Not escalated
+1666,2021-12-29,App Store,2022-01-28,Basic,Annual,,,197.29,2385.55,33,0,2026-12-18,1815.0,Low,Customer_1666,India,Telangana,Female,2005-10-19,Series,302042,21,1,0,2.0,2025-05-14,Not escalated
+1667,2022-05-13,Direct,2022-06-12,Basic,Monthly,,,184.85,2804.87,77,0,2026-12-18,1680.0,High,Customer_1667,India,Tamil Nadu,Female,2003-05-20,Documentary,173803,24,1,0,3.0,2026-02-13,Not escalated
+1668,2022-11-20,App Store,2022-12-20,Basic,Annual,,,204.78,4716.45,42,0,2026-12-18,1489.0,Medium,Customer_1668,India,Uttar Pradesh,Male,1996-01-25,Movies,798757,31,1,0,3.0,2026-08-10,Not escalated
+1669,2025-09-11,Direct,2025-10-11,Standard,Monthly,,,398.01,11632.51,30,0,2026-12-18,463.0,Low,Customer_1669,India,Maharashtra,Female,1986-09-18,Sports,658476,40,1,0,2.0,2026-08-30,Not escalated
+1670,2022-08-31,App Store,2022-09-30,Basic,Monthly,,,189.56,6042.75,67,0,2026-12-18,1570.0,Medium,Customer_1670,India,Maharashtra,Male,1990-06-28,Kids,200038,36,1,0,3.0,2025-10-21,Not escalated
+1671,2024-01-24,Direct,2024-02-23,Premium,Annual,,,599.63,17413.08,20,0,2026-12-18,1059.0,Low,Customer_1671,India,Karnataka,Female,1998-07-21,Sports,549879,28,1,1,4.0,2026-09-21,Escalated
+1672,2022-05-10,Direct,2022-06-09,Standard,Annual,,,397.06,10160.75,71,0,2026-12-18,1683.0,High,Customer_1672,India,Telangana,Male,1991-03-07,Movies,522819,36,1,0,1.0,2026-04-13,Not escalated
+1673,2024-03-20,Direct,2024-04-19,Premium,Annual,,,596.69,19937.49,32,0,2026-12-18,1003.0,Low,Customer_1673,India,Uttar Pradesh,Male,1991-12-18,Series,103342,35,1,1,5.0,2025-10-16,Escalated
+1674,2023-11-03,Direct,2023-12-03,Basic,Monthly,2026-01-16,Price,192.81,4348.37,90,1,2026-01-16,805.0,High,Customer_1674,India,Telangana,Male,1983-05-21,Documentary,644366,44,1,0,1.0,2026-03-27,Not escalated
+1675,2021-10-02,App Store,2021-11-01,Standard,Monthly,2025-11-06,Content,379.43,9764.25,88,1,2025-11-06,1496.0,High,Customer_1675,India,Telangana,Female,1981-09-02,Kids,457019,45,1,0,5.0,2025-05-18,Not escalated
+1676,2023-04-25,Direct,2023-05-25,Standard,Monthly,,,400.12,7812.49,1,0,2026-12-18,1333.0,Low,Customer_1676,India,Maharashtra,Male,1967-04-07,Documentary,890511,60,1,0,5.0,2025-08-24,Not escalated
+1677,2021-07-12,Direct,2021-08-11,Standard,Monthly,,,386.96,6642.85,54,0,2026-12-18,1985.0,Medium,Customer_1677,India,Uttar Pradesh,Male,1970-09-12,Movies,204151,56,1,0,5.0,2026-09-14,Not escalated
+1678,2025-06-12,Direct,2025-07-12,Premium,Monthly,2026-01-05,Price,583.7,10090.96,81,1,2026-01-05,207.0,High,Customer_1678,India,Delhi,Female,1993-10-31,Kids,862401,33,1,1,4.0,2025-05-25,Escalated
+1679,2024-07-09,Partner,2024-08-08,Standard,Monthly,,,395.39,4805.13,51,0,2026-12-18,892.0,Medium,Customer_1679,India,Karnataka,Female,1966-05-21,Documentary,105780,61,1,2,5.0,2025-03-21,Escalated
+1680,2025-09-15,Partner,2025-10-15,Premium,Monthly,2026-10-11,Technical,610.01,18486.19,83,1,2026-10-11,391.0,High,Customer_1680,India,Maharashtra,Male,1983-07-24,Documentary,787849,43,1,1,5.0,2026-07-29,Escalated
+1681,2025-05-18,Direct,2025-06-17,Standard,Annual,,,401.78,3837.12,3,0,2026-12-18,579.0,Low,Customer_1681,India,Karnataka,Female,1998-07-16,Kids,804329,28,1,0,4.0,2026-04-11,Not escalated
+1682,2022-02-05,Direct,2022-03-07,Basic,Monthly,,,191.03,5137.02,70,0,2026-12-18,1777.0,Medium,Customer_1682,India,Karnataka,Female,1991-09-07,Documentary,466924,35,1,1,5.0,2026-03-16,Escalated
+1683,2024-07-15,Partner,2024-08-14,Standard,Monthly,2026-02-12,Price,390.43,12573.75,69,1,2026-02-12,577.0,Medium,Customer_1683,India,Karnataka,Male,1973-08-15,Sports,352496,53,1,1,2.0,2026-02-23,Escalated
+1684,2021-07-02,Partner,2021-08-01,Standard,Annual,,,408.54,8958.46,55,0,2026-12-18,1995.0,Medium,Customer_1684,India,Delhi,Female,1970-01-09,Series,228024,57,1,0,5.0,2026-01-27,Not escalated
+1685,2025-10-21,Partner,2025-11-20,Premium,Monthly,,,563.05,5611.14,3,0,2026-12-18,423.0,Low,Customer_1685,India,Telangana,Male,1990-02-26,Series,405942,37,1,0,5.0,2025-04-01,Not escalated
+1686,2024-12-05,Direct,2025-01-04,Standard,Annual,,,410.96,8217.43,61,0,2026-12-18,743.0,Medium,Customer_1686,India,Maharashtra,Female,1999-11-22,Series,702683,27,1,0,4.0,2025-09-18,Not escalated
+1687,2024-05-27,App Store,2024-06-26,Basic,Monthly,,,170.89,3009.43,54,0,2026-12-18,935.0,Medium,Customer_1687,India,Delhi,Male,1998-05-08,Documentary,752391,29,1,1,1.0,2025-03-31,Escalated
+1688,2025-12-22,Direct,2026-01-21,Basic,Monthly,,,177.77,6327.74,30,0,2026-12-18,361.0,Low,Customer_1688,India,Uttar Pradesh,Female,2002-04-28,Documentary,263159,25,1,0,2.0,2026-04-17,Not escalated
+1689,2025-03-27,App Store,2025-04-26,Basic,Annual,,,191.29,5232.82,74,0,2026-12-18,631.0,High,Customer_1689,India,Tamil Nadu,Male,1975-07-23,Movies,110025,51,1,0,1.0,2025-12-16,Not escalated
+1690,2025-04-26,Direct,2025-05-26,Standard,Monthly,,,431.55,12168.88,52,0,2026-12-18,601.0,Medium,Customer_1690,India,Delhi,Male,1984-05-11,Series,605182,43,1,0,3.0,2026-10-04,Not escalated
+1691,2021-07-02,Direct,2021-08-01,Basic,Monthly,2026-05-29,Other,224.16,5030.86,78,1,2026-05-29,1792.0,High,Customer_1691,India,Maharashtra,Female,1986-09-09,Movies,622706,40,1,0,3.0,2026-06-07,Not escalated
+1692,2021-02-13,App Store,2021-03-15,Standard,Annual,,,409.6,11412.93,65,0,2026-12-18,2134.0,Medium,Customer_1692,India,Uttar Pradesh,Male,1976-10-06,Series,982609,50,1,0,5.0,2025-11-04,Not escalated
+1693,2025-10-21,Partner,2025-11-20,Standard,Monthly,2025-11-28,Other,404.35,11415.6,92,1,2025-11-28,38.0,High,Customer_1693,India,Maharashtra,Female,1969-09-18,Series,785201,57,1,1,2.0,2026-08-19,Escalated
+1694,2022-04-04,App Store,2022-05-04,Premium,Annual,2026-08-11,Technical,571.07,5629.64,72,1,2026-08-11,1590.0,High,Customer_1694,India,Maharashtra,Other,1971-03-16,Sports,595278,56,1,1,1.0,2025-02-14,Escalated
+1695,2023-02-18,Partner,2023-03-20,Basic,Annual,,,201.35,2865.81,59,0,2026-12-18,1399.0,Medium,Customer_1695,India,Uttar Pradesh,Female,2000-10-23,Kids,632651,26,1,1,4.0,2026-06-11,Escalated
+1696,2024-02-12,Partner,2024-03-13,Standard,Annual,,,390.76,3267.96,15,0,2026-12-18,1040.0,Low,Customer_1696,India,Delhi,Male,1980-06-18,Sports,681000,46,1,0,1.0,2026-08-27,Not escalated
+1697,2025-02-07,Partner,2025-03-09,Basic,Monthly,,,186.75,4159.78,63,0,2026-12-18,679.0,Medium,Customer_1697,India,Tamil Nadu,Female,1967-04-17,Movies,506559,60,1,0,5.0,2025-06-20,Not escalated
+1698,2025-03-18,Direct,2025-04-17,Premium,Monthly,2025-11-01,Technical,601.32,19556.37,90,1,2025-11-01,228.0,High,Customer_1698,India,Telangana,Male,1972-03-06,Sports,709817,55,1,1,1.0,2026-10-16,Escalated
+1699,2023-11-28,Direct,2023-12-28,Basic,Annual,,,191.93,4811.21,69,0,2026-12-18,1116.0,Medium,Customer_1699,Other,Telangana,Male,1992-03-01,Documentary,275899,35,1,0,3.0,2026-05-05,Not escalated
+1700,2024-04-22,App Store,2024-05-22,Basic,Monthly,2026-04-09,Technical,212.04,4666.11,81,1,2026-04-09,717.0,High,Customer_1700,India,Maharashtra,Female,1989-04-26,Movies,847348,38,1,0,5.0,2026-08-01,Not escalated
+1701,2023-07-28,Partner,2023-08-27,Basic,Monthly,2026-03-08,Other,169.96,5766.24,68,1,2026-03-08,954.0,Medium,Customer_1701,India,Maharashtra,Female,1966-12-12,Series,875509,60,1,0,3.0,2025-08-19,Not escalated
+1702,2023-03-26,Partner,2023-04-25,Standard,Monthly,,,400.13,5130.51,28,0,2026-12-18,1363.0,Low,Customer_1702,Other,Maharashtra,Female,2005-07-02,Series,491482,21,1,1,5.0,2025-05-07,Escalated
+1703,2023-10-10,Partner,2023-11-09,Basic,Monthly,2026-09-13,Competitor,185.81,1874.62,89,1,2026-09-13,1069.0,High,Customer_1703,India,Karnataka,Male,1983-05-08,Kids,511005,44,1,0,3.0,2026-08-03,Not escalated
+1704,2025-09-05,Direct,2025-10-05,Standard,Monthly,,,392.86,13233.32,50,0,2026-12-18,469.0,Medium,Customer_1704,India,Uttar Pradesh,Female,2001-10-04,Movies,547758,25,1,0,4.0,2026-03-02,Not escalated
+1705,2022-04-06,App Store,2022-05-06,Standard,Monthly,2026-01-16,Technical,403.57,13429.96,76,1,2026-01-16,1381.0,High,Customer_1705,India,Maharashtra,Female,1966-10-01,Movies,835632,60,1,0,4.0,2026-01-17,Not escalated
+1706,2023-05-09,Direct,2023-06-08,Standard,Monthly,,,382.24,10367.58,56,0,2026-12-18,1319.0,Medium,Customer_1706,Other,Delhi,Male,2005-03-27,Series,258374,22,1,1,3.0,2025-08-22,Escalated
+1707,2024-01-04,Direct,2024-02-03,Basic,Monthly,,,201.46,2999.22,2,0,2026-12-18,1079.0,Low,Customer_1707,India,Tamil Nadu,Female,2005-12-04,Movies,407370,21,1,1,1.0,2026-04-15,Escalated
+1708,2023-11-08,Direct,2023-12-08,Basic,Annual,,,195.81,6883.39,27,0,2026-12-18,1136.0,Low,Customer_1708,India,Tamil Nadu,Male,1992-03-09,Documentary,653211,35,1,1,5.0,2025-12-17,Escalated
+1709,2021-02-25,Partner,2021-03-27,Basic,Monthly,,,189.09,5564.86,53,0,2026-12-18,2122.0,Medium,Customer_1709,India,Delhi,Male,1997-12-23,Sports,724071,29,1,1,1.0,2025-12-30,Escalated
+1710,2022-06-09,Direct,2022-07-09,Basic,Monthly,2026-04-17,Competitor,191.94,5157.25,67,1,2026-04-17,1408.0,Medium,Customer_1710,India,Delhi,Female,1984-09-11,Series,366181,42,1,0,2.0,2026-12-10,Not escalated
+1711,2024-03-25,App Store,2024-04-24,Standard,Monthly,,,396.68,5649.32,35,0,2026-12-18,998.0,Low,Customer_1711,India,Uttar Pradesh,Female,1993-07-04,Movies,205459,33,1,1,4.0,2025-11-14,Escalated
+1712,2024-06-21,Partner,2024-07-21,Basic,Monthly,,,187.48,4193.27,48,0,2026-12-18,910.0,Medium,Customer_1712,India,Telangana,Male,1990-12-15,Documentary,556861,36,1,0,4.0,2025-11-16,Not escalated
+1713,2024-09-03,Partner,2024-10-03,Basic,Annual,,,199.11,6178.81,20,0,2026-12-18,836.0,Low,Customer_1713,Other,Tamil Nadu,Male,1981-07-29,Series,674698,45,1,0,3.0,2025-01-24,Not escalated
+1714,2025-12-16,App Store,2026-01-15,Basic,Annual,,,194.83,6251.57,77,0,2026-12-18,367.0,High,Customer_1714,India,Uttar Pradesh,Male,1981-10-08,Movies,789900,45,1,0,3.0,2025-12-26,Not escalated
+1715,2024-05-13,App Store,2024-06-12,Standard,Monthly,,,389.83,9246.78,67,0,2026-12-18,949.0,Medium,Customer_1715,India,Tamil Nadu,Female,1964-12-07,Sports,102672,62,1,1,3.0,2025-03-28,Escalated
+1716,2023-11-25,App Store,2023-12-25,Basic,Monthly,,,222.85,5044.93,77,0,2026-12-18,1119.0,High,Customer_1716,India,Karnataka,Male,1985-05-13,Movies,115812,42,1,0,5.0,2026-04-17,Not escalated
+1717,2022-08-30,Partner,2022-09-29,Standard,Monthly,2026-08-24,Technical,405.23,11158.07,96,1,2026-08-24,1455.0,High,Customer_1717,India,Delhi,Male,1981-08-09,Movies,447850,45,1,0,2.0,2025-08-18,Not escalated
+1718,2022-11-08,Partner,2022-12-08,Basic,Monthly,,,193.26,4404.58,28,0,2026-12-18,1501.0,Low,Customer_1718,India,Karnataka,Other,1976-06-28,Documentary,607523,50,1,0,5.0,2025-03-27,Not escalated
+1719,2025-02-17,App Store,2025-03-19,Premium,Monthly,,,601.19,11840.48,79,0,2026-12-18,669.0,High,Customer_1719,India,Telangana,Male,1999-02-22,Series,103209,28,1,0,1.0,2026-09-01,Not escalated
+1720,2023-05-06,App Store,2023-06-05,Standard,Monthly,,,383.6,3986.27,58,0,2026-12-18,1322.0,Medium,Customer_1720,India,Uttar Pradesh,Female,1976-12-26,Kids,256100,50,1,0,4.0,2025-11-16,Not escalated
+1721,2024-07-30,App Store,2024-08-29,Basic,Monthly,2026-08-28,Content,192.45,2218.83,89,1,2026-08-28,759.0,High,Customer_1721,India,Delhi,Male,1968-03-21,Sports,477016,59,1,0,4.0,2025-03-15,Not escalated
+1722,2021-08-15,App Store,2021-09-14,Basic,Monthly,,,194.2,5687.67,15,0,2026-12-18,1951.0,Low,Customer_1722,India,Delhi,Female,1992-09-03,Documentary,351444,34,1,0,4.0,2025-11-24,Not escalated
+1723,2021-08-23,Partner,2021-09-22,Basic,Monthly,,,180.3,1566.91,69,0,2026-12-18,1943.0,Medium,Customer_1723,India,Karnataka,Male,1998-12-16,Documentary,739489,28,1,0,3.0,2025-04-03,Not escalated
+1724,2022-01-29,Direct,2022-02-28,Basic,Monthly,,,204.81,1938.43,42,0,2026-12-18,1784.0,Medium,Customer_1724,India,Uttar Pradesh,Male,1991-05-30,Documentary,131241,36,1,0,4.0,2026-02-27,Not escalated
+1725,2021-12-23,Partner,2022-01-22,Basic,Monthly,2026-01-03,Price,191.42,6380.03,74,1,2026-01-03,1472.0,High,Customer_1725,India,Karnataka,Male,1994-08-11,Kids,899506,32,1,1,3.0,2025-04-07,Escalated
+1726,2024-01-14,App Store,2024-02-13,Premium,Monthly,2026-06-29,Other,593.67,16451.74,65,1,2026-06-29,897.0,Medium,Customer_1726,India,Karnataka,Female,1980-08-30,Documentary,252516,46,1,0,3.0,2025-10-04,Not escalated
+1727,2024-03-09,Direct,2024-04-08,Standard,Monthly,2026-06-30,Technical,390.47,3169.82,69,1,2026-06-30,843.0,Medium,Customer_1727,India,Maharashtra,Female,1968-02-20,Documentary,496575,59,1,1,5.0,2026-01-17,Escalated
+1728,2023-10-16,Direct,2023-11-15,Basic,Monthly,2026-04-23,Technical,243.39,4073.67,71,1,2026-04-23,920.0,High,Customer_1728,India,Karnataka,Male,1980-02-27,Documentary,987965,47,1,0,4.0,2026-07-20,Not escalated
+1729,2022-06-13,App Store,2022-07-13,Standard,Monthly,,,389.06,11427.83,6,0,2026-12-18,1649.0,Low,Customer_1729,India,Delhi,Male,2001-05-02,Series,696395,26,1,1,4.0,2026-08-20,Escalated
+1730,2023-11-20,Direct,2023-12-20,Basic,Monthly,2026-05-22,Content,167.97,3307.8,94,1,2026-05-22,914.0,High,Customer_1730,India,Delhi,Female,1992-10-29,Documentary,998669,34,1,1,5.0,2026-05-30,Escalated
+1731,2021-08-07,Direct,2021-09-06,Premium,Annual,,,575.0,12147.64,73,0,2026-12-18,1959.0,High,Customer_1731,India,Maharashtra,Male,1975-12-24,Kids,117697,51,1,2,2.0,2025-07-08,Escalated
+1732,2023-05-14,Direct,2023-06-13,Basic,Annual,2026-10-14,Technical,210.39,4385.87,80,1,2026-10-14,1249.0,High,Customer_1732,India,Karnataka,Male,1992-02-15,Documentary,747862,35,1,1,3.0,2026-01-24,Escalated
+1733,2021-10-10,Partner,2021-11-09,Standard,Monthly,,,419.05,5724.12,11,0,2026-12-18,1895.0,Low,Customer_1733,India,Karnataka,Female,1980-08-10,Documentary,168128,46,1,0,4.0,2026-03-21,Not escalated
+1734,2021-05-21,Partner,2021-06-20,Standard,Monthly,,,388.77,10962.91,39,0,2026-12-18,2037.0,Low,Customer_1734,India,Maharashtra,Male,1975-10-08,Movies,650670,51,1,0,4.0,2026-01-25,Not escalated
+1735,2021-10-30,Direct,2021-11-29,Basic,Annual,,,218.18,2374.71,31,0,2026-12-18,1875.0,Low,Customer_1735,India,Karnataka,Male,1992-03-05,Series,393354,35,1,0,1.0,2026-04-21,Not escalated
+1736,2021-07-22,Partner,2021-08-21,Basic,Annual,2026-11-30,Competitor,210.12,4665.3,69,1,2026-11-30,1957.0,Medium,Customer_1736,India,Telangana,Male,1977-11-12,Movies,799305,49,1,0,4.0,2025-06-01,Not escalated
+1737,2023-05-23,App Store,2023-06-22,Basic,Monthly,2026-09-21,Price,196.16,2502.76,92,1,2026-09-21,1217.0,High,Customer_1737,India,Karnataka,Male,1989-01-27,Movies,211917,38,1,0,1.0,2026-03-19,Not escalated
+1738,2023-09-24,Partner,2023-10-24,Premium,Monthly,,,595.09,5536.07,72,0,2026-12-18,1181.0,High,Customer_1738,India,Maharashtra,Female,2000-11-26,Sports,906897,26,1,0,3.0,2026-01-21,Not escalated
+1739,2024-01-15,Direct,2024-02-14,Standard,Monthly,,,401.71,4824.87,17,0,2026-12-18,1068.0,Low,Customer_1739,India,Maharashtra,Female,1990-03-29,Series,532683,37,1,0,4.0,2025-11-22,Not escalated
+1740,2023-03-14,Direct,2023-04-13,Standard,Monthly,2025-12-24,Other,412.16,13329.82,65,1,2025-12-24,1016.0,Medium,Customer_1740,India,Maharashtra,Female,1987-02-22,Series,567374,40,1,1,2.0,2025-09-22,Escalated
+1741,2021-11-19,Direct,2021-12-19,Standard,Monthly,,,404.96,5237.0,18,0,2026-12-18,1855.0,Low,Customer_1741,India,Karnataka,Male,2006-11-14,Kids,613998,20,1,1,1.0,2026-04-28,Escalated
+1742,2021-02-08,Partner,2021-03-10,Premium,Monthly,2026-10-13,Other,588.85,9300.5,65,1,2026-10-13,2073.0,Medium,Customer_1742,India,Karnataka,Female,1966-11-01,Documentary,131755,60,1,1,4.0,2026-10-27,Escalated
+1743,2024-07-25,App Store,2024-08-24,Basic,Monthly,,,196.39,2330.49,37,0,2026-12-18,876.0,Low,Customer_1743,India,Tamil Nadu,Male,1983-03-29,Series,379368,44,1,1,2.0,2025-08-22,Escalated
+1744,2025-11-30,Direct,2025-12-30,Standard,Monthly,2025-11-20,Other,428.72,12259.36,82,1,2025-11-20,,High,Customer_1744,India,Karnataka,Female,2005-05-06,Sports,738455,22,1,1,5.0,2025-11-21,Escalated
+1745,2022-05-29,Partner,2022-06-28,Standard,Monthly,,,402.77,8245.74,29,0,2026-12-18,1664.0,Low,Customer_1745,India,Delhi,Male,1967-12-12,Documentary,964743,59,1,0,5.0,2025-09-21,Not escalated
+1746,2022-01-09,Partner,2022-02-08,Basic,Annual,,,212.04,7298.79,10,0,2026-12-18,1804.0,Low,Customer_1746,India,Delhi,Female,1968-07-09,Sports,986141,58,1,0,2.0,2025-12-03,Not escalated
+1747,2022-07-23,App Store,2022-08-22,Premium,Monthly,2026-06-08,Competitor,607.1,16149.52,98,1,2026-06-08,1416.0,High,Customer_1747,India,Maharashtra,Male,2006-06-09,Kids,582131,21,1,1,4.0,2025-12-27,Escalated
+1748,2022-01-27,Partner,2022-02-26,Basic,Monthly,2026-12-16,Content,203.1,4646.7,92,1,2026-12-16,1784.0,High,Customer_1748,India,Delhi,Male,1999-08-22,Documentary,332247,27,1,1,2.0,2025-02-22,Escalated
+1749,2022-02-13,Direct,2022-03-15,Basic,Monthly,2026-01-05,Price,200.63,5293.76,70,1,2026-01-05,1422.0,Medium,Customer_1749,India,Tamil Nadu,Male,1990-08-14,Documentary,529814,36,1,0,5.0,2026-11-10,Not escalated
+1750,2024-12-04,App Store,2025-01-03,Standard,Annual,,,412.46,3766.55,4,0,2026-12-18,744.0,Low,Customer_1750,India,Tamil Nadu,Male,1984-03-02,Sports,517118,43,1,0,2.0,2026-10-14,Not escalated
+1751,2024-07-24,Partner,2024-08-23,Basic,Monthly,2026-06-16,Technical,209.78,7262.27,96,1,2026-06-16,692.0,High,Customer_1751,India,Maharashtra,Male,1974-05-05,Documentary,457516,53,1,0,5.0,2025-03-03,Not escalated
+1752,2025-10-19,App Store,2025-11-18,Basic,Monthly,2026-09-11,Other,202.96,7058.95,74,1,2026-09-11,327.0,High,Customer_1752,India,Maharashtra,Female,1987-11-24,Kids,425146,39,1,1,4.0,2025-04-07,Escalated
+1753,2022-10-15,Direct,2022-11-14,Basic,Monthly,,,188.59,2966.88,14,0,2026-12-18,1525.0,Low,Customer_1753,India,Maharashtra,Female,1979-06-21,Movies,881497,47,1,1,2.0,2026-03-05,Escalated
+1754,2023-06-19,Partner,2023-07-19,Standard,Annual,2026-11-19,Price,404.78,10359.24,87,1,2026-11-19,1249.0,High,Customer_1754,India,Delhi,Male,2006-07-10,Movies,451420,20,1,1,5.0,2025-12-05,Escalated
+1755,2022-11-26,Partner,2022-12-26,Premium,Annual,,,597.99,8164.73,48,0,2026-12-18,1483.0,Medium,Customer_1755,India,Telangana,Female,1977-05-13,Series,126332,50,1,0,4.0,2026-02-06,Not escalated
+1756,2021-03-18,Partner,2021-04-17,Basic,Annual,2026-03-27,Technical,194.38,4534.73,74,1,2026-03-27,1835.0,High,Customer_1756,India,Maharashtra,Female,1965-10-24,Sports,749259,61,1,0,4.0,2025-01-20,Not escalated
+1757,2022-12-11,App Store,2023-01-10,Basic,Monthly,,,239.18,7075.45,10,0,2026-12-18,1468.0,Low,Customer_1757,India,Maharashtra,Female,1983-04-26,Documentary,698564,44,1,0,2.0,2026-02-02,Not escalated
+1758,2022-04-21,Direct,2022-05-21,Basic,Monthly,2026-11-28,Price,175.91,6036.35,84,1,2026-11-28,1682.0,High,Customer_1758,Other,Uttar Pradesh,Female,1986-07-09,Series,440563,40,1,2,2.0,2025-07-04,Escalated
+1759,2023-05-25,Direct,2023-06-24,Premium,Monthly,,,613.38,10732.97,16,0,2026-12-18,1303.0,Low,Customer_1759,India,Karnataka,Female,1993-08-13,Kids,666992,33,1,0,4.0,2026-04-06,Not escalated
+1760,2021-10-16,Partner,2021-11-15,Basic,Monthly,2025-11-12,Technical,186.06,5101.42,75,1,2025-11-12,1488.0,High,Customer_1760,India,Delhi,Female,1964-01-25,Sports,946974,63,1,0,1.0,2026-03-26,Not escalated
+1761,2024-09-16,Partner,2024-10-16,Premium,Annual,,,600.97,16863.19,64,0,2026-12-18,823.0,Medium,Customer_1761,India,Telangana,Female,2005-06-26,Sports,931977,21,1,0,2.0,2025-09-02,Not escalated
+1762,2025-03-19,Direct,2025-04-18,Premium,Monthly,,,637.53,9047.93,25,0,2026-12-18,639.0,Low,Customer_1762,India,Karnataka,Female,1994-01-31,Movies,810691,33,1,0,1.0,2026-03-14,Not escalated
+1763,2025-10-21,App Store,2025-11-20,Basic,Monthly,,,184.56,4727.12,19,0,2026-12-18,423.0,Low,Customer_1763,India,Karnataka,Male,2000-09-27,Sports,625007,26,1,0,1.0,2026-12-08,Not escalated
+1764,2021-06-04,App Store,2021-07-04,Standard,Annual,,,388.14,10228.19,11,0,2026-12-18,2023.0,Low,Customer_1764,India,Karnataka,Male,1968-01-09,Sports,124882,59,1,0,1.0,2026-08-19,Not escalated
+1765,2021-08-03,App Store,2021-09-02,Standard,Monthly,2026-07-24,Price,398.74,11720.62,75,1,2026-07-24,1816.0,High,Customer_1765,India,Uttar Pradesh,Male,1985-04-11,Documentary,560988,42,1,1,1.0,2025-04-16,Escalated
+1766,2025-10-31,App Store,2025-11-30,Standard,Monthly,2025-12-08,Other,386.29,13905.87,96,1,2025-12-08,38.0,High,Customer_1766,India,Karnataka,Female,1965-07-01,Sports,836693,61,1,0,5.0,2026-04-05,Not escalated
+1767,2025-03-29,Partner,2025-04-28,Basic,Monthly,,,212.26,1937.19,22,0,2026-12-18,629.0,Low,Customer_1767,Other,Karnataka,Male,1977-01-24,Sports,860405,50,1,0,4.0,2026-10-07,Not escalated
+1768,2023-12-11,Partner,2024-01-10,Standard,Annual,,,390.98,5342.56,51,0,2026-12-18,1103.0,Medium,Customer_1768,India,Karnataka,Female,1981-12-09,Sports,795570,45,1,0,5.0,2025-03-01,Not escalated
+1769,2022-08-11,Direct,2022-09-10,Standard,Annual,,,408.81,4931.15,19,0,2026-12-18,1590.0,Low,Customer_1769,India,Karnataka,Female,1983-09-16,Series,987853,43,1,0,1.0,2025-01-18,Not escalated
+1770,2023-08-04,App Store,2023-09-03,Standard,Monthly,2025-09-12,Price,379.06,4671.59,72,1,2025-09-12,770.0,High,Customer_1770,India,Telangana,Other,1997-11-12,Documentary,564843,29,1,0,5.0,2026-01-02,Not escalated
+1771,2023-09-06,Partner,2023-10-06,Premium,Annual,,,571.9,11849.17,24,0,2026-12-18,1199.0,Low,Customer_1771,India,Maharashtra,Male,1981-09-14,Kids,198732,45,1,0,3.0,2025-10-04,Not escalated
+1772,2025-03-28,Direct,2025-04-27,Basic,Annual,,,195.57,6375.39,8,0,2026-12-18,630.0,Low,Customer_1772,India,Delhi,Female,1976-02-29,Movies,547135,51,1,1,4.0,2025-07-08,Escalated
+1773,2023-08-25,Partner,2023-09-24,Standard,Annual,,,375.47,7721.26,70,0,2026-12-18,1211.0,Medium,Customer_1773,India,Telangana,Female,1963-07-27,Kids,386842,63,1,1,5.0,2026-11-01,Escalated
+1774,2021-02-20,App Store,2021-03-22,Premium,Annual,,,621.77,16612.11,75,0,2026-12-18,2127.0,High,Customer_1774,India,Tamil Nadu,Male,1982-04-17,Sports,851973,45,1,0,2.0,2026-05-24,Not escalated
+1775,2024-07-01,App Store,2024-07-31,Basic,Monthly,,,176.05,3264.31,32,0,2026-12-18,900.0,Low,Customer_1775,India,Karnataka,Female,1964-10-04,Kids,799423,62,1,0,4.0,2025-11-19,Not escalated
+1776,2024-11-20,Direct,2024-12-20,Basic,Annual,,,183.43,3109.24,72,0,2026-12-18,758.0,High,Customer_1776,India,Tamil Nadu,Male,1964-07-03,Movies,482306,62,1,0,4.0,2025-11-28,Not escalated
+1777,2022-06-29,Partner,2022-07-29,Basic,Monthly,2025-08-30,Competitor,205.2,6434.78,74,1,2025-08-30,1158.0,High,Customer_1777,India,Telangana,Female,1983-06-25,Documentary,449417,43,1,2,3.0,2026-04-30,Escalated
+1778,2021-08-01,App Store,2021-08-31,Premium,Annual,,,590.2,15554.92,22,0,2026-12-18,1965.0,Low,Customer_1778,India,Karnataka,Male,1987-03-23,Kids,243515,40,1,0,3.0,2026-12-16,Not escalated
+1779,2021-09-17,App Store,2021-10-17,Basic,Monthly,,,176.22,3141.13,43,0,2026-12-18,1918.0,Medium,Customer_1779,India,Tamil Nadu,Male,2000-07-24,Movies,138849,26,1,0,2.0,2025-02-19,Not escalated
+1780,2025-03-16,App Store,2025-04-15,Standard,Annual,,,429.6,14433.05,48,0,2026-12-18,642.0,Medium,Customer_1780,India,Tamil Nadu,Male,1994-11-26,Documentary,381608,32,1,0,1.0,2025-10-14,Not escalated
+1781,2023-03-29,Direct,2023-04-28,Basic,Annual,,,183.98,4039.89,31,0,2026-12-18,1360.0,Low,Customer_1781,India,Maharashtra,Male,1967-06-12,Movies,316915,60,1,1,5.0,2025-07-07,Escalated
+1782,2023-08-25,Partner,2023-09-24,Basic,Monthly,,,196.06,2602.05,64,0,2026-12-18,1211.0,Medium,Customer_1782,India,Uttar Pradesh,Male,2000-10-04,Kids,338681,26,1,0,4.0,2026-02-15,Not escalated
+1783,2025-10-21,Direct,2025-11-20,Standard,Annual,,,395.86,8522.95,63,0,2026-12-18,423.0,Medium,Customer_1783,India,Delhi,Female,1989-02-14,Documentary,998624,38,1,0,3.0,2025-12-28,Not escalated
+1784,2021-04-22,Direct,2021-05-22,Basic,Monthly,,,209.65,5637.82,10,0,2026-12-18,2066.0,Low,Customer_1784,India,Telangana,Male,1975-07-24,Kids,712952,51,1,0,4.0,2026-02-10,Not escalated
+1785,2022-01-12,Partner,2022-02-11,Premium,Monthly,2025-12-11,Technical,605.94,11076.07,71,1,2025-12-11,1429.0,High,Customer_1785,India,Uttar Pradesh,Male,1996-02-27,Kids,596251,31,1,0,3.0,2026-02-20,Not escalated
+1786,2025-03-02,Direct,2025-04-01,Basic,Monthly,2026-04-22,Other,186.6,5901.41,71,1,2026-04-22,416.0,High,Customer_1786,India,Maharashtra,Female,1963-03-05,Sports,260985,64,1,1,2.0,2025-09-05,Escalated
+1787,2023-09-14,Partner,2023-10-14,Premium,Annual,,,594.11,13621.77,42,0,2026-12-18,1191.0,Medium,Customer_1787,India,Tamil Nadu,Female,1977-10-09,Series,857030,49,1,0,5.0,2025-01-20,Not escalated
+1788,2021-02-19,App Store,2021-03-21,Basic,Monthly,,,195.6,4126.65,34,0,2026-12-18,2128.0,Low,Customer_1788,India,Maharashtra,Female,2005-09-14,Documentary,680294,21,1,0,5.0,2025-06-22,Not escalated
+1789,2024-07-07,Partner,2024-08-06,Premium,Monthly,,,610.23,19554.16,36,0,2026-12-18,894.0,Low,Customer_1789,India,Tamil Nadu,Female,1995-11-12,Movies,563332,31,1,0,2.0,2025-09-07,Not escalated
+1790,2021-09-10,Direct,2021-10-10,Standard,Monthly,,,381.48,7996.47,11,0,2026-12-18,1925.0,Low,Customer_1790,India,Telangana,Male,1973-09-06,Sports,519369,53,1,0,5.0,2026-12-09,Not escalated
+1791,2024-11-29,Partner,2024-12-29,Basic,Monthly,,,229.27,4494.49,28,0,2026-12-18,749.0,Low,Customer_1791,India,Karnataka,Female,1968-02-29,Movies,597310,59,1,0,3.0,2025-12-23,Not escalated
+1792,2024-12-27,Direct,2025-01-26,Basic,Monthly,,,187.61,2045.71,3,0,2026-12-18,721.0,Low,Customer_1792,India,Maharashtra,Male,1965-04-18,Kids,855693,62,1,0,4.0,2025-02-17,Not escalated
+1793,2025-02-14,Partner,2025-03-16,Basic,Annual,,,198.87,3609.45,77,0,2026-12-18,672.0,High,Customer_1793,India,Maharashtra,Female,1968-09-13,Sports,748113,58,1,0,1.0,2026-03-14,Not escalated
+1794,2023-04-29,App Store,2023-05-29,Standard,Annual,,,381.6,7295.18,12,0,2026-12-18,1329.0,Low,Customer_1794,India,Karnataka,Other,2003-08-13,Series,536498,23,1,1,3.0,2025-11-28,Escalated
+1795,2022-05-05,Direct,2022-06-04,Standard,Annual,,,379.53,4955.68,39,0,2026-12-18,1688.0,Low,Customer_1795,India,Karnataka,Female,1974-03-01,Series,700860,53,1,1,1.0,2026-05-05,Escalated
+1796,2025-05-29,App Store,2025-06-28,Basic,Monthly,2025-11-21,Content,185.88,4546.45,98,1,2025-11-21,176.0,High,Customer_1796,India,Maharashtra,Female,2002-01-09,Sports,936822,25,1,1,5.0,2026-08-06,Escalated
+1797,2023-10-18,Direct,2023-11-17,Basic,Annual,2025-11-21,Other,184.44,2218.37,67,1,2025-11-21,765.0,Medium,Customer_1797,India,Karnataka,Female,2003-07-15,Documentary,393616,23,1,0,2.0,2025-08-11,Not escalated
+1798,2024-03-06,Direct,2024-04-05,Standard,Monthly,,,392.79,5602.49,31,0,2026-12-18,1017.0,Low,Customer_1798,India,Karnataka,Male,1975-11-11,Kids,910421,51,1,0,2.0,2026-05-12,Not escalated
+1799,2021-09-07,Partner,2021-10-07,Standard,Monthly,2026-05-30,Price,384.32,9112.45,85,1,2026-05-30,1726.0,High,Customer_1799,India,Tamil Nadu,Female,1985-06-23,Series,646111,41,1,0,4.0,2025-11-02,Not escalated
+1800,2024-02-13,App Store,2024-03-14,Standard,Monthly,2026-12-13,Competitor,409.43,6359.08,82,1,2026-12-13,1034.0,High,Customer_1800,India,Telangana,Female,1977-11-03,Kids,266758,49,1,1,5.0,2025-10-29,Escalated
+1801,2023-11-26,Partner,2023-12-26,Basic,Monthly,2025-12-19,Other,187.26,4852.04,84,1,2025-12-19,754.0,High,Customer_1801,India,Tamil Nadu,Other,1968-09-08,Movies,970256,58,1,0,2.0,2025-05-04,Not escalated
+1802,2022-06-18,Partner,2022-07-18,Standard,Monthly,2026-01-22,Content,385.59,10539.86,78,1,2026-01-22,1314.0,High,Customer_1802,India,Maharashtra,Male,2003-11-19,Kids,717549,23,1,1,4.0,2025-03-02,Escalated
+1803,2024-11-01,App Store,2024-12-01,Premium,Annual,,,593.11,9748.43,35,0,2026-12-18,777.0,Low,Customer_1803,India,Uttar Pradesh,Male,1983-04-04,Movies,447340,44,1,2,4.0,2025-11-26,Escalated
+1804,2021-09-02,App Store,2021-10-02,Basic,Monthly,,,213.89,2234.48,72,0,2026-12-18,1933.0,High,Customer_1804,India,Telangana,Female,1969-06-15,Movies,293162,58,1,1,3.0,2026-11-12,Escalated
+1805,2024-08-06,Direct,2024-09-05,Basic,Monthly,,,202.22,4389.11,28,0,2026-12-18,864.0,Low,Customer_1805,India,Karnataka,Male,1987-03-07,Movies,924205,40,1,0,5.0,2025-11-05,Not escalated
+1806,2025-10-22,Direct,2025-11-21,Basic,Annual,2025-12-21,Competitor,197.5,2093.73,88,1,2025-12-21,60.0,High,Customer_1806,India,Karnataka,Male,1983-06-10,Sports,840973,44,1,1,1.0,2025-04-08,Escalated
+1807,2023-11-02,Partner,2023-12-02,Standard,Annual,,,377.5,8466.04,54,0,2026-12-18,1142.0,Medium,Customer_1807,India,Telangana,Male,1984-08-03,Kids,140066,42,1,0,5.0,2026-01-18,Not escalated
+1808,2021-07-11,Direct,2021-08-10,Basic,Monthly,,,181.86,5152.84,47,0,2026-12-18,1986.0,Medium,Customer_1808,India,Karnataka,Female,1966-03-08,Sports,672150,61,1,0,3.0,2025-11-18,Not escalated
+1809,2023-10-08,App Store,2023-11-07,Premium,Monthly,2025-12-17,Competitor,579.82,14709.59,99,1,2025-12-17,801.0,High,Customer_1809,India,Delhi,Male,2004-09-25,Documentary,203156,22,1,0,1.0,2025-07-02,Not escalated
+1810,2023-08-24,Direct,2023-09-23,Standard,Monthly,,,418.6,8602.86,13,0,2026-12-18,1212.0,Low,Customer_1810,India,Uttar Pradesh,Male,1967-06-30,Series,364705,59,1,0,5.0,2026-02-14,Not escalated
+1811,2023-10-06,Partner,2023-11-05,Standard,Monthly,,,406.96,14033.62,40,0,2026-12-18,1169.0,Low,Customer_1811,India,Karnataka,Male,1970-04-07,Movies,611215,57,1,0,4.0,2026-03-02,Not escalated
+1812,2022-05-13,App Store,2022-06-12,Standard,Monthly,,,386.08,4188.55,53,0,2026-12-18,1680.0,Medium,Customer_1812,India,Karnataka,Female,1970-06-10,Series,324211,57,1,1,5.0,2026-01-14,Escalated
+1813,2024-02-18,App Store,2024-03-19,Basic,Monthly,,,190.53,6218.91,27,0,2026-12-18,1034.0,Low,Customer_1813,India,Uttar Pradesh,Female,1988-06-09,Sports,561241,39,1,0,1.0,2025-05-01,Not escalated
+1814,2022-04-28,Partner,2022-05-28,Standard,Annual,,,386.62,11754.64,69,0,2026-12-18,1695.0,Medium,Customer_1814,India,Telangana,Male,1983-10-12,Sports,486619,43,1,0,4.0,2026-01-10,Not escalated
+1815,2023-10-16,Direct,2023-11-15,Basic,Monthly,,,185.71,3668.27,24,0,2026-12-18,1159.0,Low,Customer_1815,India,Karnataka,Male,1990-05-21,Series,623348,37,1,0,4.0,2026-05-03,Not escalated
+1816,2023-12-22,Direct,2024-01-21,Standard,Monthly,,,405.9,4984.57,24,0,2026-12-18,1092.0,Low,Customer_1816,India,Uttar Pradesh,Female,1995-08-29,Documentary,820649,31,1,0,5.0,2025-10-26,Not escalated
+1817,2024-03-25,App Store,2024-04-24,Premium,Monthly,2025-11-17,Content,594.69,7352.91,91,1,2025-11-17,602.0,High,Customer_1817,India,Uttar Pradesh,Male,1967-08-11,Series,239664,59,1,0,2.0,2025-08-20,Not escalated
+1818,2024-12-28,Direct,2025-01-27,Standard,Annual,,,430.22,14545.98,54,0,2026-12-18,720.0,Medium,Customer_1818,India,Delhi,Female,1984-03-23,Sports,816544,43,1,0,5.0,2025-03-20,Not escalated
+1819,2025-05-31,Direct,2025-06-30,Premium,Monthly,2026-04-02,Technical,617.76,8984.54,77,1,2026-04-02,306.0,High,Customer_1819,India,Telangana,Male,1974-06-14,Documentary,300130,53,1,0,4.0,2025-04-02,Not escalated
+1820,2024-11-20,Direct,2024-12-20,Basic,Monthly,2025-12-22,Competitor,218.64,7100.39,74,1,2025-12-22,397.0,High,Customer_1820,India,Maharashtra,Female,2002-06-12,Documentary,130038,25,1,0,2.0,2025-06-18,Not escalated
+1821,2024-12-24,Partner,2025-01-23,Premium,Monthly,,,609.07,13455.74,62,0,2026-12-18,724.0,Medium,Customer_1821,India,Karnataka,Male,1971-07-02,Sports,501778,55,1,0,2.0,2025-06-28,Not escalated
+1822,2025-05-06,Direct,2025-06-05,Standard,Annual,,,392.66,8217.81,17,0,2026-12-18,591.0,Low,Customer_1822,India,Telangana,Female,1977-05-08,Kids,372058,50,1,0,5.0,2026-02-06,Not escalated
+1823,2022-03-19,Direct,2022-04-18,Standard,Annual,,,407.97,10340.54,9,0,2026-12-18,1735.0,Low,Customer_1823,India,Maharashtra,Male,1962-02-12,Kids,266075,65,1,0,4.0,2026-04-22,Not escalated
+1824,2022-06-19,Partner,2022-07-19,Basic,Monthly,2025-11-19,Technical,193.77,2716.87,72,1,2025-11-19,1249.0,High,Customer_1824,India,Telangana,Female,2000-12-14,Documentary,480565,26,1,0,1.0,2025-11-19,Not escalated
+1825,2023-09-01,Direct,2023-10-01,Basic,Monthly,,,223.45,4467.74,32,0,2026-12-18,1204.0,Low,Customer_1825,India,Tamil Nadu,Other,1982-09-10,Sports,881970,44,1,0,1.0,2025-08-11,Not escalated
+1826,2023-05-01,Direct,2023-05-31,Standard,Monthly,,,405.06,13884.47,3,0,2026-12-18,1327.0,Low,Customer_1826,India,Karnataka,Female,1983-12-28,Sports,627023,43,1,0,5.0,2025-12-20,Not escalated
+1827,2024-07-06,App Store,2024-08-05,Basic,Monthly,,,202.94,2977.37,66,0,2026-12-18,895.0,Medium,Customer_1827,India,Telangana,Male,1982-10-07,Series,755052,44,1,0,1.0,2026-07-26,Not escalated
+1828,2021-01-18,Direct,2021-02-17,Standard,Annual,,,400.91,13552.5,10,0,2026-12-18,2160.0,Low,Customer_1828,India,Maharashtra,Male,2004-07-13,Movies,234574,22,1,0,2.0,2026-12-07,Not escalated
+1829,2021-09-11,Partner,2021-10-11,Premium,Monthly,2025-10-05,Competitor,625.1,22402.25,82,1,2025-10-05,1485.0,High,Customer_1829,India,Uttar Pradesh,Female,1985-09-13,Sports,168245,41,1,1,4.0,2026-11-07,Escalated
+1830,2024-09-25,App Store,2024-10-25,Premium,Monthly,,,577.49,5459.24,16,0,2026-12-18,814.0,Low,Customer_1830,India,Maharashtra,Female,1993-07-05,Movies,401754,33,1,0,5.0,2026-02-23,Not escalated
+1831,2025-02-09,Partner,2025-03-11,Basic,Annual,,,226.57,5183.61,24,0,2026-12-18,677.0,Low,Customer_1831,India,Telangana,Male,1979-03-20,Movies,796979,48,1,0,2.0,2025-06-12,Not escalated
+1832,2022-07-07,Direct,2022-08-06,Premium,Annual,,,596.21,7638.01,4,0,2026-12-18,1625.0,Low,Customer_1832,Other,Delhi,Male,1996-07-17,Documentary,897036,30,1,2,4.0,2025-06-13,Escalated
+1833,2022-07-22,App Store,2022-08-21,Basic,Monthly,,,177.91,4520.34,75,0,2026-12-18,1610.0,High,Customer_1833,India,Maharashtra,Male,1987-06-01,Movies,191571,40,1,0,4.0,2025-06-01,Not escalated
+1834,2023-10-23,Direct,2023-11-22,Basic,Monthly,2026-09-26,Other,187.72,6702.95,92,1,2026-09-26,1069.0,High,Customer_1834,India,Telangana,Female,1979-02-04,Series,528892,48,1,0,4.0,2025-08-09,Not escalated
+1835,2023-05-22,Direct,2023-06-21,Premium,Monthly,,,574.24,19014.62,10,0,2026-12-18,1306.0,Low,Customer_1835,India,Tamil Nadu,Female,2004-02-06,Series,456856,23,1,0,4.0,2026-12-01,Not escalated
+1836,2021-11-06,App Store,2021-12-06,Basic,Annual,,,208.8,7077.43,16,0,2026-12-18,1868.0,Low,Customer_1836,India,Delhi,Female,1971-08-07,Movies,769728,55,1,0,2.0,2025-04-09,Not escalated
+1837,2023-07-03,Partner,2023-08-02,Basic,Annual,,,183.43,2563.21,70,0,2026-12-18,1264.0,Medium,Customer_1837,India,Tamil Nadu,Female,1974-10-17,Kids,284953,52,1,0,4.0,2025-02-23,Not escalated
+1838,2025-02-05,Direct,2025-03-07,Basic,Annual,,,201.53,4672.46,33,0,2026-12-18,681.0,Low,Customer_1838,India,Uttar Pradesh,Male,2004-05-26,Kids,536300,23,1,2,1.0,2025-05-03,Escalated
+1839,2024-08-25,Partner,2024-09-24,Standard,Annual,,,416.01,6063.46,5,0,2026-12-18,845.0,Low,Customer_1839,India,Maharashtra,Male,2004-01-25,Documentary,864830,23,1,1,4.0,2026-02-09,Escalated
+1840,2025-02-01,Direct,2025-03-03,Standard,Monthly,2026-02-23,Competitor,388.92,12905.88,98,1,2026-02-23,387.0,High,Customer_1840,India,Delhi,Male,1968-09-28,Documentary,518483,58,1,0,4.0,2026-07-20,Not escalated
+1841,2024-03-21,Direct,2024-04-20,Basic,Monthly,,,194.98,2603.43,33,0,2026-12-18,1002.0,Low,Customer_1841,India,Karnataka,Female,1994-03-28,Sports,803149,33,1,1,4.0,2025-03-25,Escalated
+1842,2025-05-22,App Store,2025-06-21,Basic,Monthly,,,179.45,2209.18,45,0,2026-12-18,575.0,Medium,Customer_1842,India,Tamil Nadu,Male,1968-04-08,Kids,659732,59,1,0,1.0,2026-08-10,Not escalated
+1843,2022-04-02,App Store,2022-05-02,Standard,Annual,2025-11-06,Technical,393.17,3279.26,69,1,2025-11-06,1314.0,Medium,Customer_1843,India,Delhi,Male,1984-07-11,Documentary,637660,42,1,0,5.0,2025-06-15,Not escalated
+1844,2021-03-25,App Store,2021-04-24,Basic,Monthly,2026-08-05,Technical,237.61,3111.39,84,1,2026-08-05,1959.0,High,Customer_1844,India,Maharashtra,Male,1991-08-03,Series,333427,35,1,0,3.0,2025-02-11,Not escalated
+1845,2021-07-28,Partner,2021-08-27,Standard,Monthly,,,410.67,5467.4,30,0,2026-12-18,1969.0,Low,Customer_1845,India,Karnataka,Male,1994-09-04,Documentary,993238,32,1,0,1.0,2025-03-28,Not escalated
+1846,2025-12-18,Direct,2026-01-17,Premium,Monthly,2026-01-19,Other,595.03,6051.29,93,1,2026-01-19,32.0,High,Customer_1846,India,Uttar Pradesh,Female,1977-05-05,Kids,324821,50,1,0,3.0,2025-12-18,Not escalated
+1847,2024-03-15,Partner,2024-04-14,Standard,Annual,,,389.82,12589.92,43,0,2026-12-18,1008.0,Medium,Customer_1847,India,Maharashtra,Male,2002-01-16,Documentary,937890,25,1,0,3.0,2025-05-14,Not escalated
+1848,2022-03-29,Partner,2022-04-28,Premium,Annual,,,598.36,17855.03,26,0,2026-12-18,1725.0,Low,Customer_1848,India,Telangana,Male,1988-11-15,Movies,990417,38,1,0,3.0,2025-05-16,Not escalated
+1849,2025-04-09,Partner,2025-05-09,Standard,Annual,,,400.95,6064.56,17,0,2026-12-18,618.0,Low,Customer_1849,India,Karnataka,Female,1991-06-05,Sports,560247,36,1,0,4.0,2025-02-05,Not escalated
+1850,2022-07-20,Direct,2022-08-19,Premium,Monthly,,,592.71,17740.53,65,0,2026-12-18,1612.0,Medium,Customer_1850,India,Uttar Pradesh,Male,2000-01-17,Movies,882091,27,1,1,3.0,2026-04-10,Escalated
+1851,2023-12-27,App Store,2024-01-26,Basic,Annual,,,206.95,4101.87,45,0,2026-12-18,1087.0,Medium,Customer_1851,India,Karnataka,Male,1991-02-10,Sports,743580,36,1,0,2.0,2025-10-04,Not escalated
+1852,2022-04-01,Partner,2022-05-01,Basic,Annual,2025-11-14,Other,184.7,5488.28,69,1,2025-11-14,1323.0,Medium,Customer_1852,India,Karnataka,Male,1983-03-16,Kids,763978,44,1,1,4.0,2025-05-25,Escalated
+1853,2021-06-23,Partner,2021-07-23,Standard,Annual,,,384.62,6555.55,11,0,2026-12-18,2004.0,Low,Customer_1853,India,Tamil Nadu,Female,1976-07-05,Movies,161659,50,1,0,2.0,2026-07-12,Not escalated
+1854,2022-05-04,Partner,2022-06-03,Basic,Annual,,,204.55,4870.4,6,0,2026-12-18,1689.0,Low,Customer_1854,India,Uttar Pradesh,Male,2003-02-04,Kids,223429,24,1,1,1.0,2026-07-13,Escalated
+1855,2022-02-21,Partner,2022-03-23,Premium,Annual,,,581.47,10864.82,63,0,2026-12-18,1761.0,Medium,Customer_1855,India,Karnataka,Female,1967-09-30,Sports,162656,59,1,0,2.0,2026-03-20,Not escalated
+1856,2023-10-07,App Store,2023-11-06,Standard,Annual,,,409.94,5433.72,77,0,2026-12-18,1168.0,High,Customer_1856,Other,Delhi,Female,1967-06-23,Series,127202,59,1,1,5.0,2026-04-10,Escalated
+1857,2021-02-07,Direct,2021-03-09,Premium,Monthly,2026-02-09,Content,598.79,14609.11,98,1,2026-02-09,1828.0,High,Customer_1857,India,Tamil Nadu,Female,1975-11-11,Series,852378,51,1,0,3.0,2025-07-10,Not escalated
+1858,2022-03-14,Direct,2022-04-13,Basic,Monthly,2026-11-08,Content,171.58,4979.81,91,1,2026-11-08,1700.0,High,Customer_1858,India,Uttar Pradesh,Male,1965-05-31,Movies,257871,62,1,0,2.0,2025-03-03,Not escalated
+1859,2023-11-03,Direct,2023-12-03,Standard,Monthly,2025-08-30,Content,400.64,11653.42,94,1,2025-08-30,666.0,High,Customer_1859,India,Maharashtra,Female,1987-09-25,Movies,105701,39,1,2,2.0,2026-08-30,Escalated
+1860,2022-12-21,Partner,2023-01-20,Standard,Annual,2026-10-27,Competitor,373.72,6718.03,69,1,2026-10-27,1406.0,Medium,Customer_1860,India,Delhi,Male,1970-01-12,Sports,943956,57,1,1,5.0,2026-05-04,Escalated
+1861,2024-03-07,Direct,2024-04-06,Basic,Annual,,,209.4,4716.51,5,0,2026-12-18,1016.0,Low,Customer_1861,India,Tamil Nadu,Male,1974-04-10,Movies,350880,53,1,2,4.0,2025-03-08,Escalated
+1862,2024-04-12,App Store,2024-05-12,Standard,Monthly,2025-08-21,Competitor,395.27,11615.33,96,1,2025-08-21,496.0,High,Customer_1862,Other,Tamil Nadu,Female,1981-09-06,Documentary,834659,45,1,0,4.0,2025-10-28,Not escalated
+1863,2025-10-29,Partner,2025-11-28,Standard,Monthly,,,426.77,4065.38,40,0,2026-12-18,415.0,Low,Customer_1863,Other,Tamil Nadu,Male,1998-11-27,Series,964469,28,1,0,4.0,2026-07-27,Not escalated
+1864,2025-03-07,Direct,2025-04-06,Premium,Annual,,,615.07,6158.62,34,0,2026-12-18,651.0,Low,Customer_1864,India,Delhi,Male,1981-11-26,Kids,570767,45,1,0,5.0,2025-10-22,Not escalated
+1865,2022-02-21,App Store,2022-03-23,Standard,Annual,,,383.09,7100.28,45,0,2026-12-18,1761.0,Medium,Customer_1865,India,Karnataka,Male,1966-06-12,Kids,934047,61,1,0,4.0,2025-04-14,Not escalated
+1866,2024-06-18,App Store,2024-07-18,Basic,Annual,,,168.69,2405.05,55,0,2026-12-18,913.0,Medium,Customer_1866,India,Uttar Pradesh,Male,1962-09-13,Sports,971901,64,1,2,3.0,2026-03-31,Escalated
+1867,2024-02-20,Partner,2024-03-21,Basic,Monthly,2026-11-07,Price,187.67,3470.03,91,1,2026-11-07,991.0,High,Customer_1867,India,Tamil Nadu,Male,1986-10-30,Kids,229860,40,1,1,2.0,2026-01-13,Escalated
+1868,2023-12-22,App Store,2024-01-21,Standard,Annual,,,380.68,4044.76,23,0,2026-12-18,1092.0,Low,Customer_1868,India,Tamil Nadu,Female,1995-10-31,Movies,231923,31,1,0,1.0,2025-10-15,Not escalated
+1869,2024-12-29,App Store,2025-01-28,Basic,Annual,,,226.39,5563.81,54,0,2026-12-18,719.0,Medium,Customer_1869,India,Karnataka,Female,1973-05-13,Series,432944,54,1,0,4.0,2025-05-09,Not escalated
+1870,2021-09-27,Partner,2021-10-27,Basic,Monthly,2026-09-19,Other,198.85,5330.92,87,1,2026-09-19,1818.0,High,Customer_1870,India,Karnataka,Male,2003-07-25,Documentary,603234,23,1,0,5.0,2025-11-18,Not escalated
+1871,2022-11-17,Partner,2022-12-17,Basic,Monthly,,,213.0,6426.54,7,0,2026-12-18,1492.0,Low,Customer_1871,India,Tamil Nadu,Female,2000-03-08,Series,807432,27,1,0,4.0,2025-02-16,Not escalated
+1872,2025-01-30,Partner,2025-03-01,Basic,Annual,,,194.72,5104.52,68,0,2026-12-18,687.0,Medium,Customer_1872,India,Karnataka,Male,1981-09-16,Documentary,264899,45,1,1,3.0,2025-07-08,Escalated
+1873,2025-06-18,Partner,2025-07-18,Standard,Monthly,,,396.3,7568.81,17,0,2026-12-18,548.0,Low,Customer_1873,Other,Uttar Pradesh,Male,1962-06-13,Kids,274061,65,1,0,1.0,2026-02-25,Not escalated
+1874,2021-03-10,Partner,2021-04-09,Basic,Monthly,2025-11-14,Other,198.51,6784.67,75,1,2025-11-14,1710.0,High,Customer_1874,Other,Maharashtra,Male,1992-03-11,Series,375785,35,1,0,4.0,2026-01-11,Not escalated
+1875,2023-05-11,Partner,2023-06-10,Standard,Annual,2026-07-20,Technical,415.6,11776.98,72,1,2026-07-20,1166.0,High,Customer_1875,India,Telangana,Male,1987-01-16,Sports,344254,40,1,0,2.0,2025-08-18,Not escalated
+1876,2022-04-28,Partner,2022-05-28,Basic,Annual,,,203.67,4638.6,43,0,2026-12-18,1695.0,Medium,Customer_1876,India,Uttar Pradesh,Male,1992-06-25,Series,946120,34,1,2,4.0,2026-10-29,Escalated
+1877,2021-11-03,Direct,2021-12-03,Standard,Monthly,,,383.14,5284.19,12,0,2026-12-18,1871.0,Low,Customer_1877,India,Maharashtra,Male,1987-03-03,Kids,456391,40,1,0,2.0,2026-07-12,Not escalated
+1878,2021-04-15,App Store,2021-05-15,Basic,Annual,,,223.34,5845.1,68,0,2026-12-18,2073.0,Medium,Customer_1878,India,Maharashtra,Male,2006-08-29,Kids,881449,20,1,0,5.0,2026-07-04,Not escalated
+1879,2023-09-10,Direct,2023-10-10,Premium,Monthly,,,594.61,14608.48,20,0,2026-12-18,1195.0,Low,Customer_1879,India,Telangana,Female,1980-03-26,Kids,150294,47,1,0,5.0,2025-06-06,Not escalated
+1880,2024-05-03,App Store,2024-06-02,Basic,Annual,,,192.17,5214.19,54,0,2026-12-18,959.0,Medium,Customer_1880,India,Telangana,Male,1980-03-01,Sports,191618,47,1,0,2.0,2025-05-22,Not escalated
+1881,2023-08-29,App Store,2023-09-28,Standard,Monthly,,,356.56,10650.98,52,0,2026-12-18,1207.0,Medium,Customer_1881,India,Maharashtra,Male,1992-10-14,Sports,823251,34,1,0,2.0,2025-05-23,Not escalated
+1882,2022-11-04,Partner,2022-12-04,Basic,Annual,,,208.52,7010.73,66,0,2026-12-18,1505.0,Medium,Customer_1882,India,Telangana,Male,1995-02-08,Series,324589,32,1,0,5.0,2026-10-05,Not escalated
+1883,2024-11-09,App Store,2024-12-09,Basic,Annual,,,200.52,6932.7,58,0,2026-12-18,769.0,Medium,Customer_1883,India,Uttar Pradesh,Female,1972-09-23,Series,174359,54,1,0,1.0,2026-05-25,Not escalated
+1884,2024-04-05,Partner,2024-05-05,Basic,Monthly,2025-08-26,Content,200.5,5141.86,68,1,2025-08-26,508.0,Medium,Customer_1884,India,Delhi,Male,1998-07-13,Documentary,635056,28,1,0,3.0,2026-05-13,Not escalated
+1885,2025-07-17,Partner,2025-08-16,Premium,Monthly,2026-10-12,Other,592.96,20781.33,94,1,2026-10-12,452.0,High,Customer_1885,India,Karnataka,Female,2004-11-10,Kids,232555,22,1,0,1.0,2026-12-01,Not escalated
+1886,2022-09-26,Partner,2022-10-26,Premium,Annual,,,590.37,19789.1,75,0,2026-12-18,1544.0,High,Customer_1886,India,Maharashtra,Male,2005-02-27,Series,155217,22,1,0,3.0,2026-06-20,Not escalated
+1887,2022-03-13,Direct,2022-04-12,Basic,Monthly,2026-04-23,Content,193.46,1561.84,94,1,2026-04-23,1502.0,High,Customer_1887,India,Maharashtra,Male,1967-04-30,Sports,465504,60,1,0,1.0,2026-02-19,Not escalated
+1888,2023-04-13,Partner,2023-05-13,Basic,Monthly,,,205.95,5324.48,21,0,2026-12-18,1345.0,Low,Customer_1888,India,Karnataka,Female,1990-08-05,Kids,595075,36,1,0,1.0,2025-04-07,Not escalated
+1889,2023-07-15,Direct,2023-08-14,Standard,Monthly,,,408.59,5310.5,36,0,2026-12-18,1252.0,Low,Customer_1889,India,Karnataka,Male,2002-05-26,Series,574623,25,1,0,3.0,2026-08-21,Not escalated
+1890,2023-04-17,App Store,2023-05-17,Standard,Annual,,,395.53,6433.45,23,0,2026-12-18,1341.0,Low,Customer_1890,India,Telangana,Male,1967-06-14,Documentary,626041,60,1,0,1.0,2025-04-25,Not escalated
+1891,2025-02-28,App Store,2025-03-30,Basic,Monthly,2026-08-22,Content,213.23,3482.05,67,1,2026-08-22,540.0,Medium,Customer_1891,India,Maharashtra,Male,2000-04-17,Movies,121263,27,1,2,4.0,2025-05-24,Escalated
+1892,2021-03-25,Direct,2021-04-24,Standard,Monthly,,,397.82,8564.12,5,0,2026-12-18,2094.0,Low,Customer_1892,India,Uttar Pradesh,Other,1991-11-03,Series,361870,35,1,1,3.0,2026-08-29,Escalated
+1893,2023-08-22,Partner,2023-09-21,Standard,Annual,,,391.44,3250.62,36,0,2026-12-18,1214.0,Low,Customer_1893,India,Maharashtra,Female,2006-01-18,Series,409116,21,1,0,3.0,2026-06-18,Not escalated
+1894,2023-02-25,Partner,2023-03-27,Standard,Monthly,,,401.98,5869.83,28,0,2026-12-18,1392.0,Low,Customer_1894,India,Karnataka,Female,1976-06-10,Movies,363810,51,1,0,3.0,2026-01-31,Not escalated
+1895,2022-01-21,App Store,2022-02-20,Basic,Monthly,2026-05-19,Other,178.61,1574.52,82,1,2026-05-19,1579.0,High,Customer_1895,India,Tamil Nadu,Other,1975-07-13,Sports,603143,51,1,0,5.0,2025-02-26,Not escalated
+1896,2024-03-16,Direct,2024-04-15,Basic,Monthly,,,202.49,5308.4,42,0,2026-12-18,1007.0,Medium,Customer_1896,India,Uttar Pradesh,Male,1972-12-15,Documentary,306171,54,1,0,5.0,2025-06-17,Not escalated
+1897,2025-01-03,Direct,2025-02-02,Basic,Monthly,2025-10-13,Other,175.87,5786.13,70,1,2025-10-13,283.0,Medium,Customer_1897,India,Maharashtra,Female,1995-02-24,Movies,668793,32,1,1,1.0,2025-02-06,Escalated
+1898,2023-09-25,Direct,2023-10-25,Standard,Monthly,,,383.58,13785.13,13,0,2026-12-18,1180.0,Low,Customer_1898,India,Karnataka,Male,1992-03-22,Movies,942107,35,1,0,4.0,2026-05-13,Not escalated
+1899,2021-06-05,Partner,2021-07-05,Basic,Annual,,,168.72,3468.81,76,0,2026-12-18,2022.0,High,Customer_1899,India,Karnataka,Female,1964-10-16,Movies,694676,62,1,0,3.0,2025-03-22,Not escalated
+1900,2021-05-18,App Store,2021-06-17,Standard,Monthly,2025-10-02,Competitor,396.37,6058.1,83,1,2025-10-02,1598.0,High,Customer_1900,India,Delhi,Male,1970-01-11,Movies,449983,57,1,0,4.0,2025-02-17,Not escalated
+1901,2023-02-09,Direct,2023-03-11,Standard,Annual,,,423.14,13492.62,28,0,2026-12-18,1408.0,Low,Customer_1901,India,Delhi,Male,2005-04-22,Series,491247,22,1,0,4.0,2025-10-24,Not escalated
+1902,2024-05-04,App Store,2024-06-03,Standard,Monthly,,,397.24,4436.55,44,0,2026-12-18,958.0,Medium,Customer_1902,India,Maharashtra,Female,1975-11-12,Series,626741,51,1,0,4.0,2026-09-01,Not escalated
+1903,2022-07-27,Partner,2022-08-26,Basic,Monthly,2026-09-21,Price,208.65,7360.9,67,1,2026-09-21,1517.0,Medium,Customer_1903,India,Karnataka,Male,1970-06-06,Documentary,751571,57,1,0,4.0,2026-06-14,Not escalated
+1904,2022-07-18,App Store,2022-08-17,Basic,Monthly,,,234.28,6563.46,65,0,2026-12-18,1614.0,Medium,Customer_1904,India,Delhi,Other,1981-10-30,Series,371416,45,1,1,2.0,2026-09-19,Escalated
+1905,2025-04-20,App Store,2025-05-20,Basic,Monthly,2026-03-15,Price,205.06,4533.91,91,1,2026-03-15,329.0,High,Customer_1905,India,Uttar Pradesh,Male,1978-03-15,Series,134572,49,1,0,5.0,2025-06-01,Not escalated
+1906,2021-01-27,Direct,2021-02-26,Standard,Annual,2025-12-11,Other,387.52,4148.87,96,1,2025-12-11,1779.0,High,Customer_1906,India,Telangana,Female,2006-12-07,Kids,732396,20,1,1,4.0,2026-05-13,Escalated
+1907,2021-05-26,Partner,2021-06-25,Premium,Monthly,2026-03-04,Content,589.59,5017.11,86,1,2026-03-04,1743.0,High,Customer_1907,India,Delhi,Female,2005-08-17,Sports,695386,21,1,0,2.0,2025-08-14,Not escalated
+1908,2021-10-12,Direct,2021-11-11,Basic,Monthly,2026-03-13,Technical,199.01,4626.37,99,1,2026-03-13,1613.0,High,Customer_1908,India,Karnataka,Male,2005-05-26,Documentary,191297,22,1,1,2.0,2026-06-14,Escalated
+1909,2025-12-02,Partner,2026-01-01,Premium,Monthly,2026-06-13,Content,589.51,11547.21,78,1,2026-06-13,193.0,High,Customer_1909,India,Maharashtra,Female,1999-10-30,Movies,663900,27,1,0,3.0,2025-02-02,Not escalated
+1910,2023-06-28,Direct,2023-07-28,Basic,Annual,,,190.63,6022.88,48,0,2026-12-18,1269.0,Medium,Customer_1910,India,Maharashtra,Female,1962-06-03,Kids,164477,65,1,0,2.0,2025-06-25,Not escalated
+1911,2021-10-17,Direct,2021-11-16,Basic,Monthly,2026-04-24,Competitor,213.78,5554.98,89,1,2026-04-24,1650.0,High,Customer_1911,India,Tamil Nadu,Female,1978-06-14,Sports,678785,49,1,0,4.0,2026-03-29,Not escalated
+1912,2022-07-21,App Store,2022-08-20,Basic,Annual,,,214.39,4307.76,11,0,2026-12-18,1611.0,Low,Customer_1912,India,Uttar Pradesh,Male,1971-10-19,Sports,769854,55,1,0,3.0,2026-01-18,Not escalated
+1913,2025-11-06,Direct,2025-12-06,Standard,Monthly,,,374.3,5363.04,28,0,2026-12-18,407.0,Low,Customer_1913,India,Uttar Pradesh,Female,1993-09-08,Movies,113967,33,1,0,1.0,2026-11-06,Not escalated
+1914,2024-06-21,Direct,2024-07-21,Basic,Monthly,,,186.73,4005.7,75,0,2026-12-18,910.0,High,Customer_1914,India,Uttar Pradesh,Female,1964-10-25,Series,754000,62,1,0,2.0,2026-09-13,Not escalated
+1915,2022-02-13,Direct,2022-03-15,Basic,Annual,,,192.04,2412.76,12,0,2026-12-18,1769.0,Low,Customer_1915,India,Uttar Pradesh,Male,1998-01-12,Sports,208402,29,1,0,5.0,2025-01-19,Not escalated
+1916,2022-03-16,Partner,2022-04-15,Standard,Monthly,,,407.99,10883.69,9,0,2026-12-18,1738.0,Low,Customer_1916,India,Uttar Pradesh,Male,1966-05-27,Kids,338500,61,1,0,5.0,2025-05-26,Not escalated
+1917,2021-05-17,Partner,2021-06-16,Standard,Monthly,2026-07-21,Other,416.15,10387.28,86,1,2026-07-21,1891.0,High,Customer_1917,India,Karnataka,Male,2005-08-05,Movies,734358,21,1,0,2.0,2025-05-11,Not escalated
+1918,2024-11-12,Direct,2024-12-12,Basic,Annual,,,239.53,7349.26,2,0,2026-12-18,766.0,Low,Customer_1918,India,Karnataka,Female,2006-01-22,Series,419541,21,1,0,4.0,2025-09-24,Not escalated
+1919,2021-09-08,App Store,2021-10-08,Basic,Monthly,,,192.01,3952.88,79,0,2026-12-18,1927.0,High,Customer_1919,India,Maharashtra,Male,2003-06-07,Kids,979331,24,1,1,1.0,2026-07-16,Escalated
+1920,2022-06-08,App Store,2022-07-08,Standard,Monthly,2026-09-20,Competitor,392.76,6206.46,91,1,2026-09-20,1565.0,High,Customer_1920,India,Delhi,Female,1971-05-15,Kids,961533,56,1,0,5.0,2026-10-05,Not escalated
+1921,2022-09-29,App Store,2022-10-29,Basic,Monthly,2025-08-30,Competitor,207.83,6529.83,81,1,2025-08-30,1066.0,High,Customer_1921,India,Karnataka,Other,1995-05-26,Documentary,988215,32,1,0,4.0,2025-07-28,Not escalated
+1922,2024-02-08,App Store,2024-03-09,Basic,Monthly,,,188.77,5162.47,14,0,2026-12-18,1044.0,Low,Customer_1922,India,Tamil Nadu,Male,1986-09-09,Series,193897,40,1,0,1.0,2026-04-30,Not escalated
+1923,2024-01-13,Partner,2024-02-12,Standard,Annual,,,396.89,11028.72,62,0,2026-12-18,1070.0,Medium,Customer_1923,India,Telangana,Male,1985-10-13,Kids,258658,41,1,0,4.0,2026-12-17,Not escalated
+1924,2024-12-30,App Store,2025-01-29,Basic,Monthly,,,192.77,4392.53,42,0,2026-12-18,718.0,Medium,Customer_1924,India,Delhi,Female,1971-06-22,Sports,264832,55,1,1,3.0,2026-12-02,Escalated
+1925,2022-06-27,App Store,2022-07-27,Standard,Annual,,,359.68,11699.46,66,0,2026-12-18,1635.0,Medium,Customer_1925,India,Karnataka,Male,1991-04-19,Kids,626813,36,1,0,5.0,2025-11-23,Not escalated
+1926,2022-12-06,Partner,2023-01-05,Basic,Annual,,,200.85,2887.81,77,0,2026-12-18,1473.0,High,Customer_1926,India,Maharashtra,Female,2006-09-04,Series,487034,20,1,0,2.0,2025-05-09,Not escalated
+1927,2022-12-11,App Store,2023-01-10,Basic,Annual,2026-06-04,Competitor,196.26,3777.49,71,1,2026-06-04,1271.0,High,Customer_1927,India,Karnataka,Female,1989-08-07,Sports,771270,37,1,1,5.0,2026-04-08,Escalated
+1928,2021-03-27,Direct,2021-04-26,Basic,Annual,,,218.07,6606.32,21,0,2026-12-18,2092.0,Low,Customer_1928,India,Tamil Nadu,Female,1994-01-07,Sports,353888,33,1,0,5.0,2025-01-18,Not escalated
+1929,2024-09-08,Direct,2024-10-08,Basic,Annual,,,199.08,2333.8,49,0,2026-12-18,831.0,Medium,Customer_1929,India,Telangana,Male,1974-02-10,Series,279779,53,1,0,2.0,2026-03-26,Not escalated
+1930,2023-09-05,App Store,2023-10-05,Basic,Monthly,2026-03-18,Content,180.18,5518.38,79,1,2026-03-18,925.0,High,Customer_1930,India,Tamil Nadu,Female,1973-03-11,Movies,684107,54,1,1,3.0,2025-07-23,Escalated
+1931,2023-05-19,Direct,2023-06-18,Basic,Monthly,2025-11-21,Competitor,195.13,3487.49,78,1,2025-11-21,917.0,High,Customer_1931,India,Maharashtra,Female,2002-11-04,Documentary,655535,24,1,2,4.0,2026-06-30,Escalated
+1932,2025-12-23,Partner,2026-01-22,Premium,Monthly,,,567.63,6535.75,24,0,2026-12-18,360.0,Low,Customer_1932,India,Maharashtra,Male,1971-04-26,Sports,721540,56,1,1,2.0,2025-10-19,Escalated
+1933,2021-11-23,App Store,2021-12-23,Premium,Annual,,,580.84,5933.97,21,0,2026-12-18,1851.0,Low,Customer_1933,India,Maharashtra,Female,2003-10-23,Sports,380857,23,1,0,5.0,2026-06-08,Not escalated
+1934,2025-11-05,Direct,2025-12-05,Basic,Monthly,2025-11-19,Competitor,208.53,6590.55,73,1,2025-11-19,14.0,High,Customer_1934,India,Tamil Nadu,Female,1979-02-10,Movies,573748,48,1,0,1.0,2025-06-22,Not escalated
+1935,2024-05-27,App Store,2024-06-26,Standard,Annual,,,395.29,11780.13,34,0,2026-12-18,935.0,Low,Customer_1935,India,Tamil Nadu,Female,1989-06-22,Series,935515,37,1,1,2.0,2026-02-03,Escalated
+1936,2022-02-08,Partner,2022-03-10,Standard,Monthly,,,412.84,6632.34,37,0,2026-12-18,1774.0,Low,Customer_1936,India,Karnataka,Male,1993-06-06,Sports,650076,34,1,0,3.0,2026-11-18,Not escalated
+1937,2024-05-23,Partner,2024-06-22,Premium,Annual,,,569.5,6411.51,8,0,2026-12-18,939.0,Low,Customer_1937,India,Uttar Pradesh,Male,1985-04-01,Movies,939240,42,1,0,3.0,2026-06-27,Not escalated
+1938,2024-10-11,Partner,2024-11-10,Basic,Monthly,,,195.36,2915.27,70,0,2026-12-18,798.0,Medium,Customer_1938,India,Karnataka,Male,1993-01-08,Kids,490078,34,1,0,1.0,2026-04-15,Not escalated
+1939,2022-10-24,Partner,2022-11-23,Basic,Annual,,,191.87,2679.21,56,0,2026-12-18,1516.0,Medium,Customer_1939,India,Uttar Pradesh,Male,1971-04-12,Documentary,140358,56,1,1,5.0,2026-01-25,Escalated
+1940,2022-09-22,App Store,2022-10-22,Basic,Monthly,,,213.34,6085.64,73,0,2026-12-18,1548.0,High,Customer_1940,India,Karnataka,Male,1963-07-03,Sports,784347,63,1,0,2.0,2026-06-12,Not escalated
+1941,2025-03-06,Partner,2025-04-05,Basic,Monthly,,,209.09,2934.74,66,0,2026-12-18,652.0,Medium,Customer_1941,India,Maharashtra,Other,1970-04-17,Movies,514409,57,1,2,1.0,2025-11-09,Escalated
+1942,2021-10-20,Partner,2021-11-19,Basic,Annual,,,208.63,2931.41,49,0,2026-12-18,1885.0,Medium,Customer_1942,India,Tamil Nadu,Male,1987-03-24,Kids,137888,40,1,0,3.0,2025-02-12,Not escalated
+1943,2021-01-25,App Store,2021-02-24,Premium,Annual,,,622.12,5539.05,25,0,2026-12-18,2153.0,Low,Customer_1943,India,Karnataka,Female,1984-05-06,Documentary,224860,43,1,0,5.0,2025-08-07,Not escalated
+1944,2024-04-30,App Store,2024-05-30,Premium,Annual,,,593.48,14666.12,52,0,2026-12-18,962.0,Medium,Customer_1944,India,Maharashtra,Male,1986-11-14,Series,381601,40,1,0,1.0,2026-05-14,Not escalated
+1945,2025-07-14,Partner,2025-08-13,Basic,Annual,2026-12-15,Price,219.03,5977.64,92,1,2026-12-15,519.0,High,Customer_1945,India,Delhi,Male,1971-04-18,Documentary,271896,56,1,0,3.0,2025-08-31,Not escalated
+1946,2023-07-04,App Store,2023-08-03,Basic,Monthly,2025-08-24,Competitor,183.34,4821.43,75,1,2025-08-24,782.0,High,Customer_1946,India,Maharashtra,Male,1982-02-20,Movies,715986,45,1,0,5.0,2025-02-10,Not escalated
+1947,2021-09-04,Direct,2021-10-04,Basic,Annual,,,182.79,4372.48,19,0,2026-12-18,1931.0,Low,Customer_1947,India,Telangana,Male,1985-12-05,Series,650043,41,1,1,5.0,2026-07-01,Escalated
+1948,2023-09-12,Direct,2023-10-12,Standard,Monthly,2025-08-31,Technical,410.29,14380.7,98,1,2025-08-31,719.0,High,Customer_1948,India,Tamil Nadu,Female,1988-07-24,Movies,396680,38,1,2,1.0,2026-07-08,Escalated
+1949,2022-04-05,App Store,2022-05-05,Standard,Monthly,2026-06-24,Price,376.43,7994.12,79,1,2026-06-24,1541.0,High,Customer_1949,India,Uttar Pradesh,Female,1990-02-10,Documentary,176190,37,1,0,4.0,2026-11-20,Not escalated
+1950,2025-02-19,Direct,2025-03-21,Basic,Monthly,,,207.59,6660.28,14,0,2026-12-18,667.0,Low,Customer_1950,India,Maharashtra,Female,1982-02-15,Kids,170681,45,1,1,5.0,2025-05-08,Escalated
+1951,2024-01-23,Direct,2024-02-22,Premium,Monthly,,,600.52,15666.53,53,0,2026-12-18,1060.0,Medium,Customer_1951,India,Delhi,Male,1975-12-30,Series,951071,51,1,0,4.0,2025-05-14,Not escalated
+1952,2022-09-07,Direct,2022-10-07,Premium,Monthly,,,615.08,6370.1,12,0,2026-12-18,1563.0,Low,Customer_1952,India,Maharashtra,Female,1987-07-15,Documentary,410511,39,1,0,4.0,2026-03-03,Not escalated
+1953,2024-02-15,App Store,2024-03-16,Standard,Annual,2026-03-19,Other,398.11,12215.0,85,1,2026-03-19,763.0,High,Customer_1953,India,Maharashtra,Male,1970-09-14,Documentary,196562,56,1,0,4.0,2025-04-17,Not escalated
+1954,2024-05-03,App Store,2024-06-02,Standard,Monthly,,,399.84,9741.25,32,0,2026-12-18,959.0,Low,Customer_1954,Other,Karnataka,Female,1969-10-20,Kids,740344,57,1,1,3.0,2025-09-18,Escalated
+1955,2024-05-24,App Store,2024-06-23,Standard,Annual,,,406.64,10694.11,62,0,2026-12-18,938.0,Medium,Customer_1955,India,Uttar Pradesh,Male,1987-09-07,Movies,882969,39,1,0,1.0,2025-02-01,Not escalated
+1956,2022-10-31,App Store,2022-11-30,Basic,Monthly,,,189.06,2466.55,34,0,2026-12-18,1509.0,Low,Customer_1956,Other,Uttar Pradesh,Male,1966-02-05,Sports,209786,61,1,0,4.0,2025-03-13,Not escalated
+1957,2023-11-08,Partner,2023-12-08,Basic,Monthly,2025-12-17,Other,188.41,3815.25,91,1,2025-12-17,770.0,High,Customer_1957,India,Tamil Nadu,Male,1999-03-13,Sports,950428,28,1,0,4.0,2025-02-15,Not escalated
+1958,2021-03-20,Direct,2021-04-19,Standard,Annual,2025-09-26,Technical,406.12,13262.38,86,1,2025-09-26,1651.0,High,Customer_1958,India,Delhi,Male,1965-01-23,Documentary,752167,62,1,2,5.0,2026-03-18,Escalated
+1959,2023-01-07,App Store,2023-02-06,Basic,Monthly,2026-11-19,Price,198.56,2786.21,78,1,2026-11-19,1412.0,High,Customer_1959,India,Delhi,Male,1993-10-02,Series,326835,33,1,0,5.0,2025-09-30,Not escalated
+1960,2022-11-22,App Store,2022-12-22,Premium,Monthly,,,592.89,4745.19,35,0,2026-12-18,1487.0,Low,Customer_1960,India,Delhi,Female,1981-08-08,Documentary,797909,45,1,0,2.0,2026-08-23,Not escalated
+1961,2023-09-04,Direct,2023-10-04,Basic,Annual,,,197.76,3007.98,30,0,2026-12-18,1201.0,Low,Customer_1961,India,Delhi,Female,1994-03-24,Series,477951,33,1,0,5.0,2025-04-01,Not escalated
+1962,2025-10-01,Direct,2025-10-31,Basic,Monthly,2026-06-01,Competitor,222.92,4826.48,98,1,2026-06-01,243.0,High,Customer_1962,India,Delhi,Female,1987-02-04,Kids,671770,40,1,0,1.0,2026-05-09,Not escalated
+1963,2025-10-08,Direct,2025-11-07,Basic,Monthly,,,192.35,5962.04,30,0,2026-12-18,436.0,Low,Customer_1963,India,Karnataka,Male,1991-09-08,Documentary,214214,35,1,0,5.0,2026-02-07,Not escalated
+1964,2023-06-02,Direct,2023-07-02,Premium,Annual,,,591.92,15397.11,29,0,2026-12-18,1295.0,Low,Customer_1964,India,Karnataka,Female,1975-04-07,Movies,319810,52,1,1,1.0,2025-10-28,Escalated
+1965,2024-03-25,Direct,2024-04-24,Basic,Monthly,2025-12-07,Other,173.39,5849.1,99,1,2025-12-07,622.0,High,Customer_1965,India,Uttar Pradesh,Male,2003-04-30,Kids,796083,24,1,0,4.0,2025-06-15,Not escalated
+1966,2021-07-17,Direct,2021-08-16,Basic,Annual,,,198.36,4117.12,26,0,2026-12-18,1980.0,Low,Customer_1966,India,Delhi,Female,1969-04-12,Kids,824765,58,1,1,4.0,2025-07-24,Escalated
+1967,2023-05-31,Direct,2023-06-30,Basic,Annual,,,208.85,3956.21,41,0,2026-12-18,1297.0,Medium,Customer_1967,India,Uttar Pradesh,Male,1966-05-02,Movies,109837,61,1,0,4.0,2025-02-18,Not escalated
+1968,2024-06-09,Partner,2024-07-09,Standard,Monthly,2025-10-05,Price,411.54,5958.98,94,1,2025-10-05,483.0,High,Customer_1968,India,Karnataka,Male,1981-08-30,Sports,292998,45,1,1,5.0,2025-08-06,Escalated
+1969,2024-05-31,Partner,2024-06-30,Premium,Monthly,,,600.62,8472.2,16,0,2026-12-18,931.0,Low,Customer_1969,India,Delhi,Female,1982-05-15,Kids,646777,45,1,0,3.0,2025-06-09,Not escalated
+1970,2025-10-26,App Store,2025-11-25,Basic,Monthly,,,213.34,6103.89,11,0,2026-12-18,418.0,Low,Customer_1970,India,Karnataka,Male,1975-07-02,Kids,915237,51,1,0,1.0,2025-11-12,Not escalated
+1971,2023-05-02,Direct,2023-06-01,Premium,Annual,,,609.97,6252.23,68,0,2026-12-18,1326.0,Medium,Customer_1971,India,Maharashtra,Male,1998-01-10,Series,706867,29,1,1,4.0,2026-03-02,Escalated
+1972,2025-07-16,Partner,2025-08-15,Basic,Monthly,2025-12-23,Technical,215.69,3191.35,95,1,2025-12-23,160.0,High,Customer_1972,Other,Karnataka,Female,1973-04-06,Series,735980,54,1,0,2.0,2025-03-19,Not escalated
+1973,2025-11-23,Direct,2025-12-23,Standard,Annual,,,413.76,13573.42,27,0,2026-12-18,390.0,Low,Customer_1973,India,Karnataka,Male,1997-02-22,Movies,449776,30,1,0,4.0,2026-03-28,Not escalated
+1974,2023-11-11,Direct,2023-12-11,Basic,Monthly,2025-08-27,Other,222.55,5375.42,83,1,2025-08-27,655.0,High,Customer_1974,India,Uttar Pradesh,Female,1976-07-24,Series,149247,50,1,0,2.0,2025-10-10,Not escalated
+1975,2021-06-17,App Store,2021-07-17,Standard,Annual,,,396.45,3688.75,9,0,2026-12-18,2010.0,Low,Customer_1975,India,Maharashtra,Male,1993-03-27,Documentary,789322,34,1,1,1.0,2026-05-28,Escalated
+1976,2022-11-19,App Store,2022-12-19,Standard,Monthly,,,379.09,10508.05,4,0,2026-12-18,1490.0,Low,Customer_1976,India,Telangana,Female,1973-06-04,Sports,819357,54,1,0,4.0,2026-01-14,Not escalated
+1977,2024-10-28,Direct,2024-11-27,Standard,Monthly,,,408.96,9073.64,33,0,2026-12-18,781.0,Low,Customer_1977,India,Delhi,Female,1971-05-28,Sports,498968,56,1,0,1.0,2026-04-05,Not escalated
+1978,2023-11-27,Partner,2023-12-27,Basic,Monthly,2025-08-30,Price,210.71,6727.26,78,1,2025-08-30,642.0,High,Customer_1978,India,Maharashtra,Female,1997-08-06,Kids,555789,29,1,0,2.0,2026-06-20,Not escalated
+1979,2025-09-06,Direct,2025-10-06,Premium,Monthly,,,622.55,16876.18,46,0,2026-12-18,468.0,Medium,Customer_1979,India,Delhi,Female,1979-03-19,Series,311545,48,1,0,4.0,2025-05-23,Not escalated
+1980,2025-01-29,Direct,2025-02-28,Premium,Annual,2026-11-15,Content,618.22,5022.73,70,1,2026-11-15,655.0,Medium,Customer_1980,India,Karnataka,Female,1984-07-26,Sports,507383,42,1,0,5.0,2025-06-29,Not escalated
+1981,2021-04-26,App Store,2021-05-26,Basic,Monthly,,,228.18,3139.92,49,0,2026-12-18,2062.0,Medium,Customer_1981,India,Uttar Pradesh,Female,1993-10-03,Sports,317759,33,1,0,2.0,2025-08-14,Not escalated
+1982,2025-04-22,App Store,2025-05-22,Standard,Monthly,2026-03-15,Technical,408.3,6215.54,91,1,2026-03-15,327.0,High,Customer_1982,India,Tamil Nadu,Male,1980-07-10,Series,478459,46,1,0,2.0,2026-10-20,Not escalated
+1983,2022-10-15,Partner,2022-11-14,Standard,Monthly,,,402.43,11132.22,67,0,2026-12-18,1525.0,Medium,Customer_1983,India,Tamil Nadu,Male,1962-05-04,Sports,220640,65,1,2,2.0,2026-06-26,Escalated
+1984,2025-02-04,Direct,2025-03-06,Basic,Monthly,,,178.23,3967.54,2,0,2026-12-18,682.0,Low,Customer_1984,India,Delhi,Female,2006-11-13,Series,645966,20,1,0,3.0,2026-07-18,Not escalated
+1985,2023-07-17,App Store,2023-08-16,Premium,Annual,,,603.62,17461.84,43,0,2026-12-18,1250.0,Medium,Customer_1985,India,Karnataka,Male,1963-12-13,Kids,322775,63,1,0,1.0,2025-08-07,Not escalated
+1986,2023-04-12,Direct,2023-05-12,Basic,Annual,,,190.71,4264.33,44,0,2026-12-18,1346.0,Medium,Customer_1986,India,Uttar Pradesh,Male,1968-06-26,Documentary,752119,58,1,0,3.0,2025-04-03,Not escalated
+1987,2021-05-13,Direct,2021-06-12,Standard,Annual,,,402.17,6903.96,18,0,2026-12-18,2045.0,Low,Customer_1987,India,Maharashtra,Male,1983-03-05,Sports,565972,44,1,0,5.0,2026-03-27,Not escalated
+1988,2021-08-06,App Store,2021-09-05,Basic,Monthly,,,199.82,2178.54,78,0,2026-12-18,1960.0,High,Customer_1988,India,Karnataka,Female,1979-07-19,Series,906378,47,1,1,1.0,2026-05-01,Escalated
+1989,2023-12-24,Partner,2024-01-23,Basic,Monthly,,,206.08,2817.82,21,0,2026-12-18,1090.0,Low,Customer_1989,Other,Maharashtra,Male,1990-05-18,Series,299052,37,1,0,5.0,2025-11-23,Not escalated
+1990,2023-11-06,Direct,2023-12-06,Standard,Annual,2026-11-07,Other,397.54,7641.45,88,1,2026-11-07,1097.0,High,Customer_1990,India,Tamil Nadu,Female,2001-03-03,Documentary,345650,26,1,1,3.0,2025-01-26,Escalated
+1991,2023-10-11,Partner,2023-11-10,Standard,Monthly,,,413.03,9681.72,8,0,2026-12-18,1164.0,Low,Customer_1991,India,Telangana,Female,1981-04-12,Documentary,318736,46,1,0,4.0,2026-04-03,Not escalated
+1992,2021-10-13,App Store,2021-11-12,Premium,Annual,2026-01-28,Technical,558.15,19134.41,82,1,2026-01-28,1568.0,High,Customer_1992,India,Tamil Nadu,Female,1970-04-08,Series,667698,57,1,0,4.0,2026-06-06,Not escalated
+1993,2023-07-21,App Store,2023-08-20,Premium,Monthly,,,601.85,8854.52,59,0,2026-12-18,1246.0,Medium,Customer_1993,India,Tamil Nadu,Male,1996-08-02,Sports,196167,30,1,0,5.0,2025-12-18,Not escalated
+1994,2021-04-22,Partner,2021-05-22,Basic,Monthly,2025-12-18,Competitor,217.04,5784.2,69,1,2025-12-18,1701.0,Medium,Customer_1994,India,Karnataka,Female,1974-09-25,Documentary,717707,52,1,1,4.0,2025-03-17,Escalated
+1995,2021-09-21,Direct,2021-10-21,Basic,Annual,,,227.05,2786.2,9,0,2026-12-18,1914.0,Low,Customer_1995,India,Uttar Pradesh,Female,1973-05-04,Movies,837139,54,1,0,5.0,2025-07-25,Not escalated
+1996,2023-06-30,Direct,2023-07-30,Basic,Monthly,,,209.98,5876.31,10,0,2026-12-18,1267.0,Low,Customer_1996,India,Delhi,Male,1972-11-16,Documentary,707316,54,1,0,2.0,2025-12-20,Not escalated
+1997,2024-02-01,Partner,2024-03-02,Basic,Annual,2026-03-07,Technical,224.27,1865.38,73,1,2026-03-07,765.0,High,Customer_1997,India,Telangana,Female,1991-09-09,Kids,221203,35,1,1,2.0,2025-07-24,Escalated
+1998,2024-04-11,Direct,2024-05-11,Standard,Monthly,,,401.53,10586.64,69,0,2026-12-18,981.0,Medium,Customer_1998,India,Karnataka,Male,1989-05-07,Documentary,543700,38,1,0,4.0,2026-12-07,Not escalated
+1999,2025-11-29,Partner,2025-12-29,Premium,Monthly,,,599.04,7529.99,48,0,2026-12-18,384.0,Medium,Customer_1999,India,Uttar Pradesh,Female,1988-04-05,Series,580131,39,1,0,1.0,2025-07-09,Not escalated
+2000,2025-04-09,Partner,2025-05-09,Standard,Monthly,2026-09-19,Competitor,406.94,5310.19,79,1,2026-09-19,528.0,High,Customer_2000,India,Maharashtra,Male,1968-07-25,Kids,451919,58,1,1,1.0,2026-10-10,Escalated

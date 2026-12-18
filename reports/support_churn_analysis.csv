@@ -1,0 +1,3 @@
+churn_status,average_csat,total_escalations,average_escalations
+Active,3.08,187,0.28
+Churned,3.15,146,0.43

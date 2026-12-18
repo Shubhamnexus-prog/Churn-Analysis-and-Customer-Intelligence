@@ -1,0 +1,4 @@
+plan_type,total_customers,churned_customers,churn_rate
+Basic,484,180,37.19
+Premium,174,56,32.18
+Standard,342,103,30.12

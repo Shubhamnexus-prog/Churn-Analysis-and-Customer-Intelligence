@@ -1,0 +1,3 @@
+contract_type,customers,churned_customers,avg_monthly_charges,churn_rate_pct
+Annual,351,64,344.96948717948715,18.233618233618234
+Monthly,649,275,331.7226964560863,42.3728813559322

@@ -1,0 +1,4 @@
+subscription_type,total_customers,churned_customers,churn_rate
+Partner,350,124,35.43
+Direct,336,119,35.42
+App Store,314,96,30.57
