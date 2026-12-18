@@ -434,20 +434,20 @@ The following chart previews were supplied for this project.
 
 ### Customer Churn vs Retention
 
-![Customer Churn vs Retention](assets/churn_retention.webp)
+![Customer Churn vs Retention](reports/figures/churn_retention.png)
 
 The chart shows 33.9% churn and 66.1% active customers.
 
 ### Churn Rate by Contract Type
 
-![Churn Rate by Contract Type](assets/contract_churn.webp)
+![Churn Rate by Contract Type](reports/figures/contract_churn.png)
 
 Monthly contracts show a higher observed churn rate (42.37%) than annual
 contracts (18.23%).
 
 ### Average Customer Satisfaction
 
-![Average Customer Satisfaction](assets/customer_satisfaction.webp)
+![Average Customer Satisfaction](reports/figures/customer_satisfaction.png)
 
 The average CSAT values are close: 3.08 for active customers and 3.15
 for churned customers. This comparison alone does not establish that
@@ -455,7 +455,7 @@ satisfaction causes churn.
 
 ### Churn Rate by Contract Type (Additional Chart)
 
-![Churn Rate by Contract Type](assets/churn_by_contract.webp)
+![Churn Rate by Contract Type](visuals/churn_by_contract.png)
 
 Monthly contracts have an observed churn rate of approximately 42.37%,
 compared with 18.23% for annual contracts. This is a difference of
@@ -464,7 +464,7 @@ area for further investigation.
 
 ### Churn Rate by Subscription Plan (Additional Chart)
 
-![Churn Rate by Subscription Plan](assets/churn_by_plan.webp)
+![Churn Rate by Subscription Plan](visuals/churn_by_plan.png)
 
 The Basic plan has the highest observed churn rate (37.19%), followed by
 Premium (32.18%) and Standard (30.12%). Review plan value, customer
@@ -472,7 +472,7 @@ expectations, and feature usage before deciding on changes.
 
 ### Churn Rate by State (Additional Chart)
 
-![Top States by Churn Rate](assets/churn_by_state.webp)
+![Top States by Churn Rate](visuals/churn_by_state.png)
 
 Maharashtra has the highest observed churn rate (39.58%) among the six
 states in this dataset, followed by Telangana (38.36%) and Delhi
